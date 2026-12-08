@@ -243,6 +243,22 @@ HTML, CSS, teks, dan gambar tidak diubah. `docs/index.html` = Beranda,
 jalan (akun gratis). Aplikasi PHP-nya (`public/`, `lib/`, `config.php`)
 tetap utuh dan tidak terpengaruh.
 
+## Polish UI 8 Des 2026 (desain tidak berubah)
+
+- Logo brand di header (12 layar) gambar remote-nya mati (HTTP 403),
+  diganti tanda matahari SVG inline warna Zelva di tempat & ukuran yang
+  sama (`h-8`). 4 foto produk di Pencarian (mobile) juga mati (403),
+  diganti foto produk lokal di `public/assets/products/` (dan
+  `docs/assets/products/` untuk Pages).
+- Form cari di Beranda tadinya mengarah ke nama prototype Stitch,
+  sekarang ke `/halaman/pencarian-desktop`.
+- Sidebar admin (11 layar) tadinya fixed 256px di semua lebar layar
+  sehingga konten ketutup di HP; sekarang sidebar sembunyi di bawah
+  `lg`, konten full-width (`lg:pl-64`, header `lg:left-64`). Tampilan
+  desktop tidak berubah.
+- `docs/` selalu dibuat ulang dari `views/pages/*.php` (header PHP
+  dibuang, `/halaman/<slug>` → `<slug>.html`, `/assets/` → `assets/`).
+
 ## Jalankan lokal
 
 ```bash

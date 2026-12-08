@@ -211,7 +211,7 @@
 <div class="bg-white rounded-2xl p-2.5 flex flex-col justify-between border border-[#FFE0B2] shadow-sm relative">
 <div>
 <div class="relative w-full aspect-square rounded-xl overflow-hidden bg-[#FFF9F2] mb-2">
-<img alt="Aura Velocity Pro Running Shoes" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrDlNDf3XgFF0g1VY9WVmtHdR2b_zTKzZn74UAoNCl46bexGJcjlJ82dKtPytquJnLTyaLQgYh1iltQJPIZMYOuusc5TMJJzwmjGrM0pvCm6EgdAFoce7osfpZy9U-BR8swFPKh7_nPezWzvyTxneCpD7irN2pdPFaOlu8Xae0Udk7r-yTip9bgMne0h2RqJB-mEKTW_4R5PoIe_JlLRlxqWcYXJFWTlQEvWeQv52akZ">
+<img alt="Aura Velocity Pro Running Shoes" class="w-full h-full object-cover" src="/assets/products/velocity-pro.png">
 <span class="absolute top-2 left-2 px-2 py-0.5 rounded-md bg-[#FFB81C] text-[#7A3E00] font-bold text-[10px] tracking-wide shadow-xs">Instan 2 Jam</span>
 <button aria-label="Favoritkan" class="absolute top-2 right-2 w-7 h-7 rounded-full bg-white/90 backdrop-blur-xs flex items-center justify-center text-[#ba1a1a] shadow-xs">
 <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">favorite</span>
@@ -250,7 +250,7 @@ Aura Velocity Pro Speed Light Running Shoes
 <div class="bg-white rounded-2xl p-2.5 flex flex-col justify-between border border-[#FFE0B2] shadow-sm relative">
 <div>
 <div class="relative w-full aspect-square rounded-xl overflow-hidden bg-[#FFF9F2] mb-2">
-<img alt="Stealth Nitro Zoom Running Shoes" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrBktWf8GqSZQVBE4s4HaNteTbhfrWml-nB6wE8sDXLJkbN7D5h5Z74NxAW7kOsIoVbHIMSooiptYPvfGifpjD4fRi0R8bPfS1L8DvuTltcPoDotafV95sOlnm_gWO89EFfoPe5mRLFKDFXR9CDwY6hUzViz9JFESJFheMhSjHNTVp_MXBVIPqx0YkTpLQhXMaw4-7m_ri2l3aOAQmq-Nes0VdchrhM4J9wQmu57Iw9ZIw">
+<img alt="Stealth Nitro Zoom Running Shoes" class="w-full h-full object-cover" src="/assets/products/stealth-nitro.png">
 <span class="absolute top-2 left-2 px-2 py-0.5 rounded-md bg-[#FF8F00] text-white font-bold text-[10px] tracking-wide shadow-xs">Bebas Ongkir</span>
 <button aria-label="Favoritkan" class="absolute top-2 right-2 w-7 h-7 rounded-full bg-white/90 backdrop-blur-xs flex items-center justify-center text-[#837560] shadow-xs">
 <span class="material-symbols-outlined text-[16px]">favorite</span>
@@ -288,7 +288,7 @@ Volt Zoom Nitro Racer Carbon Cushioning
 <div class="bg-white rounded-2xl p-2.5 flex flex-col justify-between border border-[#FFE0B2] shadow-sm relative">
 <div>
 <div class="relative w-full aspect-square rounded-xl overflow-hidden bg-[#FFF9F2] mb-2">
-<img alt="Terraflow Trail Blazer Running Shoes" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrCGuqWUO9R6xHz1dObBRwXkA4yg7XFcvTL8j2H8g2c6K88FZGlJ_GSjJMIka3xCbJ-wW4P4iyz3wTRNTFKNRVx5b8plIo5dNqOFld1ahOGaGw4fdvxa30MnatIIIUB8lp_BPfRRHYgnL41Oj0SKDLpHQv_mCfgrxPpsaFpi3Sai2LyZPNMXZLwhew3BFoD4KwzKBj2HZW2gE63IwUtuYNbbVEXBqRL0ikimiHwYENPl">
+<img alt="Terraflow Trail Blazer Running Shoes" class="w-full h-full object-cover" src="/assets/products/terraflow-trail.png">
 <span class="absolute top-2 left-2 px-2 py-0.5 rounded-md bg-[#FFB81C] text-[#7A3E00] font-bold text-[10px] tracking-wide shadow-xs">Instan 2 Jam</span>
 <button aria-label="Favoritkan" class="absolute top-2 right-2 w-7 h-7 rounded-full bg-white/90 backdrop-blur-xs flex items-center justify-center text-[#837560] shadow-xs">
 <span class="material-symbols-outlined text-[16px]">favorite</span>
@@ -327,7 +327,7 @@ TerraFlow Mountain Trail Ripstop All-Terrain
 <div class="bg-white rounded-2xl p-2.5 flex flex-col justify-between border border-[#FFE0B2] shadow-sm relative">
 <div>
 <div class="relative w-full aspect-square rounded-xl overflow-hidden bg-[#FFF9F2] mb-2">
-<img alt="Aura Solar Marathon Racing Shoes" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrAddFamRygJ181i8miznKUVLsDJT8kKHFxxuloEBeAHO1kdrT-Cd7EqViaAEUUmBpE-qqIKm1f-aheCCSbybYFJYxaDTAAIVT49Iojo2E1FIXZHMU0WeRQvpsiLFZHw6tFlZYkmDXAIIl8DV-Ujlgqg2laQl9pA39An4baDm1-sMumHpSjXHf4tfZoe1WLj_0hCtaoMbC6zd7Qa9jl6xAck6xRxRHEUWkBRZ9obKhQiRw">
+<img alt="Aura Solar Marathon Racing Shoes" class="w-full h-full object-cover" src="/assets/products/aura-solar.png">
 <span class="absolute top-2 left-2 px-2 py-0.5 rounded-md bg-[#FF8F00] text-white font-bold text-[10px] tracking-wide shadow-xs">Bebas Ongkir</span>
 <button aria-label="Favoritkan" class="absolute top-2 right-2 w-7 h-7 rounded-full bg-white/90 backdrop-blur-xs flex items-center justify-center text-[#837560] shadow-xs">
 <span class="material-symbols-outlined text-[16px]">favorite</span>
