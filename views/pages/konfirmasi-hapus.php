@@ -1,10 +1,20 @@
 <?php
 // Zelva Shop — Konfirmasi Hapus Produk (/halaman/konfirmasi-hapus)
-// Layar export Google Stitch "TokoSegar" (2026-12-08), diubah ke PHP.
+// Layar export Google Stitch "Zelva Shop" (2026-12-08), diubah ke PHP.
 // Hanya atribut href yang diubah (navigasi ke /halaman/<slug>);
 // HTML, CSS, teks, dan gambar tidak diubah.
 ?>
-<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_dashboard" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"surface-tint":"#E67E00","outline":"#9E6B3B","tertiary-container":"#FF8F00","surface-bright":"#FFF8E1","inverse-on-surface":"#FFF8E1","background":"#FFF8E1","on-secondary":"#ffffff","on-secondary-fixed":"#7A3E00","surface-container":"#FFEECB","secondary-fixed":"#FFE5B4","surface-dim":"#F5E2B8","on-primary":"#7A3E00","primary-fixed":"#FFB81C","on-secondary-fixed-variant":"#7A3E00","on-secondary-container":"#7A3E00","inverse-surface":"#4E2600","on-error-container":"#93000a","on-tertiary-container":"#FFF8E1","on-tertiary-fixed":"#2a1800","primary":"#E67E00","on-surface":"#7A3E00","secondary-container":"#FFB81C","tertiary-fixed":"#ffddb6","on-error":"#ffffff","tertiary-fixed-dim":"#ffb959","on-tertiary-fixed-variant":"#643f00","on-primary-container":"#7A3E00","on-tertiary":"#ffffff","surface":"#FFF8E1","on-surface-variant":"#7A3E00","on-primary-fixed-variant":"#7A3E00","tertiary":"#784c00","error-container":"#ffdad6","inverse-primary":"#FFB81C","surface-container-highest":"#FFDCA0","secondary":"#8C5319","surface-container-lowest":"#ffffff","surface-variant":"#FFE5B4","on-background":"#7A3E00","surface-container-high":"#FFE5B4","on-primary-fixed":"#7A3E00","surface-container-low":"#FFF5D6","primary-fixed-dim":"#FF8F00","secondary-fixed-dim":"#FFDCA0","outline-variant":"#E6D2B5","primary-container":"#FFB81C","error":"#ba1a1a"},borderRadius:{DEFAULT:"0.25rem",lg:"0.5rem",xl:"0.75rem",full:"9999px"},spacing:{"margin-mobile":"1rem","space-lg":"1.5rem","space-sm":"0.5rem","space-xs":"0.25rem","space-md":"1rem",margin:"2rem",gutter:"1.25rem","gutter-mobile":"0.75rem","space-xl":"2rem"},fontFamily:{"label-md":["Plus Jakarta Sans"],"body-lg":["Plus Jakarta Sans"],"label-lg":["Plus Jakarta Sans"],"headline-md":["Plus Jakarta Sans"],"body-md":["Plus Jakarta Sans"],"headline-sm":["Plus Jakarta Sans"],"body-sm":["Plus Jakarta Sans"],"headline-xl":["Plus Jakarta Sans"],"label-sm":["Plus Jakarta Sans"],"headline-lg-mobile":["Plus Jakarta Sans"],"headline-lg":["Plus Jakarta Sans"],"headline-xl-mobile":["Plus Jakarta Sans"]},fontSize:{"label-md":["12px",{lineHeight:"16px",letterSpacing:"0.02em",fontWeight:"600"}],"body-lg":["16px",{lineHeight:"24px",fontWeight:"400"}],"label-lg":["14px",{lineHeight:"20px",letterSpacing:"0.01em",fontWeight:"600"}],"headline-md":["22px",{lineHeight:"28px",fontWeight:"700"}],"body-md":["14px",{lineHeight:"20px",fontWeight:"400"}],"headline-sm":["18px",{lineHeight:"24px",fontWeight:"600"}],"body-sm":["12px",{lineHeight:"18px",fontWeight:"400"}],"headline-xl":["40px",{lineHeight:"48px",letterSpacing:"-0.02em",fontWeight:"800"}],"label-sm":["11px",{lineHeight:"14px",letterSpacing:"0.03em",fontWeight:"700"}],"headline-lg-mobile":["24px",{lineHeight:"32px",letterSpacing:"-0.01em",fontWeight:"700"}],"headline-lg":["32px",{lineHeight:"40px",letterSpacing:"-0.02em",fontWeight:"700"}],"headline-xl-mobile":["30px",{lineHeight:"38px",letterSpacing:"-0.01em",fontWeight:"800"}]}}}};</script></head><body class="bg-[#FFF8E1] font-body-md text-[#7A3E00] antialiased"><aside id="admin-sidebar" class="fixed left-0 top-0 h-full w-64 bg-[#7A3E00] text-[#FFF8E1] z-50 hidden lg:flex flex-col justify-between py-space-md"><div class="flex flex-col gap-space-lg"><div class="px-space-md flex items-center gap-space-sm"><a class="flex items-center gap-space-sm hover:opacity-90 transition-opacity" href="/halaman/admin"><svg class="h-8 w-8 shrink-0" viewBox="0 0 64 64" role="img" aria-label="Zelva Shop Brand Logo"><g stroke="#FF8F00" stroke-width="4" stroke-linecap="round"><line x1="32" y1="4" x2="32" y2="12"/><line x1="32" y1="52" x2="32" y2="60"/><line x1="4" y1="32" x2="12" y2="32"/><line x1="52" y1="32" x2="60" y2="32"/><line x1="12" y1="12" x2="18" y2="18"/><line x1="46" y1="46" x2="52" y2="52"/><line x1="12" y1="52" x2="18" y2="46"/><line x1="46" y1="18" x2="52" y2="12"/></g><circle cx="32" cy="32" r="17" fill="#FFC93C" stroke="#7A3E00" stroke-width="2.5"/><circle cx="23" cy="34" r="2" fill="#FFAB91" opacity="0.7"/><circle cx="41" cy="34" r="2" fill="#FFAB91" opacity="0.7"/><path d="M24 30 q3 -3.5 6 0" fill="none" stroke="#7A3E00" stroke-width="2.5" stroke-linecap="round"/><path d="M34 30 q3 -3.5 6 0" fill="none" stroke="#7A3E00" stroke-width="2.5" stroke-linecap="round"/><path d="M24 36 q8 7 16 0" fill="none" stroke="#7A3E00" stroke-width="2.5" stroke-linecap="round"/></svg><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-[#FFB81C] leading-none">TokoSegar</span><span class="font-label-sm text-label-sm text-[#FFF8E1]/80 tracking-wider uppercase">Merchant Portal</span></div></a></div><nav class="flex flex-col gap-1 px-space-sm" data-active-classes="bg-[#FFB81C] text-[#7A3E00] font-bold"><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-[#FFF8E1]/80 hover:bg-[#FFF8E1]/10 hover:text-[#FFF8E1] transition-colors" data-path="admin-dashboard" href="/halaman/admin"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-body-lg">grid_view</span><span class="font-label-lg text-label-lg">Dashboard</span></div></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg bg-[#FFB81C] text-[#7A3E00] font-bold" data-path="admin-produk" href="/halaman/manajemen-produk"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-body-lg">inventory_2</span><span class="font-label-lg text-label-lg">Produk</span></div></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-[#FFF8E1]/80 hover:bg-[#FFF8E1]/10 hover:text-[#FFF8E1] transition-colors" data-path="admin-kategori" href="/halaman/manajemen-kategori"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-body-lg">category</span><span class="font-label-lg text-label-lg">Kategori</span></div></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-[#FFF8E1]/80 hover:bg-[#FFF8E1]/10 hover:text-[#FFF8E1] transition-colors" data-path="admin-pesanan" href="/halaman/manajemen-pesanan"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-body-lg">receipt_long</span><span class="font-label-lg text-label-lg">Pesanan</span></div><span class="bg-error text-on-error font-label-sm text-label-sm px-space-xs rounded-full">14</span></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-[#FFF8E1]/80 hover:bg-[#FFF8E1]/10 hover:text-[#FFF8E1] transition-colors" data-path="admin-pelanggan" href="/halaman/manajemen-pelanggan"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-body-lg">group</span><span class="font-label-lg text-label-lg">Pelanggan</span></div></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-[#FFF8E1]/80 hover:bg-[#FFF8E1]/10 hover:text-[#FFF8E1] transition-colors" data-path="admin-pembayaran" href="/halaman/manajemen-pembayaran"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-body-lg">payments</span><span class="font-label-lg text-label-lg">Pembayaran</span></div></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-[#FFF8E1]/80 hover:bg-[#FFF8E1]/10 hover:text-[#FFF8E1] transition-colors" data-path="admin-laporan" href="/halaman/laporan-penjualan"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-body-lg">monitoring</span><span class="font-label-lg text-label-lg">Laporan</span></div></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-[#FFF8E1]/80 hover:bg-[#FFF8E1]/10 hover:text-[#FFF8E1] transition-colors" data-path="admin-pengaturan" href="/halaman/pengaturan-website"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-body-lg">settings</span><span class="font-label-lg text-label-lg">Pengaturan</span></div></a></nav></div><div class="px-space-md"><div class="p-space-sm bg-[#FFF8E1]/10 rounded-lg flex items-center justify-between"><div class="flex items-center gap-space-xs"><span class="w-2 h-2 rounded-full bg-[#FFB81C]"></span><span class="font-label-sm text-label-sm text-[#FFF8E1]">Hub Segar Jakarta</span></div><span class="material-symbols-outlined text-body-md text-[#FFF8E1]/70">swap_horiz</span></div></div></aside><div id="admin-sidebar-backdrop" class="fixed inset-0 bg-black/50 z-40 hidden lg:hidden" aria-hidden="true"></div><div class="pl-0 lg:pl-64"><header class="fixed top-0 left-0 lg:left-64 right-0 h-16 bg-[#FFFFFF]/95 backdrop-blur-xl shadow-[0_1px_8px_rgba(122,62,0,0.06)] z-40 flex items-center justify-between px-margin"><button id="admin-menu-btn" type="button" aria-label="Buka menu admin" aria-expanded="false" class="lg:hidden shrink-0 p-2 rounded-lg bg-[#FFB81C] text-[#7A3E00] hover:bg-[#FF8F00] hover:text-white transition-colors flex items-center justify-center"><span class="material-symbols-outlined">menu</span></button><div class="flex items-center gap-space-sm"><a class="font-label-md text-label-md text-[#7A3E00] hover:text-[#E67E00] transition-colors" href="/halaman/admin">TokoSegar Admin</a><span class="font-body-sm text-body-sm text-outline">/</span><a class="font-label-md text-label-md text-[#E67E00] hover:underline" href="/halaman/manajemen-produk">Katalog Produk &amp; Inventaris</a></div><div class="flex items-center gap-space-lg"><div class="hidden md:flex items-center bg-[#FFF8E1] rounded-full px-space-md py-space-xs w-64 border border-[#E6D2B5]/50"><span class="material-symbols-outlined text-outline text-body-md mr-space-xs">search</span><input class="w-full bg-transparent border-0 focus:outline-none font-body-sm text-body-sm text-[#7A3E00] placeholder:text-[#9E6B3B]" placeholder="Cari SKU, no order..." type="text"></div><div class="flex items-center gap-space-xs bg-[#FFB81C] px-space-sm py-space-xs rounded-full"><span class="w-2 h-2 rounded-full bg-[#7A3E00]"></span><span class="font-label-sm text-label-sm text-[#7A3E00] font-bold">Toko Buka</span></div><button aria-label="Pemberitahuan Pesanan" class="relative p-space-xs text-[#7A3E00] hover:text-[#E67E00] transition-colors"><span class="material-symbols-outlined">notifications</span><span class="absolute top-1 right-1 w-2 h-2 bg-error rounded-full"></span></button><div class="flex items-center gap-space-sm pl-space-sm border-l border-[#E6D2B5]"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxpv7YDN5X9R0Hk3lYBl2MzTNQ12RsiNWt-vj25aGk38XYhRIzXjCVQFqtj04Fo_1-e4hYWQQOMpimQtpxEWpiIV_50kNE752HEc16TYEb3KkjI6hQtYJK_lSKhs_u_vFuaopeR8BPN2kqQf3CBNry-JFEibTsyZgbT6rekv8pu7M5zIUuLQm4TcwWZp28zNRZg7tE0QyqQMiLhkLmKwfq-_koIQXOK1M5YEfHVQI-"><div class="hidden sm:flex flex-col text-left"><span class="font-label-md text-label-md text-[#7A3E00]">Admin Utama</span><span class="font-body-sm text-body-sm text-outline">Super Administrator</span></div></div></div></header><main class="w-full pt-16 bg-[#FFF8E1]"><div class="flex flex-col w-full relative">
+<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_dashboard" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>
+/* Zelva sidebar: toggleable on all widths + proportional scaling */
+#zv-sidebar{transition:transform .25s ease;}
+body.zv-sidebar-closed #zv-sidebar{transform:translateX(-100%);}
+body.zv-sidebar-closed #zv-sidebar-backdrop{display:none!important;}
+@media (min-width:1024px){body.zv-sidebar-open .zv-shift-pad{padding-left:16rem;}body.zv-sidebar-open header.zv-shift-left{left:16rem;width:calc(100% - 16rem);}body.zv-sidebar-open #zv-sidebar-backdrop{display:none!important;}}
+@media (max-width:1023px){body.zv-sidebar-open #zv-sidebar-backdrop{display:block;}}
+@media (max-width:1023px){html{font-size:14px;}}
+@media (max-width:640px){html{font-size:12px;}}
+@media (max-width:640px){header .zv-header-row{gap:0.5rem!important;}header .zv-header-inner{padding-left:0.75rem!important;padding-right:0.75rem!important;}}
+@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"surface-tint":"#E67E00","outline":"#9E6B3B","tertiary-container":"#FF8F00","surface-bright":"#FFF8E1","inverse-on-surface":"#FFF8E1","background":"#FFF8E1","on-secondary":"#ffffff","on-secondary-fixed":"#7A3E00","surface-container":"#FFEECB","secondary-fixed":"#FFE5B4","surface-dim":"#F5E2B8","on-primary":"#7A3E00","primary-fixed":"#FFB81C","on-secondary-fixed-variant":"#7A3E00","on-secondary-container":"#7A3E00","inverse-surface":"#4E2600","on-error-container":"#93000a","on-tertiary-container":"#FFF8E1","on-tertiary-fixed":"#2a1800","primary":"#E67E00","on-surface":"#7A3E00","secondary-container":"#FFB81C","tertiary-fixed":"#ffddb6","on-error":"#ffffff","tertiary-fixed-dim":"#ffb959","on-tertiary-fixed-variant":"#643f00","on-primary-container":"#7A3E00","on-tertiary":"#ffffff","surface":"#FFF8E1","on-surface-variant":"#7A3E00","on-primary-fixed-variant":"#7A3E00","tertiary":"#784c00","error-container":"#ffdad6","inverse-primary":"#FFB81C","surface-container-highest":"#FFDCA0","secondary":"#8C5319","surface-container-lowest":"#ffffff","surface-variant":"#FFE5B4","on-background":"#7A3E00","surface-container-high":"#FFE5B4","on-primary-fixed":"#7A3E00","surface-container-low":"#FFF5D6","primary-fixed-dim":"#FF8F00","secondary-fixed-dim":"#FFDCA0","outline-variant":"#E6D2B5","primary-container":"#FFB81C","error":"#ba1a1a"},borderRadius:{DEFAULT:"0.25rem",lg:"0.5rem",xl:"0.75rem",full:"9999px"},spacing:{"margin-mobile":"1rem","space-lg":"1.5rem","space-sm":"0.5rem","space-xs":"0.25rem","space-md":"1rem",margin:"2rem",gutter:"1.25rem","gutter-mobile":"0.75rem","space-xl":"2rem"},fontFamily:{"label-md":["Plus Jakarta Sans"],"body-lg":["Plus Jakarta Sans"],"label-lg":["Plus Jakarta Sans"],"headline-md":["Plus Jakarta Sans"],"body-md":["Plus Jakarta Sans"],"headline-sm":["Plus Jakarta Sans"],"body-sm":["Plus Jakarta Sans"],"headline-xl":["Plus Jakarta Sans"],"label-sm":["Plus Jakarta Sans"],"headline-lg-mobile":["Plus Jakarta Sans"],"headline-lg":["Plus Jakarta Sans"],"headline-xl-mobile":["Plus Jakarta Sans"]},fontSize:{"label-md":["12px",{lineHeight:"16px",letterSpacing:"0.02em",fontWeight:"600"}],"body-lg":["16px",{lineHeight:"24px",fontWeight:"400"}],"label-lg":["14px",{lineHeight:"20px",letterSpacing:"0.01em",fontWeight:"600"}],"headline-md":["22px",{lineHeight:"28px",fontWeight:"700"}],"body-md":["14px",{lineHeight:"20px",fontWeight:"400"}],"headline-sm":["18px",{lineHeight:"24px",fontWeight:"600"}],"body-sm":["12px",{lineHeight:"18px",fontWeight:"400"}],"headline-xl":["40px",{lineHeight:"48px",letterSpacing:"-0.02em",fontWeight:"800"}],"label-sm":["11px",{lineHeight:"14px",letterSpacing:"0.03em",fontWeight:"700"}],"headline-lg-mobile":["24px",{lineHeight:"32px",letterSpacing:"-0.01em",fontWeight:"700"}],"headline-lg":["32px",{lineHeight:"40px",letterSpacing:"-0.02em",fontWeight:"700"}],"headline-xl-mobile":["30px",{lineHeight:"38px",letterSpacing:"-0.01em",fontWeight:"800"}]}}}};</script></head><body class="bg-[#FFF8E1] font-body-md text-[#7A3E00] antialiased"><aside id="zv-sidebar" class="fixed left-0 top-0 h-full w-64 bg-[#0D2B23] text-on-primary z-50 flex flex-col justify-between py-space-md" style="background-color: rgb(122, 62, 0); color: rgb(255, 248, 225);"><div class="flex flex-col gap-space-lg"><div class="px-space-md flex items-center gap-space-sm"><svg class="h-8 w-8 shrink-0" viewBox="0 0 64 64" role="img" aria-label="Zelva Shop Brand Logo"><g stroke="#FF8F00" stroke-width="4" stroke-linecap="round"><line x1="32" y1="4" x2="32" y2="12"/><line x1="32" y1="52" x2="32" y2="60"/><line x1="4" y1="32" x2="12" y2="32"/><line x1="52" y1="32" x2="60" y2="32"/><line x1="12" y1="12" x2="18" y2="18"/><line x1="46" y1="46" x2="52" y2="52"/><line x1="12" y1="52" x2="18" y2="46"/><line x1="46" y1="18" x2="52" y2="12"/></g><circle cx="32" cy="32" r="17" fill="#FFC93C" stroke="#7A3E00" stroke-width="2.5"/><circle cx="23" cy="34" r="2" fill="#FFAB91" opacity="0.7"/><circle cx="41" cy="34" r="2" fill="#FFAB91" opacity="0.7"/><path d="M24 30 q3 -3.5 6 0" fill="none" stroke="#7A3E00" stroke-width="2.5" stroke-linecap="round"/><path d="M34 30 q3 -3.5 6 0" fill="none" stroke="#7A3E00" stroke-width="2.5" stroke-linecap="round"/><path d="M24 36 q8 7 16 0" fill="none" stroke="#7A3E00" stroke-width="2.5" stroke-linecap="round"/></svg><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-primary-fixed leading-none">Zelva Shop</span><span class="font-label-sm text-label-sm text-outline-variant tracking-wider uppercase">Merchant Portal</span></div></div><nav class="flex flex-col gap-1 px-space-sm" data-active-classes="bg-primary-container text-on-primary font-bold"><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-outline-variant hover:bg-surface-container-high/10 hover:text-on-primary transition-colors" data-path="admin-dashboard" href="/halaman/admin"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-body-lg">grid_view</span><span class="font-label-lg text-label-lg">Dashboard</span></div></a><a aria-current="page" class="flex items-center justify-between px-space-md py-space-sm rounded-lg transition-colors bg-primary-container text-on-primary font-bold" data-path="admin-produk" href="/halaman/manajemen-produk" style="background-color: rgb(255, 184, 28); color: rgb(122, 62, 0); font-weight: 700;"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-body-lg">inventory_2</span><span class="font-label-lg text-label-lg">Produk</span></div></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-outline-variant hover:bg-surface-container-high/10 hover:text-on-primary transition-colors" data-path="admin-kategori" href="/halaman/manajemen-kategori"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-body-lg">category</span><span class="font-label-lg text-label-lg">Kategori</span></div></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-outline-variant hover:bg-surface-container-high/10 hover:text-on-primary transition-colors" data-path="admin-pesanan" href="/halaman/manajemen-pesanan"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-body-lg">receipt_long</span><span class="font-label-lg text-label-lg">Pesanan</span></div><span class="bg-error text-on-error font-label-sm text-label-sm px-space-xs rounded-full">14</span></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-outline-variant hover:bg-surface-container-high/10 hover:text-on-primary transition-colors" data-path="admin-pelanggan" href="/halaman/manajemen-pelanggan"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-body-lg">group</span><span class="font-label-lg text-label-lg">Pelanggan</span></div></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-outline-variant hover:bg-surface-container-high/10 hover:text-on-primary transition-colors" data-path="admin-pembayaran" href="/halaman/manajemen-pembayaran"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-body-lg">payments</span><span class="font-label-lg text-label-lg">Pembayaran</span></div></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-outline-variant hover:bg-surface-container-high/10 hover:text-on-primary transition-colors" data-path="admin-laporan" href="/halaman/laporan-penjualan"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-body-lg">monitoring</span><span class="font-label-lg text-label-lg">Laporan</span></div></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-outline-variant hover:bg-surface-container-high/10 hover:text-on-primary transition-colors" data-path="admin-pengaturan" href="/halaman/pengaturan-website"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-body-lg">settings</span><span class="font-label-lg text-label-lg">Pengaturan</span></div></a></nav></div><div class="px-space-md"><div class="p-space-sm bg-surface-container-high/10 rounded-lg flex items-center justify-between"><div class="flex items-center gap-space-xs"><span class="w-2 h-2 rounded-full bg-primary-fixed"></span><span class="font-label-sm text-label-sm text-primary-fixed">Gudang Zelva Jakarta</span></div><span class="material-symbols-outlined text-body-md text-outline-variant">swap_horiz</span></div></div></aside><div id="zv-sidebar-backdrop" class="fixed inset-0 bg-black/50 z-40" style="display:none" aria-hidden="true"></div><div class="pl-0 zv-shift-pad"><header class="fixed top-0 left-0  right-0 h-16 bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex items-center justify-between px-margin zv-shift-left" style="background-color: rgb(255, 248, 225); border-bottom: 1px solid rgb(255, 231, 184); color: rgb(122, 62, 0);"><button id="zv-menu-btn" type="button" aria-label="Buka menu admin" aria-expanded="false" class="shrink-0 p-2 rounded-lg bg-[#FFB81C] text-[#7A3E00] hover:bg-[#FF8F00] hover:text-white transition-colors flex items-center justify-center"><span class="material-symbols-outlined">menu</span></button><div class="flex items-center gap-space-sm"><span class="font-label-md text-label-md text-on-surface-variant">Zelva Shop Admin</span><span class="font-body-sm text-body-sm text-outline">/</span><span class="font-label-md text-label-md text-primary">Konfirmasi Hapus</span></div><div class="flex items-center gap-space-lg"><div class="hidden md:flex items-center bg-surface-container-low rounded-full px-space-md py-space-xs w-64"><span class="material-symbols-outlined text-outline text-body-md mr-space-xs">search</span><input class="w-full bg-transparent border-0 focus:outline-none font-body-sm text-body-sm text-on-surface" placeholder="Cari SKU, no order..." type="text"></div><div class="flex items-center gap-space-xs bg-secondary-container px-space-sm py-space-xs rounded-full" style="background-color: rgb(255, 224, 130) !important; color: rgb(122, 62, 0) !important;"><span class="w-2 h-2 rounded-full bg-primary" style="background-color: rgb(230, 126, 0) !important;"></span><span class="font-label-sm text-label-sm text-on-secondary-container">Toko Buka</span></div><button aria-label="Pemberitahuan Pesanan" class="relative p-space-xs text-on-surface-variant hover:text-primary transition-colors"><span class="material-symbols-outlined">notifications</span><span class="absolute top-1 right-1 w-2 h-2 bg-error rounded-full"></span></button><div class="flex items-center gap-space-sm pl-space-sm border-l border-surface-container-high"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxpv7YDN5X9R0Hk3lYBl2MzTNQ12RsiNWt-vj25aGk38XYhRIzXjCVQFqtj04Fo_1-e4hYWQQOMpimQtpxEWpiIV_50kNE752HEc16TYEb3KkjI6hQtYJK_lSKhs_u_vFuaopeR8BPN2kqQf3CBNry-JFEibTsyZgbT6rekv8pu7M5zIUuLQm4TcwWZp28zNRZg7tE0QyqQMiLhkLmKwfq-_koIQXOK1M5YEfHVQI-"><div class="hidden sm:flex flex-col text-left"><span class="font-label-md text-label-md text-on-surface">Admin Utama</span><span class="font-body-sm text-body-sm text-outline">Super Administrator</span></div></div></div></header><main class="w-full pt-16 bg-[#FFF8E1]"><div class="flex flex-col w-full relative">
 <!-- TOP CONTEXT BAR & PATTERN SWITCHER (FOR DESIGN / DEV INSPECTION) -->
 <section class="w-full bg-[#FFFFFF] px-margin py-space-md shadow-sm border-b border-[#E6D2B5]/40 z-10 flex flex-wrap items-center justify-between gap-space-md">
 <div class="flex items-center gap-space-md">
@@ -43,7 +53,7 @@
 <div class="flex flex-col gap-1 max-w-2xl">
 <div class="flex items-center gap-space-xs text-[#E67E00] font-label-md text-label-md">
 <span class="material-symbols-outlined text-body-md">verified_user</span>
-<span>Panduan UX Transaksi TokoSegar - Penanganan Data Kritis</span>
+<span>Panduan UX Transaksi Zelva Shop - Penanganan Data Kritis</span>
 </div>
 <p class="font-body-md text-body-md text-[#7A3E00]">
           Pola hapus terbagi menjadi tiga tingkatan proteksi: Konfirmasi Kritis Tanpa Hambatan (Pola 1), Proteksi Kunci Pesanan Berjalan (Pola 2), dan Umpan Balik Instan Berdurasi dengan Tombol Pembatalan (Pola 3).
@@ -87,16 +97,16 @@
 </div>
 <!-- Product Preview Card -->
 <div class="bg-[#FFF8E1] rounded-xl p-space-md flex items-center gap-space-md border border-[#E6D2B5]/50">
-<img class="w-16 h-16 rounded-lg object-cover shrink-0 shadow-sm bg-[#FFE5B4]" data-alt="Close up fresh vibrant organic spinach leaves bunch tied with eco-friendly brown twine rustic market light crisp natural green textures farm harvest TokoSegar merchant" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0w-EvrES9qo7r6WL6kMW1WCC7FVPLZY_njKRaI3QfrrWrGvArLkkc2X5SCFr5NXYD33nsKhGaf8rS6nuJ1IJpSE1U2AzXo32uVuQ8IIaoIMga_9q44owvAAzWSDQ9e2b4BVhxPyN9fa2nkoM2Yvm1j-CEj0DmaY5az3feLfiggOsbBOZZZ8XEq3UMXBwcWid49k4ViJV1iVH0Dprj_TlTpjKhmsdOr8g8RwcLjjAd">
+<img class="w-16 h-16 rounded-lg object-cover shrink-0 shadow-sm bg-[#FFE5B4]" data-alt="Produk Zelva Shop" src="/assets/products/sepatu-teal.png">
 <div class="flex flex-col flex-1 min-w-0">
 <div class="flex items-center justify-between gap-2">
-<span class="font-label-lg text-label-lg text-[#7A3E00] truncate">Bayam Hijau Organik Cisarua</span>
-<span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-[#FFB81C] text-[#7A3E00] font-bold shrink-0">Sayur Daun</span>
+<span class="font-label-lg text-label-lg text-[#7A3E00] truncate">Kaos Polos Katun Premium</span>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-[#FFB81C] text-[#7A3E00] font-bold shrink-0">Rumah Tangga</span>
 </div>
 <div class="flex items-center gap-space-sm mt-1">
-<span class="font-body-sm text-body-sm text-outline font-mono">SKU-BAY-02</span>
+<span class="font-body-sm text-body-sm text-outline font-mono">SKU-KOS-02</span>
 <span class="text-outline-variant">•</span>
-<span class="font-label-md text-label-md text-[#E67E00] font-bold">Rp 8.500 <span class="font-body-sm text-body-sm text-[#8C5319] font-normal">/ 250g</span></span>
+<span class="font-label-md text-label-md text-[#E67E00] font-bold">Rp 8.500 <span class="font-body-sm text-body-sm text-[#8C5319] font-normal">/ pcs</span></span>
 </div>
 <div class="flex items-center gap-1.5 mt-1.5">
 <span class="w-2 h-2 rounded-full bg-error"></span>
@@ -110,7 +120,7 @@
 <div class="flex flex-col gap-1">
 <span class="font-label-md text-label-md text-error">Peringatan Penghapusan Katalog</span>
 <p class="font-body-sm text-body-sm leading-relaxed text-[#7A3E00]">
-                Tindakan ini tidak dapat dibatalkan. Menghapus produk akan mencabutnya secara permanen dari etalase TokoSegar dan menghapus data analitik produk terkait. Ketik konfirmasi tidak diperlukan.
+                Tindakan ini tidak dapat dibatalkan. Menghapus produk akan mencabutnya secara permanen dari etalase Zelva Shop dan menghapus data analitik produk terkait. Ketik konfirmasi tidak diperlukan.
               </p>
 </div>
 </div>
@@ -143,16 +153,16 @@
 </div>
 <!-- Product Preview Card -->
 <div class="bg-[#FFF8E1] rounded-xl p-space-md flex items-center gap-space-md border border-[#E6D2B5]/50">
-<img class="w-16 h-16 rounded-lg object-cover shrink-0 shadow-sm bg-[#FFE5B4]" data-alt="Whole and sliced buttery avocado fruit creamy yellow green texture on natural wooden cutting board organic farmers produce premium quality TokoSegar market lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHWzj3B_mi1R9sU8hXcaSLejKSS8tO6GXXaHmXEjyc5fU9gdC7JxG4AyD8N-ChPDzJxTvdrApzKPec5MD2zIgaaq68FNNCRtSlAkUqtRApyxa_64FlNsK-DbuLspjGTFOqSBXONcJd9J7XdsiRpQllde9VIXyCXlQJVoIil3Lgx7rGwZDsxWYmOpY0LFKVK97sx4weVMXri3Iuv0CvQD4CY4ZBu2fId4CYebH0z72t">
+<img class="w-16 h-16 rounded-lg object-cover shrink-0 shadow-sm bg-[#FFE5B4]" data-alt="Produk Zelva Shop" src="/assets/products/sepatu-teal.png">
 <div class="flex flex-col flex-1 min-w-0">
 <div class="flex items-center justify-between gap-2">
-<span class="font-label-lg text-label-lg text-[#7A3E00] truncate">Alpukat Mentega Super Probolinggo</span>
-<span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-[#FFB81C] text-[#7A3E00] font-bold shrink-0">Buah Segar</span>
+<span class="font-label-lg text-label-lg text-[#7A3E00] truncate">Headphone Wireless ANC</span>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-[#FFB81C] text-[#7A3E00] font-bold shrink-0">Fashion</span>
 </div>
 <div class="flex items-center gap-space-sm mt-1">
-<span class="font-body-sm text-body-sm text-outline font-mono">SKU-AVO-01</span>
+<span class="font-body-sm text-body-sm text-outline font-mono">SKU-HPH-01</span>
 <span class="text-outline-variant">•</span>
-<span class="font-label-md text-label-md text-[#E67E00] font-bold">Rp 38.500 <span class="font-body-sm text-body-sm text-[#8C5319] font-normal">/ 1 kg</span></span>
+<span class="font-label-md text-label-md text-[#E67E00] font-bold">Rp 38.500 <span class="font-body-sm text-body-sm text-[#8C5319] font-normal">/ pcs</span></span>
 </div>
 <div class="flex items-center gap-1.5 mt-1.5">
 <span class="w-2 h-2 rounded-full bg-tertiary"></span>
@@ -207,14 +217,14 @@
 </div>
 <div class="flex flex-col min-w-0 flex-1">
 <span class="font-body-sm text-body-sm text-[#FFF8E1] truncate">
-                Produk <strong class="text-[#FFB81C] font-semibold">Bayam Hijau Organik</strong> berhasil dihapus dari katalog.
+                Produk <strong class="text-[#FFB81C] font-semibold">Sepatu Stealth Nitro original</strong> berhasil dihapus dari katalog.
               </span>
 <span class="font-label-sm text-label-sm text-[#FFDCA0] font-mono">Tersedia tombol pemulihan darurat</span>
 </div>
 <div class="flex items-center gap-space-sm shrink-0"><a class="px-space-sm py-1 rounded bg-[#FFB81C]/20 hover:bg-[#FFB81C]/30 text-[#FFB81C] font-label-md text-label-md transition-colors flex items-center gap-1" href="/halaman/manajemen-produk"><span class="material-symbols-outlined text-body-sm">undo</span><span>Urungkan</span><span class="text-[#FFB81C]/80 text-label-sm font-mono ml-0.5">(8s)</span></a><a class="text-[#FFDCA0] hover:text-[#FFF8E1] transition-colors p-1" href="/halaman/manajemen-produk" title="Kembali ke Produk"><span class="material-symbols-outlined text-body-md">close</span></a></div>
 </div>
 </div>
-<div class="flex items-center gap-space-md text-[#7A3E00] font-body-sm text-body-sm"><div class="flex items-center gap-2 bg-[#FFFFFF] px-space-md py-2 rounded-lg border border-[#E6D2B5]/50"><span class="w-2 h-2 rounded-full bg-[#E67E00] animate-ping"></span><span>Optimistic Deletion UX: Item langsung lenyap dari tabel dengan rollback transaksional aman.</span></div><div class="flex items-center gap-space-xs shrink-0"><button class="px-space-md py-2 rounded-lg bg-[#FFFFFF] hover:bg-[#FFEECB] text-[#7A3E00] font-label-md text-label-md transition-colors shrink-0 border border-[#E6D2B5]" onclick="triggerToastDemo()">Simulasikan Toast</button><a class="px-space-md py-2 rounded-lg bg-[#FFB81C] text-[#7A3E00] font-label-md text-label-md hover:bg-[#FF8F00] transition-colors flex items-center gap-1 shrink-0 font-bold" href="/halaman/manajemen-produk"><span class="material-symbols-outlined text-[18px]">arrow_back</span><span>Kembali ke Produk</span></a></div></div>
+<div class="flex items-center gap-space-md text-[#7A3E00] font-body-sm text-body-sm"><div class="flex items-center gap-2 bg-[#FFFFFF] px-space-md py-2 rounded-lg border border-[#E6D2B5]/50"><span class="w-2 h-2 rounded-full bg-[#E67E00] animate-ping"></span><span>Optimistic Deletion UX: Item langsung lenyap dari tabel dengan rollback transaksional aman.</span></div><div class="flex items-center gap-space-xs min-w-0 overflow-x-auto max-w-full"><button class="px-space-md py-2 rounded-lg bg-[#FFFFFF] hover:bg-[#FFEECB] text-[#7A3E00] font-label-md text-label-md transition-colors shrink-0 border border-[#E6D2B5]" onclick="triggerToastDemo()">Simulasikan Toast</button><a class="px-space-md py-2 rounded-lg bg-[#FFB81C] text-[#7A3E00] font-label-md text-label-md hover:bg-[#FF8F00] transition-colors flex items-center gap-1 shrink-0 font-bold" href="/halaman/manajemen-produk"><span class="material-symbols-outlined text-[18px]">arrow_back</span><span>Kembali ke Produk</span></a></div></div>
 </div>
 </div>
 </div>
@@ -247,7 +257,7 @@
 </button>
 </div>
 </div>
-<!-- Authentic TokoSegar Data Table -->
+<!-- Authentic Zelva Shop Data Table -->
 <div class="px-margin pb-space-xl">
 <div class="w-full bg-[#FFFFFF] rounded-2xl shadow-sm overflow-hidden border border-[#E6D2B5]/60">
 <div class="overflow-x-auto">
@@ -266,18 +276,18 @@
 </tr>
 </thead>
 <tbody class="font-body-md text-body-md text-[#7A3E00]" id="product-table-body">
-<!-- Row 1: Bayam Hijau (Eligible for Delete, No Active Orders) -->
+<!-- Row 1: Sepatu Stealth Nitro (Eligible for Delete, No Active Orders) -->
 <tr class="hover:bg-[#FFF8E1]/60 transition-colors" id="row-bay-02">
 <td class="py-space-md pl-space-lg pr-space-sm text-center">
 <input class="w-4 h-4 rounded text-[#E67E00]" type="checkbox">
 </td>
 <td class="py-space-md px-space-md">
 <div class="flex items-center gap-space-md">
-<img class="w-12 h-12 rounded-lg object-cover shadow-sm bg-[#FFE5B4] shrink-0" data-alt="Fresh organic green spinach leaves rustic market TokoSegar food photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAchKDNbicT3MVwnPRgbsVoUzGyeg2zl34OXGxOeuqu_DeU5YE9DnziFpbNJi3A6_s4Ef3CbTXn6MrPJu3njQRBHti8A3wvKitT9D1M4mYuimrkcQzHdza73D2Hw488Q7EQ1usTGTtvs_9feFbj7wdlz6IoCS74oIzGyAP2azqGUoUYDL2mYMlHDmhR4f31jALHhL0WLXf-iq7Rn6iZ33_EOL6NCWZ_EqHradx-1rET">
+<img class="w-12 h-12 rounded-lg object-cover shadow-sm bg-[#FFE5B4] shrink-0" data-alt="Produk Zelva Shop" src="/assets/products/sepatu-teal.png">
 <div class="flex flex-col min-w-0">
-<span class="font-label-lg text-label-lg text-[#7A3E00] font-semibold truncate">Bayam Hijau Organik Cisarua</span>
+<span class="font-label-lg text-label-lg text-[#7A3E00] font-semibold truncate">Kaos Polos Katun Premium</span>
 <div class="flex items-center gap-2 text-outline font-body-sm text-body-sm">
-<span class="font-mono">SKU-BAY-02</span>
+<span class="font-mono">SKU-KOS-02</span>
 <span>•</span>
 <span>Kemasan 250gr</span>
 </div>
@@ -285,7 +295,7 @@
 </div>
 </td>
 <td class="py-space-md px-space-md">
-<span class="font-label-sm text-label-sm px-2.5 py-1 rounded-full bg-[#FFB81C] text-[#7A3E00] font-bold">Sayur Daun</span>
+<span class="font-label-sm text-label-sm px-2.5 py-1 rounded-full bg-[#FFB81C] text-[#7A3E00] font-bold">Rumah Tangga</span>
 </td>
 <td class="py-space-md px-space-md">
 <span class="font-label-md text-label-md text-[#E67E00] font-bold">Rp 8.500</span>
@@ -311,29 +321,29 @@
 </div>
 </td>
 </tr>
-<!-- Row 2: Alpukat Mentega (Locked, Active Orders) -->
+<!-- Row 2: Headphone ANC (Locked, Active Orders) -->
 <tr class="hover:bg-[#FFF8E1]/60 transition-colors bg-[#FFFFFF]">
 <td class="py-space-md pl-space-lg pr-space-sm text-center">
 <input class="w-4 h-4 rounded text-[#E67E00]" type="checkbox">
 </td>
 <td class="py-space-md px-space-md">
 <div class="flex items-center gap-space-md">
-<img class="w-12 h-12 rounded-lg object-cover shadow-sm bg-[#FFE5B4] shrink-0" data-alt="Cut and whole buttery creamy avocado on wood tray farm harvest TokoSegar marketplace" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCccRZkVBsCuh7jQgzjuatmhCt52rIGyLBdEUCZBTFPu-BYSqcL_1W1gp7pApQ2tn4sUZYbv3kp9ZlMjBXEzwcxTI0XBwsquz7AmjJWRYYZ-QT3XtWuq_Zar0s81BM0ihtZiWb03FF_bprBD8pG5qliaV6oicrDutttPIAibdgWQt6lMqmPkPSotm7uLsd-Tq-OZ5ZdKKu9poi6TQMqiemILNL9FGtJBdpZKN8MO7hk">
+<img class="w-12 h-12 rounded-lg object-cover shadow-sm bg-[#FFE5B4] shrink-0" data-alt="Produk Zelva Shop" src="/assets/products/sepatu-teal.png">
 <div class="flex flex-col min-w-0">
 <div class="flex items-center gap-2">
-<span class="font-label-lg text-label-lg text-[#7A3E00] font-semibold truncate">Alpukat Mentega Super Probolinggo</span>
+<span class="font-label-lg text-label-lg text-[#7A3E00] font-semibold truncate">Headphone Wireless ANC</span>
 <span class="font-label-sm text-label-sm bg-[#FFB81C]/30 text-[#7A3E00] px-1.5 py-0.2 rounded font-bold">Terlaris</span>
 </div>
 <div class="flex items-center gap-2 text-outline font-body-sm text-body-sm">
-<span class="font-mono">SKU-AVO-01</span>
+<span class="font-mono">SKU-HPH-01</span>
 <span>•</span>
-<span>1 kg (Isi 3-4 buah)</span>
+<span>1 pcs</span>
 </div>
 </div>
 </div>
 </td>
 <td class="py-space-md px-space-md">
-<span class="font-label-sm text-label-sm px-2.5 py-1 rounded-full bg-[#FFB81C] text-[#7A3E00] font-bold">Buah Segar</span>
+<span class="font-label-sm text-label-sm px-2.5 py-1 rounded-full bg-[#FFB81C] text-[#7A3E00] font-bold">Fashion</span>
 </td>
 <td class="py-space-md px-space-md">
 <span class="font-label-md text-label-md text-[#E67E00] font-bold">Rp 38.500</span>
@@ -341,7 +351,7 @@
 <td class="py-space-md px-space-md">
 <div class="flex items-center gap-1.5 text-[#E67E00]">
 <span class="w-2 h-2 rounded-full bg-[#E67E00]"></span>
-<span class="font-label-sm text-label-sm font-semibold">45 kg (Tersedia)</span>
+<span class="font-label-sm text-label-sm font-semibold">45 pcs (Tersedia)</span>
 </div>
 </td>
 <td class="py-space-md px-space-md">
@@ -359,26 +369,26 @@
 </div>
 </td>
 </tr>
-<!-- Row 3: Salmon Fillet Sashimi Grade -->
+<!-- Row 3: Jam Tangan Analog Klasik -->
 <tr class="hover:bg-[#FFF8E1]/60 transition-colors">
 <td class="py-space-md pl-space-lg pr-space-sm text-center">
 <input class="w-4 h-4 rounded text-[#E67E00]" type="checkbox">
 </td>
 <td class="py-space-md px-space-md">
 <div class="flex items-center gap-space-md">
-<img class="w-12 h-12 rounded-lg object-cover shadow-sm bg-[#FFE5B4] shrink-0" data-alt="Vibrant fresh raw salmon fillet cut with fresh herbs ice bed TokoSegar seafood culinary" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0J5gOnB-kStfxBKgpmsMr0Z4D62Nk1-W1-Glrmjzo06nPtcnftY2LFVABqNJS4QA3iv4CWPDeJlUQywKPVH-yO5EsbLCb_73irUj3YA157ZVdrsr0rD8Y_TetKualNz5hH8jH1NEQR_5WTJXN_JAOZGMLZvj_RZlKVLmWRoyMjJ5hlMrjsXY0LF4uejVU1Ulx9miR2FaehGr76tGe9IHiYFnxn6Al3wCrFm-g6DzX">
+<img class="w-12 h-12 rounded-lg object-cover shadow-sm bg-[#FFE5B4] shrink-0" data-alt="Produk Zelva Shop" src="/assets/products/sepatu-koral.png">
 <div class="flex flex-col min-w-0">
-<span class="font-label-lg text-label-lg text-[#7A3E00] font-semibold truncate">Salmon Fillet Sashimi Grade Norwegia</span>
+<span class="font-label-lg text-label-lg text-[#7A3E00] font-semibold truncate">Jam Tangan Analog Klasik</span>
 <div class="flex items-center gap-2 text-outline font-body-sm text-body-sm">
-<span class="font-mono">SKU-SAL-99</span>
+<span class="font-mono">SKU-JAM-99</span>
 <span>•</span>
-<span>Vacuum Pack 500gr</span>
+<span>Kemasan Rapi</span>
 </div>
 </div>
 </div>
 </td>
 <td class="py-space-md px-space-md">
-<span class="font-label-sm text-label-sm px-2.5 py-1 rounded-full bg-[#FFB81C] text-[#7A3E00] font-bold">Daging &amp; Seafood</span>
+<span class="font-label-sm text-label-sm px-2.5 py-1 rounded-full bg-[#FFB81C] text-[#7A3E00] font-bold">Sepatu &amp; Olahraga</span>
 </td>
 <td class="py-space-md px-space-md">
 <span class="font-label-md text-label-md text-[#E67E00] font-bold">Rp 145.000</span>
@@ -403,26 +413,26 @@
 </div>
 </td>
 </tr>
-<!-- Row 4: Brokoli Hidroponik Lembang -->
+<!-- Row 4: Sepatu Lari Stealth Nitro -->
 <tr class="hover:bg-[#FFF8E1]/60 transition-colors">
 <td class="py-space-md pl-space-lg pr-space-sm text-center">
 <input class="w-4 h-4 rounded text-[#E67E00]" type="checkbox">
 </td>
 <td class="py-space-md px-space-md">
 <div class="flex items-center gap-space-md">
-<img class="w-12 h-12 rounded-lg object-cover shadow-sm bg-[#FFE5B4] shrink-0" data-alt="Fresh green hydroponic broccoli florets water mist droplets natural clean green aesthetic TokoSegar market" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVAdsO1n0HQvD8CUaRKfDeCa_qOwuMKtWgneoWmU5a6SCqWDb5WpL-ikPx7laJiWQh3LvnJy3vgb1EN5oHw8Tp3w4l-EriNOMJhub848nOyrnjoUKuM6RMgfSEYoJD6pTSqLEHaydLj1ctxs46mC6trUMBKNCrb2DQnJY0mpw8HB2Ciinf2cWsa1iONkEHqO2Ocrsomi2sryIP1wHqH0kHsodNRqwiqInScMOp1pUs">
+<img class="w-12 h-12 rounded-lg object-cover shadow-sm bg-[#FFE5B4] shrink-0" data-alt="Produk Zelva Shop" src="/assets/products/sepatu-teal.png">
 <div class="flex flex-col min-w-0">
-<span class="font-label-lg text-label-lg text-[#7A3E00] font-semibold truncate">Brokoli Hidroponik Lembang Super</span>
+<span class="font-label-lg text-label-lg text-[#7A3E00] font-semibold truncate">Sepatu Lari Stealth Nitro Super</span>
 <div class="flex items-center gap-2 text-outline font-body-sm text-body-sm">
-<span class="font-mono">SKU-BRO-08</span>
+<span class="font-mono">SKU-SPT-08</span>
 <span>•</span>
-<span>500gr pack</span>
+<span>1 pcs</span>
 </div>
 </div>
 </div>
 </td>
 <td class="py-space-md px-space-md">
-<span class="font-label-sm text-label-sm px-2.5 py-1 rounded-full bg-[#FFB81C] text-[#7A3E00] font-bold">Sayur Mayur</span>
+<span class="font-label-sm text-label-sm px-2.5 py-1 rounded-full bg-[#FFB81C] text-[#7A3E00] font-bold">Rumah Tangga</span>
 </td>
 <td class="py-space-md px-space-md">
 <span class="font-label-md text-label-md text-[#E67E00] font-bold">Rp 19.800</span>
@@ -447,18 +457,18 @@
 </div>
 </td>
 </tr>
-<!-- Row 5: Daging Wagyu Slice A5 -->
+<!-- Row 5: Sepatu Lari Velocity Pro A5 -->
 <tr class="hover:bg-[#FFF8E1]/60 transition-colors">
 <td class="py-space-md pl-space-lg pr-space-sm text-center">
 <input class="w-4 h-4 rounded text-[#E67E00]" type="checkbox">
 </td>
 <td class="py-space-md px-space-md">
 <div class="flex items-center gap-space-md">
-<img class="w-12 h-12 rounded-lg object-cover shadow-sm bg-[#FFE5B4] shrink-0" data-alt="Marbled Japanese wagyu beef slice raw gourmet meat tray luxury restaurant presentation TokoSegar gourmet butcher" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAiawGVdjzwPrEtQ6WQ13TPahrRGTmcJHHu9Ldhrk0obd3ba9TTt2qIrKtgVQatNMbqUeFp8JEpraCCZYHyiV24KcadLC5jdvHjtCN3Y5rvMvMVtefP6alBjBpTkiBz-_cmBu945I9jDDk5UiFmFQ6-2XvaxKsfJXMqFpK_vpGX6ZxN1FSXY2znDkF_8txFH2U7C-IT0zTQxKgKwUYMuasnmTYM9YN30mkQNn_mHrGq">
+<img class="w-12 h-12 rounded-lg object-cover shadow-sm bg-[#FFE5B4] shrink-0" data-alt="Sepatu Lari Aura Solar Marathon" src="/assets/products/aura-solar.png">
 <div class="flex flex-col min-w-0">
-<span class="font-label-lg text-label-lg text-[#7A3E00] font-semibold truncate">Daging Wagyu Slice Sukiyaki A5 Meltique</span>
+<span class="font-label-lg text-label-lg text-[#7A3E00] font-semibold truncate">Sepatu Lari Velocity Pro Sukiyaki A5 Meltique</span>
 <div class="flex items-center gap-2 text-outline font-body-sm text-body-sm">
-<span class="font-mono">SKU-WAG-05</span>
+<span class="font-mono">SKU-SPT-05</span>
 <span>•</span>
 <span>Tray 250gr</span>
 </div>
@@ -466,7 +476,7 @@
 </div>
 </td>
 <td class="py-space-md px-space-md">
-<span class="font-label-sm text-label-sm px-2.5 py-1 rounded-full bg-[#FFB81C] text-[#7A3E00] font-bold">Daging Sapi</span>
+<span class="font-label-sm text-label-sm px-2.5 py-1 rounded-full bg-[#FFB81C] text-[#7A3E00] font-bold">Sepatu &amp; Olahraga</span>
 </td>
 <td class="py-space-md px-space-md">
 <span class="font-label-md text-label-md text-[#E67E00] font-bold">Rp 235.000</span>
@@ -537,16 +547,16 @@
 </div>
 <!-- Product Preview Card -->
 <div class="bg-[#FFF8E1] rounded-xl p-space-md flex items-center gap-space-md border border-[#E6D2B5]/50">
-<img class="w-16 h-16 rounded-lg object-cover shrink-0 shadow-sm bg-[#FFE5B4]" data-alt="Fresh crisp organic spinach bundle eco paper tie TokoSegar product showcase" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB55W5NSQnHC-3aIQbcCSBaW--IeyPsRxPjvRb-37LkO6knPxlGdNgNTsCW6CUahHUc3OacDTt94sSu-palpmbUl0lnGL8Uivnc3pI46DzqQxJmh_6gCcEctgObmlDyJWTw9_Wwxn3PxNGE2cznzj-Q2cAXn19nNh37n6HLwAJe8evd6JDUmZ4qTQDnLfUAhUEdp-wIbC6eRmk5Fb1sCmQyyBEeb_iFiWemf1kitsUw">
+<img class="w-16 h-16 rounded-lg object-cover shrink-0 shadow-sm bg-[#FFE5B4]" data-alt="Produk Zelva Shop" src="/assets/products/sepatu-teal.png">
 <div class="flex flex-col flex-1 min-w-0">
 <div class="flex items-center justify-between gap-2">
-<span class="font-label-lg text-label-lg text-[#7A3E00] font-semibold truncate">Bayam Hijau Organik Cisarua</span>
-<span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-[#FFB81C] text-[#7A3E00] font-bold shrink-0">Sayur Daun</span>
+<span class="font-label-lg text-label-lg text-[#7A3E00] font-semibold truncate">Kaos Polos Katun Premium</span>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-[#FFB81C] text-[#7A3E00] font-bold shrink-0">Rumah Tangga</span>
 </div>
 <div class="flex items-center gap-space-sm mt-1">
-<span class="font-body-sm text-body-sm text-outline font-mono">SKU-BAY-02</span>
+<span class="font-body-sm text-body-sm text-outline font-mono">SKU-KOS-02</span>
 <span class="text-outline-variant">•</span>
-<span class="font-label-md text-label-md text-[#E67E00] font-bold">Rp 8.500 <span class="font-body-sm text-body-sm text-[#8C5319] font-normal">/ 250g</span></span>
+<span class="font-label-md text-label-md text-[#E67E00] font-bold">Rp 8.500 <span class="font-body-sm text-body-sm text-[#8C5319] font-normal">/ pcs</span></span>
 </div>
 <div class="flex items-center gap-1.5 mt-1">
 <span class="w-2 h-2 rounded-full bg-error"></span>
@@ -558,7 +568,7 @@
 <div class="bg-error-container/30 rounded-xl p-space-md flex items-start gap-space-sm text-on-error-container">
 <span class="material-symbols-outlined text-body-lg text-error shrink-0 mt-0.5">info</span>
 <p class="font-body-sm text-body-sm leading-relaxed text-[#7A3E00]">
-            Tindakan ini tidak dapat dibatalkan. Menghapus produk akan mencabutnya secara permanen dari etalase TokoSegar dan menghapus data analitik produk terkait. Ketik konfirmasi tidak diperlukan.
+            Tindakan ini tidak dapat dibatalkan. Menghapus produk akan mencabutnya secara permanen dari etalase Zelva Shop dan menghapus data analitik produk terkait. Ketik konfirmasi tidak diperlukan.
           </p>
 </div>
 <!-- Action Row -->
@@ -588,16 +598,16 @@
 </div>
 <!-- Product Preview Card -->
 <div class="bg-[#FFF8E1] rounded-xl p-space-md flex items-center gap-space-md border border-[#E6D2B5]/50">
-<img class="w-16 h-16 rounded-lg object-cover shrink-0 shadow-sm bg-[#FFE5B4]" data-alt="Ripe buttery avocados organic farm harvest TokoSegar market lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBnEy1cnlsFAC8fHceg4dVyp_FZcWxKoZ6V2ZhBu5QUWbwhERfREYGtc95aSrayCpAb71bYVeO-Yfvb3sIj8wwnNidDmn1d47byBzBLaXUS5UItQwWnWEGi1WmmV-Wek486J2okJjplj0wFUoiXvs2daBu03pSkuJp4RqF1X9Ziw6HDAUDwdlydLrrEmwvl6KKCDu86nGIUbSKh7UVEt4ARHe92Nh3yQxq7sm-5RjC-">
+<img class="w-16 h-16 rounded-lg object-cover shrink-0 shadow-sm bg-[#FFE5B4]" data-alt="Produk Zelva Shop" src="/assets/products/sepatu-teal.png">
 <div class="flex flex-col flex-1 min-w-0">
 <div class="flex items-center justify-between gap-2">
-<span class="font-label-lg text-label-lg text-[#7A3E00] font-semibold truncate">Alpukat Mentega Super Probolinggo</span>
-<span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-[#FFB81C] text-[#7A3E00] font-bold shrink-0">Buah Segar</span>
+<span class="font-label-lg text-label-lg text-[#7A3E00] font-semibold truncate">Headphone Wireless ANC</span>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-[#FFB81C] text-[#7A3E00] font-bold shrink-0">Fashion</span>
 </div>
 <div class="flex items-center gap-space-sm mt-1">
-<span class="font-body-sm text-body-sm text-outline font-mono">SKU-AVO-01</span>
+<span class="font-body-sm text-body-sm text-outline font-mono">SKU-HPH-01</span>
 <span class="text-outline-variant">•</span>
-<span class="font-label-md text-label-md text-[#E67E00] font-bold">Rp 38.500 <span class="font-body-sm text-body-sm text-[#8C5319] font-normal">/ 1 kg</span></span>
+<span class="font-label-md text-label-md text-[#E67E00] font-bold">Rp 38.500 <span class="font-body-sm text-body-sm text-[#8C5319] font-normal">/ pcs</span></span>
 </div>
 </div>
 </div>
@@ -634,7 +644,7 @@
 <!-- Toast text info -->
 <div class="flex flex-col min-w-0 pr-2">
 <span class="font-body-sm text-body-sm text-[#FFF8E1]">
-          Produk <strong class="text-[#FFB81C] font-bold">Bayam Hijau Organik</strong> berhasil dihapus dari katalog.
+          Produk <strong class="text-[#FFB81C] font-bold">Sepatu Stealth Nitro original</strong> berhasil dihapus dari katalog.
         </span>
 <div class="flex items-center gap-2 mt-0.5 text-label-sm text-[#FFDCA0] font-mono">
 <span>Otomatis permanen dalam <span class="text-[#FFB81C]" id="toast-countdown-val">8</span>s</span>
@@ -751,12 +761,12 @@
       if (row) {
         row.classList.remove('opacity-30', 'line-through');
       }
-      alert('Penghapusan dibatalkan! Produk Bayam Hijau Organik berhasil dikembalikan ke katalog TokoSegar.');
+      alert('Penghapusan dibatalkan! Produk Sepatu Stealth Nitro original berhasil dikembalikan ke katalog Zelva Shop.');
     }
   </script>
 </div></main></div>
 
 
 <a href="https://wa.me/6281234567890?text=Halo%20Zelva%20Shop%2C%20saya%20mau%20tanya%20tentang%20produk." target="_blank" rel="noopener noreferrer" aria-label="Hubungi via WhatsApp" class="fixed bottom-[20px] right-[20px] z-[9999] w-14 h-14 md:w-[60px] md:h-[60px] rounded-full bg-[#25D366] shadow-lg flex items-center justify-center hover:scale-[1.08] hover:bg-[#1EBE5D] transition-all duration-200"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" class="w-7 h-7 md:w-8 md:h-8 fill-white" aria-hidden="true"><path d="M16.004 2.667C8.64 2.667 2.667 8.64 2.667 16.004c0 2.352.615 4.646 1.783 6.668L2.556 29.59l7.09-1.86a13.28 13.28 0 0 0 6.358 1.611h.005c7.36 0 13.331-5.972 13.331-13.336 0-3.562-1.387-6.911-3.905-9.431a13.25 13.25 0 0 0-9.431-3.907zm0 24.422h-.004a11.04 11.04 0 0 1-5.631-1.542l-.404-.24-4.207 1.104 1.123-4.101-.263-.419a11.03 11.03 0 0 1-1.693-5.887c0-6.102 4.965-11.067 11.073-11.067 2.957 0 5.736 1.152 7.826 3.244a10.99 10.99 0 0 1 3.242 7.826c0 6.103-4.966 11.068-11.062 11.068zm6.071-8.29c-.333-.167-1.969-.972-2.274-1.083-.305-.111-.527-.167-.749.167-.222.333-.86 1.083-1.054 1.305-.194.222-.388.25-.721.083-.333-.167-1.406-.518-2.678-1.653-.99-.883-1.658-1.974-1.852-2.307-.194-.333-.021-.513.146-.679.15-.149.333-.388.499-.583.167-.194.222-.333.333-.555.111-.222.056-.416-.028-.583-.083-.167-.749-1.805-1.027-2.471-.27-.649-.545-.561-.749-.571-.194-.01-.416-.012-.638-.012-.222 0-.583.083-.888.416-.305.333-1.165 1.139-1.165 2.777s1.193 3.221 1.359 3.443c.167.222 2.347 3.583 5.685 5.025.794.343 1.414.548 1.897.701.797.253 1.523.217 2.096.132.639-.095 1.969-.805 2.246-1.583.277-.777.277-1.444.194-1.583-.083-.139-.305-.222-.638-.388z"></path></svg></a><script>
-(function(){var btn=document.getElementById('admin-menu-btn');var aside=document.getElementById('admin-sidebar');var back=document.getElementById('admin-sidebar-backdrop');if(!btn||!aside||!back){return;}function setOpen(open){aside.classList.toggle('hidden',!open);aside.classList.toggle('flex',open);back.classList.toggle('hidden',!open);btn.setAttribute('aria-expanded',open?'true':'false');}btn.addEventListener('click',function(){setOpen(aside.classList.contains('hidden'));});back.addEventListener('click',function(){setOpen(false);});aside.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){setOpen(false);});});})();
+(function(){var btn=document.getElementById('zv-menu-btn');var aside=document.getElementById('zv-sidebar');var back=document.getElementById('zv-sidebar-backdrop');if(!btn||!aside){return;}function isDesktop(){return window.matchMedia('(min-width:1024px)').matches;}function setOpen(open){document.body.classList.toggle('zv-sidebar-open',open);document.body.classList.toggle('zv-sidebar-closed',!open);if(back){back.style.display=(open&&!isDesktop())?'block':'none';}btn.setAttribute('aria-expanded',open?'true':'false');}setOpen(isDesktop());btn.addEventListener('click',function(){setOpen(!document.body.classList.contains('zv-sidebar-open'));});if(back){back.addEventListener('click',function(){setOpen(false);});}aside.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){if(!isDesktop()){setOpen(false);}});});window.addEventListener('resize',function(){if(back){back.style.display=(document.body.classList.contains('zv-sidebar-open')&&!isDesktop())?'block':'none';}});})();
 </script></body></html>

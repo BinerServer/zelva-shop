@@ -257,7 +257,9 @@ tetap utuh dan tidak terpengaruh.
   `lg`, konten full-width (`lg:pl-64`, header `lg:left-64`). Tampilan
   desktop tidak berubah.
 - `docs/` selalu dibuat ulang dari `views/pages/*.php` (header PHP
-  dibuang, `/halaman/<slug>` → `<slug>.html`, `/assets/` → `assets/`).
+  dibuang, `/halaman/<slug>` → `<slug>.html` di semua tempat termasuk
+  `action` form dan string JS, `href="<slug>"` → `<slug>.html`,
+  `href="/"` → `index.html`, `/assets/` → `assets/`).
 
 ## Admin: hamburger HP + navbar Laporan disamakan (8 Des 2026 malam)
 
@@ -272,13 +274,28 @@ tetap utuh dan tidak terpengaruh.
   mengulang logo. Sekarang sama persis dengan navbar admin kanonis
   (Dashboard Lengkap): sidebar coklat tua + logo matahari SVG +
   "Zelva Shop", menu sama + "Laporan" aktif (emas `#FFB81C`), header
-  breadcrumb "Zelva Shop Admin / Pusat Pengelolaan Mitra", footer
+  breadcrumb "Zelva Shop Admin / Laporan Penjualan", footer
   "Hub Segar Jakarta". Isi utama Laporan (grafik, statistik, tabel)
   tidak diubah. Sidebar Manajemen Produk juga disamakan ke kanonis
   yang sama (logonya masih tertulis "TokoSegar", sekarang "Zelva Shop").
-- Catatan: sidebar 8 layar admin lainnya masih varian asli Stitch
-  masing-masing (bukan hasil penulisan ulang) — hanya Laporan dan
-  Manajemen Produk yang disamakan ke kanonis di langkah ini.
+- Sidebar + header 8 layar admin lainnya juga disamakan ke kanonis yang
+  sama (8 Des 2026 malam): Tambah Produk, Edit Produk, Konfirmasi Hapus,
+  Manajemen Kategori, Manajemen Pesanan, Manajemen Pelanggan, Manajemen
+  Pembayaran, Pengaturan Website. Menu aktif pindah ke entri halaman itu
+  (emas `#FFB81C` + `aria-current="page"`): Produk aktif di Tambah/Edit/
+  Konfirmasi Hapus, Kategori/Pesanan/Pelanggan/Pembayaran/Pengaturan aktif
+  di layarnya masing-masing. Baris kedua breadcrumb jadi nama halaman itu
+  ("Zelva Shop Admin / Manajemen Pelanggan", dst.). Header lama yang tanpa
+  breadcrumb (Pelanggan, Pembayaran, Pengaturan) dan yang masih bertuliskan
+  "TokoSegar" (Edit Produk, Konfirmasi Hapus) ikut terganti utuh; tidak ada
+  tombol aksi khusus halaman di header lama yang perlu dipertahankan. Isi
+  utama (`<main>`) kedelapan halaman tidak diubah (dicek hash,
+  byte-identik), dan `docs/` dibuat ulang dari `views/pages/*.php` dengan
+  transformasi yang sama — regenerasi penuh membuktikan hanya 8 file itu
+  yang berubah. Sekarang ke-11 layar admin memakai navbar kanonis yang sama,
+  dan baris kedua breadcrumb di Dashboard, Laporan, dan Manajemen Produk juga
+  disamakan ke nama halamannya ("Dashboard", "Laporan Penjualan",
+  "Manajemen Produk") supaya polanya sama di semua halaman.
 
 ## Jalankan lokal
 

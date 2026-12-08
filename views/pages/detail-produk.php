@@ -1,11 +1,21 @@
 <?php
 // Zelva Shop — Detail Produk (/halaman/detail-produk)
-// Layar export Google Stitch "TokoSegar" (2026-12-08), diubah ke PHP.
+// Layar export Google Stitch "Zelva Shop" (2026-12-08), diubah ke PHP.
 // Hanya atribut href yang diubah (navigasi ke /halaman/<slug>);
 // HTML, CSS, teks, dan gambar tidak diubah.
 ?>
 <!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_standard" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"surface-tint":"#006b57","outline":"#6e7a75","tertiary-container":"#996200","surface-bright":"#f3fcf5","inverse-on-surface":"#eaf3ec","background":"#f3fcf5","on-secondary":"#ffffff","on-secondary-fixed":"#121e1c","surface-container":"#e7f0e9","secondary-fixed":"#d8e5e2","surface-dim":"#d3dcd6","on-primary":"#ffffff","primary-fixed":"#97f4d9","on-secondary-fixed-variant":"#3d4947","on-secondary-container":"#586562","inverse-surface":"#2a322e","on-error-container":"#93000a","on-tertiary-container":"#ffefdf","on-tertiary-fixed":"#2a1800","primary":"#00614f","on-surface":"#151d19","secondary-container":"#d5e3df","tertiary-fixed":"#ffddb6","on-error":"#ffffff","tertiary-fixed-dim":"#ffb959","on-tertiary-fixed-variant":"#643f00","on-primary-container":"#bcffe9","on-tertiary":"#ffffff","surface":"#f3fcf5","on-surface-variant":"#3e4945","on-primary-fixed-variant":"#005141","tertiary":"#784c00","error-container":"#ffdad6","inverse-primary":"#7bd7bd","surface-container-highest":"#dce5de","secondary":"#54615e","surface-container-lowest":"#ffffff","surface-variant":"#dce5de","on-background":"#151d19","surface-container-high":"#e2eae4","on-primary-fixed":"#002019","surface-container-low":"#edf6ef","primary-fixed-dim":"#7bd7bd","secondary-fixed-dim":"#bcc9c6","outline-variant":"#bdc9c4","primary-container":"#0e7c66","error":"#ba1a1a"},borderRadius:{DEFAULT:"0.25rem",lg:"0.5rem",xl:"0.75rem",full:"9999px"},spacing:{"margin-mobile":"1rem","space-lg":"1.5rem","space-sm":"0.5rem","space-xs":"0.25rem","space-md":"1rem",margin:"2rem",gutter:"1.25rem","gutter-mobile":"0.75rem","space-xl":"2rem"},fontFamily:{"label-md":["Plus Jakarta Sans"],"body-lg":["Plus Jakarta Sans"],"label-lg":["Plus Jakarta Sans"],"headline-md":["Plus Jakarta Sans"],"body-md":["Plus Jakarta Sans"],"headline-sm":["Plus Jakarta Sans"],"body-sm":["Plus Jakarta Sans"],"headline-xl":["Plus Jakarta Sans"],"label-sm":["Plus Jakarta Sans"],"headline-lg-mobile":["Plus Jakarta Sans"],"headline-lg":["Plus Jakarta Sans"],"headline-xl-mobile":["Plus Jakarta Sans"]},fontSize:{"label-md":["12px",{lineHeight:"16px",letterSpacing:"0.02em",fontWeight:"600"}],"body-lg":["16px",{lineHeight:"24px",fontWeight:"400"}],"label-lg":["14px",{lineHeight:"20px",letterSpacing:"0.01em",fontWeight:"600"}],"headline-md":["22px",{lineHeight:"28px",fontWeight:"700"}],"body-md":["14px",{lineHeight:"20px",fontWeight:"400"}],"headline-sm":["18px",{lineHeight:"24px",fontWeight:"600"}],"body-sm":["12px",{lineHeight:"18px",fontWeight:"400"}],"headline-xl":["40px",{lineHeight:"48px",letterSpacing:"-0.02em",fontWeight:"800"}],"label-sm":["11px",{lineHeight:"14px",letterSpacing:"0.03em",fontWeight:"700"}],"headline-lg-mobile":["24px",{lineHeight:"32px",letterSpacing:"-0.01em",fontWeight:"700"}],"headline-lg":["32px",{lineHeight:"40px",letterSpacing:"-0.02em",fontWeight:"700"}],"headline-xl-mobile":["30px",{lineHeight:"38px",letterSpacing:"-0.01em",fontWeight:"800"}]}}}};</script><style>.btn-cta-press { position: relative; overflow: hidden; transition: transform 0.1s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.15s ease, background-color 0.2s ease !important; } .btn-cta-press:hover { transform: translateY(-2px); box-shadow: 0 8px 16px -4px rgba(14, 124, 102, 0.25); } .btn-cta-press:active { transform: scale(0.95) !important; box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1) !important; }</style><style id="color-theme-overrides">  :root {
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>
+/* Zelva sidebar: toggleable on all widths + proportional scaling */
+#zv-sidebar{transition:transform .25s ease;}
+body.zv-sidebar-closed #zv-sidebar{transform:translateX(-100%);}
+body.zv-sidebar-closed #zv-sidebar-backdrop{display:none!important;}
+@media (min-width:1024px){body.zv-sidebar-open .zv-shift-pad{padding-left:16rem;}body.zv-sidebar-open header.zv-shift-left{left:16rem;width:calc(100% - 16rem);}body.zv-sidebar-open #zv-sidebar-backdrop{display:none!important;}}
+@media (max-width:1023px){body.zv-sidebar-open #zv-sidebar-backdrop{display:block;}}
+@media (max-width:1023px){html{font-size:14px;}}
+@media (max-width:640px){html{font-size:12px;}}
+@media (max-width:640px){header .zv-header-row{gap:0.5rem!important;}header .zv-header-inner{padding-left:0.75rem!important;padding-right:0.75rem!important;}header .zv-header-row a span{font-size:18px!important;}}
+@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"surface-tint":"#006b57","outline":"#6e7a75","tertiary-container":"#996200","surface-bright":"#f3fcf5","inverse-on-surface":"#eaf3ec","background":"#f3fcf5","on-secondary":"#ffffff","on-secondary-fixed":"#121e1c","surface-container":"#e7f0e9","secondary-fixed":"#d8e5e2","surface-dim":"#d3dcd6","on-primary":"#ffffff","primary-fixed":"#97f4d9","on-secondary-fixed-variant":"#3d4947","on-secondary-container":"#586562","inverse-surface":"#2a322e","on-error-container":"#93000a","on-tertiary-container":"#ffefdf","on-tertiary-fixed":"#2a1800","primary":"#00614f","on-surface":"#151d19","secondary-container":"#d5e3df","tertiary-fixed":"#ffddb6","on-error":"#ffffff","tertiary-fixed-dim":"#ffb959","on-tertiary-fixed-variant":"#643f00","on-primary-container":"#bcffe9","on-tertiary":"#ffffff","surface":"#f3fcf5","on-surface-variant":"#3e4945","on-primary-fixed-variant":"#005141","tertiary":"#784c00","error-container":"#ffdad6","inverse-primary":"#7bd7bd","surface-container-highest":"#dce5de","secondary":"#54615e","surface-container-lowest":"#ffffff","surface-variant":"#dce5de","on-background":"#151d19","surface-container-high":"#e2eae4","on-primary-fixed":"#002019","surface-container-low":"#edf6ef","primary-fixed-dim":"#7bd7bd","secondary-fixed-dim":"#bcc9c6","outline-variant":"#bdc9c4","primary-container":"#0e7c66","error":"#ba1a1a"},borderRadius:{DEFAULT:"0.25rem",lg:"0.5rem",xl:"0.75rem",full:"9999px"},spacing:{"margin-mobile":"1rem","space-lg":"1.5rem","space-sm":"0.5rem","space-xs":"0.25rem","space-md":"1rem",margin:"2rem",gutter:"1.25rem","gutter-mobile":"0.75rem","space-xl":"2rem"},fontFamily:{"label-md":["Plus Jakarta Sans"],"body-lg":["Plus Jakarta Sans"],"label-lg":["Plus Jakarta Sans"],"headline-md":["Plus Jakarta Sans"],"body-md":["Plus Jakarta Sans"],"headline-sm":["Plus Jakarta Sans"],"body-sm":["Plus Jakarta Sans"],"headline-xl":["Plus Jakarta Sans"],"label-sm":["Plus Jakarta Sans"],"headline-lg-mobile":["Plus Jakarta Sans"],"headline-lg":["Plus Jakarta Sans"],"headline-xl-mobile":["Plus Jakarta Sans"]},fontSize:{"label-md":["12px",{lineHeight:"16px",letterSpacing:"0.02em",fontWeight:"600"}],"body-lg":["16px",{lineHeight:"24px",fontWeight:"400"}],"label-lg":["14px",{lineHeight:"20px",letterSpacing:"0.01em",fontWeight:"600"}],"headline-md":["22px",{lineHeight:"28px",fontWeight:"700"}],"body-md":["14px",{lineHeight:"20px",fontWeight:"400"}],"headline-sm":["18px",{lineHeight:"24px",fontWeight:"600"}],"body-sm":["12px",{lineHeight:"18px",fontWeight:"400"}],"headline-xl":["40px",{lineHeight:"48px",letterSpacing:"-0.02em",fontWeight:"800"}],"label-sm":["11px",{lineHeight:"14px",letterSpacing:"0.03em",fontWeight:"700"}],"headline-lg-mobile":["24px",{lineHeight:"32px",letterSpacing:"-0.01em",fontWeight:"700"}],"headline-lg":["32px",{lineHeight:"40px",letterSpacing:"-0.02em",fontWeight:"700"}],"headline-xl-mobile":["30px",{lineHeight:"38px",letterSpacing:"-0.01em",fontWeight:"800"}]}}}};</script><style>.btn-cta-press { position: relative; overflow: hidden; transition: transform 0.1s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.15s ease, background-color 0.2s ease !important; } .btn-cta-press:hover { transform: translateY(-2px); box-shadow: 0 8px 16px -4px rgba(14, 124, 102, 0.25); } .btn-cta-press:active { transform: scale(0.95) !important; box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1) !important; }</style><style id="color-theme-overrides">  :root {
     --primary-color: #7A3E00 !important;
   }
   body, main, .bg-surface, .bg-background {
@@ -67,27 +77,27 @@
   [style*="rgb(0, 107, 87)"] {
     color: #7A3E00 !important;
     background-color: #FFF8E1 !important;
-  }</style></head><body class="bg-surface font-body-md text-on-surface antialiased" style="--primary-color: #7A3E00; background-color: rgb(255, 253, 249); color: rgb(47, 20, 0);"><header class="fixed top-0 left-0 right-0 z-50 bg-surface-container-lowest/95 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-28 max-w-7xl mx-auto px-margin flex flex-col justify-between py-space-sm"><div class="flex items-center gap-space-lg"><a href="/" class="flex items-center gap-space-sm shrink-0 cursor-pointer"><svg class="h-8 w-8 shrink-0" viewBox="0 0 64 64" role="img" aria-label="Zelva Shop Brand Logo"><g stroke="#FF8F00" stroke-width="4" stroke-linecap="round"><line x1="32" y1="4" x2="32" y2="12"/><line x1="32" y1="52" x2="32" y2="60"/><line x1="4" y1="32" x2="12" y2="32"/><line x1="52" y1="32" x2="60" y2="32"/><line x1="12" y1="12" x2="18" y2="18"/><line x1="46" y1="46" x2="52" y2="52"/><line x1="12" y1="52" x2="18" y2="46"/><line x1="46" y1="18" x2="52" y2="12"/></g><circle cx="32" cy="32" r="17" fill="#FFC93C" stroke="#7A3E00" stroke-width="2.5"/><circle cx="23" cy="34" r="2" fill="#FFAB91" opacity="0.7"/><circle cx="41" cy="34" r="2" fill="#FFAB91" opacity="0.7"/><path d="M24 30 q3 -3.5 6 0" fill="none" stroke="#7A3E00" stroke-width="2.5" stroke-linecap="round"/><path d="M34 30 q3 -3.5 6 0" fill="none" stroke="#7A3E00" stroke-width="2.5" stroke-linecap="round"/><path d="M24 36 q8 7 16 0" fill="none" stroke="#7A3E00" stroke-width="2.5" stroke-linecap="round"/></svg><span class="font-headline-sm text-headline-sm text-primary" style="color: rgb(122, 62, 0); font-weight: 800;">Zelva Shop</span></a><div class="hidden lg:flex items-center gap-space-xs px-space-sm py-space-xs bg-surface-container-low rounded-full" style="background-color: rgb(255, 248, 225);"><span class="material-symbols-outlined text-primary text-body-md" style="color: rgb(122, 62, 0);">location_on</span><span class="font-body-sm text-body-sm text-on-surface-variant">Dikirim ke:</span><span class="font-label-md text-label-md text-on-surface">Jakarta Selatan</span><span class="material-symbols-outlined text-on-surface-variant text-body-sm">expand_more</span></div><div class="flex-1 max-w-2xl relative"><div class="flex items-center bg-surface-container-low rounded-full px-space-md py-space-xs"><span class="material-symbols-outlined text-outline text-body-lg mr-space-sm">search</span><input class="w-full bg-transparent border-0 focus:outline-none font-body-sm text-body-sm text-on-surface placeholder:text-outline" placeholder="Cari sayur hidroponik, salmon segar, apel fuji..." type="text"><button class="bg-primary-container text-on-primary hover:bg-primary font-label-md text-label-md px-space-md py-space-xs rounded-full transition-colors shrink-0" style="background-color: rgb(255, 184, 28); color: rgb(122, 62, 0); font-weight: 700;">Cari</button></div></div><div class="flex items-center gap-space-md shrink-0"><button aria-label="Notifikasi" class="relative p-space-xs text-on-surface-variant hover:text-primary transition-colors"><span class="material-symbols-outlined">notifications</span><span class="absolute top-1 right-1 w-2 h-2 bg-error rounded-full"></span></button><button aria-label="Favorit" class="p-space-xs text-on-surface-variant hover:text-primary transition-colors"><span class="material-symbols-outlined">favorite</span></button><a aria-label="Keranjang Belanja" href="/halaman/keranjang" class="relative p-space-xs text-on-surface-variant hover:text-primary transition-colors"><span class="material-symbols-outlined">shopping_bag</span><span class="absolute -top-1 -right-1 bg-primary text-on-primary font-label-sm text-label-sm w-5 h-5 rounded-full flex items-center justify-center" style="background-color: rgb(255, 184, 28); color: rgb(122, 62, 0); font-weight: 700;">3</span></a><div class="flex items-center gap-space-xs pl-space-sm border-l border-surface-container-high cursor-pointer"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxpv7YDN5X9R0Hk3lYBl2MzTNQ12RsiNWt-vj25aGk38XYhRIzXjCVQFqtj04Fo_1-e4hYWQQOMpimQtpxEWpiIV_50kNE752HEc16TYEb3KkjI6hQtYJK_lSKhs_u_vFuaopeR8BPN2kqQf3CBNry-JFEibTsyZgbT6rekv8pu7M5zIUuLQm4TcwWZp28zNRZg7tE0QyqQMiLhkLmKwfq-_koIQXOK1M5YEfHVQI-"><span class="hidden md:inline font-label-md text-label-md text-on-surface">Budi S.</span><span class="material-symbols-outlined text-on-surface-variant text-body-sm">expand_more</span></div></div></div><nav class="flex items-center gap-space-lg overflow-x-auto whitespace-nowrap py-space-xs" data-active-classes="text-primary font-bold"><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="tokosegar-katalog-produk-pangan-segar" href="/halaman/katalog">Semua Kategori</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="tokosegar-detail-produk-pangan-segar" href="/halaman/detail-produk">Detail Produk</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="flash-sale" href="/halaman/katalog">Flash Sale Diskon 70%</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="kategori-sayur" href="/halaman/katalog">Sayur Organik</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="kategori-buah" href="/halaman/katalog">Buah Segar</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="kategori-daging" href="/halaman/katalog">Daging &amp; Ayam</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="kategori-seafood" href="/halaman/katalog">Seafood</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="kebutuhan-dapur" href="/halaman/katalog">Kebutuhan Dapur</a></nav></div></header><main class="w-full pt-28 bg-surface"><div class="flex flex-col w-full">
-<!-- Micro Breadcrumb & Harvest Status Banner -->
+  }</style></head><body class="bg-surface font-body-md text-on-surface antialiased" style="--primary-color: #7A3E00; background-color: rgb(255, 253, 249); color: rgb(47, 20, 0);"><aside id="zv-sidebar" class="fixed left-0 top-0 h-full w-64 z-50 flex flex-col justify-between py-space-md" style="background-color: rgb(122, 62, 0); color: rgb(255, 248, 225);"><div class="flex flex-col gap-space-lg"><div class="px-space-md flex items-center gap-space-sm"><svg class="h-8 w-8 shrink-0" viewBox="0 0 64 64" role="img" aria-label="Zelva Shop Brand Logo"><g stroke="#FF8F00" stroke-width="4" stroke-linecap="round"><line x1="32" y1="4" x2="32" y2="12"/><line x1="32" y1="52" x2="32" y2="60"/><line x1="4" y1="32" x2="12" y2="32"/><line x1="52" y1="32" x2="60" y2="32"/><line x1="12" y1="12" x2="18" y2="18"/><line x1="46" y1="46" x2="52" y2="52"/><line x1="12" y1="52" x2="18" y2="46"/><line x1="46" y1="18" x2="52" y2="12"/></g><circle cx="32" cy="32" r="17" fill="#FFC93C" stroke="#7A3E00" stroke-width="2.5"/><circle cx="23" cy="34" r="2" fill="#FFAB91" opacity="0.7"/><circle cx="41" cy="34" r="2" fill="#FFAB91" opacity="0.7"/><path d="M24 30 q3 -3.5 6 0" fill="none" stroke="#7A3E00" stroke-width="2.5" stroke-linecap="round"/><path d="M34 30 q3 -3.5 6 0" fill="none" stroke="#7A3E00" stroke-width="2.5" stroke-linecap="round"/><path d="M24 36 q8 7 16 0" fill="none" stroke="#7A3E00" stroke-width="2.5" stroke-linecap="round"/></svg><span class="font-headline-sm text-headline-sm">Zelva Shop</span></div><nav class="flex flex-col gap-1 px-space-sm"><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-outline-variant hover:bg-surface-container-high/10 hover:text-on-primary transition-colors" href="/"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-body-lg">home</span><span class="font-label-lg text-label-lg">Beranda</span></div></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-outline-variant hover:bg-surface-container-high/10 hover:text-on-primary transition-colors" href="/halaman/katalog"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-body-lg">grid_view</span><span class="font-label-lg text-label-lg">Katalog</span></div></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-outline-variant hover:bg-surface-container-high/10 hover:text-on-primary transition-colors" href="/halaman/keranjang"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-body-lg">shopping_bag</span><span class="font-label-lg text-label-lg">Keranjang</span></div></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-outline-variant hover:bg-surface-container-high/10 hover:text-on-primary transition-colors" href="/halaman/checkout"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-body-lg">shopping_cart_checkout</span><span class="font-label-lg text-label-lg">Checkout</span></div></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-outline-variant hover:bg-surface-container-high/10 hover:text-on-primary transition-colors" href="/halaman/riwayat"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-body-lg">receipt_long</span><span class="font-label-lg text-label-lg">Riwayat Pesanan</span></div></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-outline-variant hover:bg-surface-container-high/10 hover:text-on-primary transition-colors" href="/halaman/profil"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-body-lg">person</span><span class="font-label-lg text-label-lg">Profil</span></div></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-outline-variant hover:bg-surface-container-high/10 hover:text-on-primary transition-colors" href="/halaman/login"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-body-lg">login</span><span class="font-label-lg text-label-lg">Login / Daftar</span></div></a></nav><div class="flex flex-col gap-1 px-space-sm"><span class="px-space-md font-label-md text-label-md" style="color: rgba(255, 248, 225, 0.7);">Kategori</span><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-outline-variant hover:bg-surface-container-high/10 hover:text-on-primary transition-colors" href="/halaman/katalog"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-body-lg">label</span><span class="font-label-lg text-label-lg">Elektronik</span></div></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-outline-variant hover:bg-surface-container-high/10 hover:text-on-primary transition-colors" href="/halaman/katalog"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-body-lg">label</span><span class="font-label-lg text-label-lg">Fashion</span></div></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-outline-variant hover:bg-surface-container-high/10 hover:text-on-primary transition-colors" href="/halaman/katalog"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-body-lg">label</span><span class="font-label-lg text-label-lg">Sepatu &amp; Olahraga</span></div></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-outline-variant hover:bg-surface-container-high/10 hover:text-on-primary transition-colors" href="/halaman/katalog"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-body-lg">label</span><span class="font-label-lg text-label-lg">Rumah Tangga</span></div></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-outline-variant hover:bg-surface-container-high/10 hover:text-on-primary transition-colors" href="/halaman/katalog"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-body-lg">label</span><span class="font-label-lg text-label-lg">Kecantikan &amp; Perawatan</span></div></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-outline-variant hover:bg-surface-container-high/10 hover:text-on-primary transition-colors" href="/halaman/katalog"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-body-lg">label</span><span class="font-label-lg text-label-lg">Aksesoris</span></div></a></div></div><div class="px-space-sm flex flex-col gap-1"><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-outline-variant hover:bg-surface-container-high/10 hover:text-on-primary transition-colors" href="/halaman/admin"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-body-lg">admin_panel_settings</span><span class="font-label-lg text-label-lg">Admin</span></div></a><span class="px-space-md font-body-sm text-body-sm" style="color: rgba(255, 248, 225, 0.6);">Zelva Shop &mdash; Toko Barang</span></div></aside><div id="zv-sidebar-backdrop" class="fixed inset-0 bg-black/50 z-40" style="display:none" aria-hidden="true"></div><header class="fixed top-0 left-0 right-0 z-50 bg-surface-container-lowest/95 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] zv-shift-left"><div class="h-16 max-w-7xl mx-auto px-margin zv-header-inner flex flex-col justify-between py-space-sm"><div class="flex items-center gap-space-lg min-w-0 zv-header-row"><button id="zv-menu-btn" type="button" aria-label="Buka menu" aria-expanded="true" class="shrink-0 p-2 rounded-lg bg-[#FFB81C] text-[#7A3E00] hover:bg-[#FF8F00] hover:text-white transition-colors flex items-center justify-center"><span class="material-symbols-outlined">menu</span></button><a href="/" class="flex items-center gap-space-sm shrink-0 cursor-pointer"><svg class="h-8 w-8 shrink-0" viewBox="0 0 64 64" role="img" aria-label="Zelva Shop Brand Logo"><g stroke="#FF8F00" stroke-width="4" stroke-linecap="round"><line x1="32" y1="4" x2="32" y2="12"/><line x1="32" y1="52" x2="32" y2="60"/><line x1="4" y1="32" x2="12" y2="32"/><line x1="52" y1="32" x2="60" y2="32"/><line x1="12" y1="12" x2="18" y2="18"/><line x1="46" y1="46" x2="52" y2="52"/><line x1="12" y1="52" x2="18" y2="46"/><line x1="46" y1="18" x2="52" y2="12"/></g><circle cx="32" cy="32" r="17" fill="#FFC93C" stroke="#7A3E00" stroke-width="2.5"/><circle cx="23" cy="34" r="2" fill="#FFAB91" opacity="0.7"/><circle cx="41" cy="34" r="2" fill="#FFAB91" opacity="0.7"/><path d="M24 30 q3 -3.5 6 0" fill="none" stroke="#7A3E00" stroke-width="2.5" stroke-linecap="round"/><path d="M34 30 q3 -3.5 6 0" fill="none" stroke="#7A3E00" stroke-width="2.5" stroke-linecap="round"/><path d="M24 36 q8 7 16 0" fill="none" stroke="#7A3E00" stroke-width="2.5" stroke-linecap="round"/></svg><span class="font-headline-sm text-headline-sm text-primary" style="color: rgb(122, 62, 0); font-weight: 800;">Zelva Shop</span></a><div class="hidden lg:flex items-center gap-space-xs px-space-sm py-space-xs bg-surface-container-low rounded-full" style="background-color: rgb(255, 248, 225);"><span class="material-symbols-outlined text-primary text-body-md" style="color: rgb(122, 62, 0);">location_on</span><span class="font-body-sm text-body-sm text-on-surface-variant">Dikirim ke:</span><span class="font-label-md text-label-md text-on-surface">Jakarta Selatan</span><span class="material-symbols-outlined text-on-surface-variant text-body-sm">expand_more</span></div><div class="flex-1 max-w-2xl relative min-w-0"><div class="flex items-center bg-surface-container-low rounded-full px-space-md py-space-xs"><span class="material-symbols-outlined text-outline text-body-lg mr-space-sm">search</span><input class="w-full min-w-0 bg-transparent border-0 focus:outline-none font-body-sm text-body-sm text-on-surface placeholder:text-outline" placeholder="Cari headphone, sepatu lari, tas kulit..." type="text"><button class="bg-primary-container text-on-primary hover:bg-primary font-label-md text-label-md px-space-md py-space-xs rounded-full transition-colors shrink-0" style="background-color: rgb(255, 184, 28); color: rgb(122, 62, 0); font-weight: 700;">Cari</button></div></div><div class="flex items-center gap-space-md shrink-0"><button aria-label="Notifikasi" class="relative p-space-xs text-on-surface-variant hover:text-primary transition-colors"><span class="material-symbols-outlined">notifications</span><span class="absolute top-1 right-1 w-2 h-2 bg-error rounded-full"></span></button><button aria-label="Favorit" class="p-space-xs text-on-surface-variant hover:text-primary transition-colors"><span class="material-symbols-outlined">favorite</span></button><a aria-label="Keranjang Belanja" href="/halaman/keranjang" class="relative p-space-xs text-on-surface-variant hover:text-primary transition-colors"><span class="material-symbols-outlined">shopping_bag</span><span class="absolute -top-1 -right-1 bg-primary text-on-primary font-label-sm text-label-sm w-5 h-5 rounded-full flex items-center justify-center" style="background-color: rgb(255, 184, 28); color: rgb(122, 62, 0); font-weight: 700;">3</span></a><div class="flex items-center gap-space-xs pl-space-sm border-l border-surface-container-high cursor-pointer"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxpv7YDN5X9R0Hk3lYBl2MzTNQ12RsiNWt-vj25aGk38XYhRIzXjCVQFqtj04Fo_1-e4hYWQQOMpimQtpxEWpiIV_50kNE752HEc16TYEb3KkjI6hQtYJK_lSKhs_u_vFuaopeR8BPN2kqQf3CBNry-JFEibTsyZgbT6rekv8pu7M5zIUuLQm4TcwWZp28zNRZg7tE0QyqQMiLhkLmKwfq-_koIQXOK1M5YEfHVQI-"><span class="hidden md:inline font-label-md text-label-md text-on-surface">Budi S.</span><span class="material-symbols-outlined text-on-surface-variant text-body-sm">expand_more</span></div></div></div></div></header><main class="w-full pt-16 bg-surface zv-shift-pad"><div class="flex flex-col w-full">
+<!-- Micro Breadcrumb & Status Banner -->
 <section class="max-w-7xl mx-auto w-full px-margin py-space-sm">
 <div class="flex flex-wrap items-center justify-between gap-y-space-xs text-body-sm font-body-sm">
 <nav aria-label="Breadcrumb" class="flex flex-wrap items-center gap-space-xs text-on-surface-variant">
 <a class="hover:text-primary transition-colors" href="/">Beranda</a>
 <span class="material-symbols-outlined text-outline text-[16px]">chevron_right</span>
-<a class="hover:text-primary transition-colors" href="/halaman/katalog">Buah Segar Lokal &amp; Impor</a>
+<a class="hover:text-primary transition-colors" href="/halaman/katalog">Fashion Pria &amp; Wanita</a>
 <span class="material-symbols-outlined text-outline text-[16px]">chevron_right</span>
-<a class="hover:text-primary transition-colors" href="/halaman/katalog">Buah Tropis</a>
+<a class="hover:text-primary transition-colors" href="/halaman/katalog">Elektronik</a>
 <span class="material-symbols-outlined text-outline text-[16px]">chevron_right</span>
-<span class="text-on-surface font-label-md font-semibold truncate max-w-xs md:max-w-md">Alpukat Mentega Super Probolinggo 1kg</span>
+<span class="text-on-surface font-label-md font-semibold truncate max-w-xs md:max-w-md">Headphone Wireless ANC</span>
 </nav>
 <div class="flex items-center gap-space-xs">
 <span class="inline-flex items-center gap-1 bg-surface-container px-space-sm py-1 rounded-full text-primary font-label-sm text-label-sm" style="background-color: rgb(255, 248, 225); color: rgb(122, 62, 0); font-weight: 700;">
 <span class="material-symbols-outlined text-[15px]" style="color: rgb(230, 126, 0); font-variation-settings: &quot;FILL&quot; 1;">eco</span>
-          Panen Subuh Hari Ini
+          Stok Tersedia Hari Ini
         </span>
 <span class="inline-flex items-center gap-1 bg-surface-container-low text-secondary px-space-sm py-1 rounded-full font-label-sm text-label-sm" style="background-color: rgb(255, 248, 225); color: rgb(122, 62, 0); font-weight: 600;">
 <span class="material-symbols-outlined text-[15px]" style="color: rgb(230, 126, 0);">verified</span>
-          Bebas Residu Pestisida
+          Garansi Original 100%
         </span>
 </div>
 </div>
@@ -101,26 +111,26 @@
 <!-- Thumbnail Strip -->
 <div class="flex sm:flex-col gap-space-sm overflow-x-auto sm:overflow-visible shrink-0 pb-2 sm:pb-0" id="thumb-strip">
 <button class="thumb-btn relative w-16 h-16 rounded-xl overflow-hidden shadow-sm bg-surface-container ring-2 ring-primary transition-all duration-200" onclick="switchPhoto(this, 0)" style="box-shadow: rgb(230, 126, 0) 0px 0px 0px 2px; --tw-ring-color: #E67E00;">
-<img class="w-full h-full object-cover" data-alt="Close-up of premium Indonesian Probolinggo butter avocados with glossy green textured skin resting on farm burlap, soft ambient morning light, authentic produce photography, natural colors." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0wyPwIHJpqrK21gpjM1VMPQfSyyu7F-S9LsTsJNFIOqpwZ7tvNVlie9oE1AOKEkvIMGzgObZo0dHNuPUVDVTFl3VB_Lx4vz4CrtH_kcUKRSy4TgeeTqYf718Q_5Ei2zXIEduhpRryz9mu93yp8pOcvf1IpeVbqIcDBYRc1-yguBXsGxRZGadw9xvh-7m6tqAtnenCv6vy9U08-MLNToOVQIVZXr_2e5H74o4NwbR9">
+<img class="w-full h-full object-cover" data-alt="Produk Zelva Shop" src="/assets/products/sepatu-teal.png">
 </button>
 <button class="thumb-btn relative w-16 h-16 rounded-xl overflow-hidden shadow-sm bg-surface-container ring-1 ring-surface-container-high hover:ring-primary/60 transition-all duration-200" onclick="switchPhoto(this, 1)">
-<img class="w-full h-full object-cover" data-alt="Cut open ripe butter avocado showing thick creamy golden-yellow flesh with tiny brown pit and lush velvety texture on a bright white wooden kitchen counter." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7ySVufHhW2lPHCjSq9L2_VLPzzCiY3j_vXn_cZUaAyZDP14nMpRMgeJXdEPXm4wjKG-nLLEhNbxLVmOZhB_nrlH4vc-qcW1B5Kr1RO-KJJ2g9wna3cQ7HC05vYoXsO5m0N06VwgGL9WvtRtAGq6XFozZz2d74Flbsz3_EILeI3ie62YUI7NQVeH16G2GpROFrUHs0dqIOUd0FFDOhDYU9lMThF0PDqh2SCypat2ps">
+<img class="w-full h-full object-cover" data-alt="Produk Zelva Shop" src="/assets/products/hardcase.png">
 </button>
 <button class="thumb-btn relative w-16 h-16 rounded-xl overflow-hidden shadow-sm bg-surface-container ring-1 ring-surface-container-high hover:ring-primary/60 transition-all duration-200" onclick="switchPhoto(this, 2)">
-<img class="w-full h-full object-cover" data-alt="Eco-friendly kraft paper box and fruit net packaging bearing TokoSegar green label containing three pristine ripe butter avocados with fresh moisture droplets." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0qTzhPJO155RBafcY05zitRT2U7CCUOemXiP7xSSVeoC7C5mr_iO5YT2tm11AyqCJaKYltATJhs21KdSLcCybDoFCVklVHNIjoztEKLiFW_33pmwUqVXKMqGucRUv4rTfy_ephABbf0ijLja6n82dhGTLU_1tc9xXhcdLFcJpB9D3bCNNitkuCrrHcypm7jo9BKNZDW5ophEkYRt07CAUH1hdqm3HguhAzvtM-B1V">
+<img class="w-full h-full object-cover" data-alt="Produk Zelva Shop" src="/assets/products/sepatu-teal.png">
 </button>
 <button class="thumb-btn relative w-16 h-16 rounded-xl overflow-hidden shadow-sm bg-surface-container ring-1 ring-surface-container-high hover:ring-primary/60 transition-all duration-200" onclick="switchPhoto(this, 3)">
-<img class="w-full h-full object-cover" data-alt="Artisanal sourdough toast topped with sliced creamy avocado, poached egg, chili flakes and fresh green herbs beside a creamy fresh avocado smoothie glass in morning breakfast setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuChXXLk9OmGDh3tmP78mOCFbl0gcqNdR9PkYWqLFzc3ePEZmwEesMtUm8j5qcj02gGVbM95nTgrFmKqYcyeOiuBwNN4kGcwO4VdwV8cBIKCsWscS-G1AcL0wnA7XaqhHrp-w9SQTGKS8ZtLvV4ru5od03Ujkd6dOk7wPUGxnZOf-vnzJuDtBsfp8t0uHTdwSsCDHiYhRuKx5uC-WkfUuFSeypRU5Y5BaUNwffyL7hvF">
+<img class="w-full h-full object-cover" data-alt="Produk Zelva Shop" src="/assets/products/sepatu-teal.png">
 </button>
 <button class="thumb-btn relative w-16 h-16 rounded-xl overflow-hidden shadow-sm bg-surface-container ring-1 ring-surface-container-high hover:ring-primary/60 transition-all duration-200" onclick="switchPhoto(this, 4)">
-<img class="w-full h-full object-cover" data-alt="Friendly local Indonesian farmer smiling in lush green highland avocado plantation in Probolinggo holding fresh harvest basket under bright natural sunlight." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgJdbaWMj_QLS5U1fUal511VhulXbNP3tS1nObhyOPCAhdTrDrgancQWNwQZ5wnafYJ94e0xmy__FB1Gnbj27dLWLSw08DR7tK3jYdM1nGhG2ee2EYrGaLcftqufMn6inPs72n2TMnwe3vnmwAndPmxawIjoxMTHGVuWV_oivjfrNe5wbX094yFundm0AMplKBZWz5bBp_ivPp0fSg4dSyPgfUMGdspeaU93f1skh7">
+<img class="w-full h-full object-cover" data-alt="Produk Zelva Shop" src="/assets/products/sepatu-teal.png">
 </button>
 </div>
 <!-- Main Image Canvas -->
 <div class="relative flex-1 rounded-2xl overflow-hidden bg-surface-container-lowest shadow-md aspect-square group">
-<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Stunning hero photo of Alpukat Mentega Super Organik Probolinggo Grade A, sliced in half showing luscious custard-like yellow meat with minimal fiber and whole fruit next to it with water droplets, professional food styling with deep emerald accents." id="main-product-img" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBiU628LIdQOUi9u8JdL6usK5_eM_V30FtCrntc8SETN95vUTSgCmURuZ4fcOgQJ_eVFVObnxUQ2XapJqUljLirJpGGpVSH6z2L2aAXQbR2w8P5gzt0fdFgJbvHBfcLkGvLOWXjrwU0vT0gpm91dBRZwhmL0TBp_0MHzCNbeXeOww-uB7tsA7OEZOUFEL3JHvN1RJ7lFMPVi5Ef6kz38X2cJif6KAolCs-wNTiDHmWO">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Toko online Zelva Shop — elektronik, fashion, dan sepatu pilihan" id="main-product-img" src="/assets/products/headphone-hitam.png">
 <!-- Floating Badges Top -->
-<div class="absolute top-3 left-3 flex flex-col gap-1.5 items-start"><span class="font-label-sm text-label-sm px-2.5 py-1 rounded-full shadow-sm flex items-center gap-1 font-bold" style="background-color: rgb(255, 184, 28); color: rgb(122, 62, 0);"><span class="material-symbols-outlined text-[14px]">local_fire_department</span>Terlaris Buah Tropis</span><span class="font-label-sm text-label-sm px-2.5 py-1 rounded-full shadow-sm flex items-center gap-1 font-bold" style="background-color: rgb(255, 184, 28); color: rgb(122, 62, 0);"><span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>100% Garansi Matang &amp; Gurih</span></div>
+<div class="absolute top-3 left-3 flex flex-col gap-1.5 items-start"><span class="font-label-sm text-label-sm px-2.5 py-1 rounded-full shadow-sm flex items-center gap-1 font-bold" style="background-color: rgb(255, 184, 28); color: rgb(122, 62, 0);"><span class="material-symbols-outlined text-[14px]">local_fire_department</span>Terlaris Elektronik</span><span class="font-label-sm text-label-sm px-2.5 py-1 rounded-full shadow-sm flex items-center gap-1 font-bold" style="background-color: rgb(255, 184, 28); color: rgb(122, 62, 0);"><span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>100% Garansi Original</span></div>
 <!-- Floating Action Icons Top Right -->
 <div class="absolute top-3 right-3 flex flex-col gap-2">
 <button aria-label="Simpan Favorit" class="w-9 h-9 rounded-full bg-surface-container-lowest/90 backdrop-blur-md text-on-surface-variant hover:text-error flex items-center justify-center shadow-md transition-colors" onclick="this.classList.toggle('text-error')">
@@ -142,8 +152,8 @@
 <div class="flex items-center gap-2 p-2.5 rounded-xl bg-surface-container-lowest shadow-sm">
 <span class="material-symbols-outlined text-primary text-[22px]" style="color: rgb(230, 126, 0);">photo_camera</span>
 <div>
-<p class="font-label-sm text-label-sm text-on-surface">Foto Asli Panen</p>
-<p class="font-body-sm text-body-sm text-on-surface-variant">Dari kebun mitra Probolinggo</p>
+<p class="font-label-sm text-label-sm text-on-surface">Foto Asli Promo</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Dari gudang Zelva Shop</p>
 </div>
 </div>
 <div class="flex items-center gap-2 p-2.5 rounded-xl bg-surface-container-lowest shadow-sm">
@@ -165,10 +175,10 @@
 <span class="material-symbols-outlined text-[16px]" style="color: rgb(230, 126, 0); font-variation-settings: &quot;FILL&quot; 1;">verified</span>
               Mitra Tani Probolinggo, Jawa Timur
             </span>
-<span class="text-on-surface-variant text-body-sm">• Langsung Dari Petani</span>
+<span class="text-on-surface-variant text-body-sm">• Langsung Dari Pemasok</span>
 </div>
 <!-- Product Title -->
-<h1 class="font-headline-md text-headline-md text-on-surface tracking-tight leading-snug">Alpukat Mentega Super Organik Probolinggo Grade A (Isi 3–4 Buah/Kg) — Zelva Fresh</h1>
+<h1 class="font-headline-md text-headline-md text-on-surface tracking-tight leading-snug">Headphone Wireless ANC — Zelva Shop</h1>
 <!-- Ratings & Metrics Row -->
 <div class="flex flex-wrap items-center gap-x-4 gap-y-2 pt-1 pb-2 border-b border-surface-container">
 <div class="flex items-center gap-1">
@@ -178,7 +188,7 @@
 </div>
 <span class="text-outline-variant">•</span>
 <div class="font-body-sm text-body-sm text-on-surface-variant">
-              Terjual <span class="font-label-md text-label-md text-on-surface">3.800+ kg</span>
+              Terjual <span class="font-label-md text-label-md text-on-surface">3.800+ pcs</span>
 </div>
 <span class="text-outline-variant">•</span>
 <a class="font-label-md text-label-md text-primary hover:underline flex items-center gap-1" href="#tab-ulasan" style="color: rgb(122, 62, 0);">
@@ -200,7 +210,7 @@
               Rp46.000
             </span>
 </div>
-<div class="flex items-center gap-1.5 text-tertiary font-label-sm text-label-sm"><span class="material-symbols-outlined text-[17px]" style="color: rgb(230, 126, 0);">savings</span><span style="color: rgb(122, 62, 0);">Hemat Rp16.100 per kg • Ekstra Cashback 5% Koin Zelva Shop</span></div>
+<div class="flex items-center gap-1.5 text-tertiary font-label-sm text-label-sm"><span class="material-symbols-outlined text-[17px]" style="color: rgb(230, 126, 0);">savings</span><span style="color: rgb(122, 62, 0);">Hemat Rp16.100 • Ekstra Cashback 5% Koin Zelva Shop</span></div>
 </div>
 <!-- Variants Section -->
 <div class="flex flex-col gap-space-md">
@@ -208,26 +218,24 @@
 <div class="flex flex-col gap-2">
 <div class="flex items-center justify-between">
 <span class="font-label-md text-label-md text-on-surface">Pilih Berat Kemasan:</span>
-<span class="font-body-sm text-body-sm text-primary font-semibold" id="selected-weight-label" style="color: rgb(122, 62, 0); font-weight: 700;">1 kg (3-4 buah)</span>
+<span class="font-body-sm text-body-sm text-primary font-semibold" id="selected-weight-label" style="color: rgb(122, 62, 0); font-weight: 700;">Hitam</span>
 </div>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
-<button class="weight-btn p-2.5 rounded-xl bg-surface-container-lowest text-left shadow-sm hover:shadow transition-all ring-1 ring-surface-container-high" onclick="selectWeight(this, '500g', 16500, 25000, '500 gram (2 buah)')">
-<span class="font-label-md text-label-md text-on-surface block">500 gram</span>
-<span class="font-body-sm text-body-sm text-on-surface-variant block">2 buah</span>
+<button class="weight-btn p-2.5 rounded-xl bg-surface-container-lowest text-left shadow-sm hover:shadow transition-all ring-1 ring-surface-container-high" onclick="selectWeight(this, 'hitam', 16500, 25000, 'Hitam Matte')">
+<span class="font-label-md text-label-md text-on-surface block">Hitam</span> <span class="font-body-sm text-body-sm text-on-surface-variant block">Matte</span>
 <span class="font-label-sm text-label-sm text-primary block mt-1">Rp16.500</span>
 </button>
-<button class="weight-btn p-2.5 rounded-xl bg-surface-container text-left shadow-sm transition-all ring-2 ring-primary" onclick="selectWeight(this, '1kg', 29900, 46000, '1 kg (3-4 buah)')" style="background-color: rgb(255, 248, 225); border: 2px solid rgb(230, 126, 0);">
-<span class="font-label-md text-label-md text-primary font-bold block" style="color: rgb(122, 62, 0); font-weight: 700;">1 kg</span>
-<span class="font-body-sm text-body-sm text-on-surface-variant block">3-4 buah</span>
+<button class="weight-btn p-2.5 rounded-xl bg-surface-container text-left shadow-sm transition-all ring-2 ring-primary" onclick="selectWeight(this, 'putih', 29900, 46000, 'Putih Biru Navy')" style="background-color: rgb(255, 248, 225); border: 2px solid rgb(230, 126, 0);">
+<span class="font-label-md text-label-md text-primary font-bold block" style="color: rgb(122, 62, 0); font-weight: 700;">Putih</span> <span class="font-body-sm text-body-sm text-on-surface-variant block">Biru Navy</span>
 <span class="font-label-sm text-label-sm text-primary font-bold block mt-1" style="color: rgb(230, 126, 0); font-weight: 700;">Rp29.900</span>
 </button>
-<button class="weight-btn p-2.5 rounded-xl bg-surface-container-lowest text-left shadow-sm hover:shadow transition-all ring-1 ring-surface-container-high" onclick="selectWeight(this, '2kg', 57000, 89000, '2 kg (Hemat Keluarga)')">
-<span class="font-label-md text-label-md text-on-surface block">2 kg</span>
-<span class="font-body-sm text-body-sm text-on-surface-variant block">6-8 buah</span>
+<button class="weight-btn p-2.5 rounded-xl bg-surface-container-lowest text-left shadow-sm hover:shadow transition-all ring-1 ring-surface-container-high" onclick="selectWeight(this, '2pcs', 57000, 89000, '2 pcs (Hemat)')">
+<span class="font-label-md text-label-md text-on-surface block">2 pcs</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant block">Abu-abu</span>
 <span class="font-label-sm text-label-sm text-primary block mt-1">Rp57.000</span>
 </button>
-<button class="weight-btn p-2.5 rounded-xl bg-surface-container-lowest text-left shadow-sm hover:shadow transition-all ring-1 ring-surface-container-high" onclick="selectWeight(this, '5kg', 139000, 210000, '5 kg (Peti Kayu / Grosir)')">
-<span class="font-label-md text-label-md text-on-surface block">5 kg Peti</span>
+<button class="weight-btn p-2.5 rounded-xl bg-surface-container-lowest text-left shadow-sm hover:shadow transition-all ring-1 ring-surface-container-high" onclick="selectWeight(this, '5pcs', 139000, 210000, '5 pcs (Grosir)')">
+<span class="font-label-md text-label-md text-on-surface block">5 pcs</span>
 <span class="font-body-sm text-body-sm text-tertiary font-bold block">Grosir</span>
 <span class="font-label-sm text-label-sm text-primary block mt-1">Rp139.000</span>
 </button>
@@ -236,21 +244,21 @@
 <!-- Variant 2: Ripeness Level -->
 <div class="flex flex-col gap-2">
 <div class="flex items-center justify-between">
-<span class="font-label-md text-label-md text-on-surface">Tingkat Kematangan:</span>
-<span class="font-body-sm text-body-sm text-on-surface-variant" id="selected-ripeness-note">Matang 1-2 hari setelah tiba</span>
+<span class="font-label-md text-label-md text-on-surface">Warna:</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant" id="selected-ripeness-note">Hitam — tersedia</span>
 </div>
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
-<button class="ripeness-btn p-2.5 rounded-xl bg-surface-container ring-2 ring-primary text-left flex items-start gap-2 transition-all" onclick="selectRipeness(this, 'Matang 1-2 hari setelah tiba')" style="background-color: rgb(255, 248, 225); border: 2px solid rgb(230, 126, 0);">
+<button class="ripeness-btn p-2.5 rounded-xl bg-surface-container ring-2 ring-primary text-left flex items-start gap-2 transition-all" onclick="selectRipeness(this, 'Hitam — tersedia')" style="background-color: rgb(255, 248, 225); border: 2px solid rgb(230, 126, 0);">
 <span class="w-3 h-3 rounded-full bg-primary mt-1 shrink-0" style="background-color: rgb(255, 184, 28);"></span>
 <div>
-<span class="font-label-md text-label-md text-primary font-bold block" style="color: rgb(122, 62, 0); font-weight: 700;">Matang 1-2 Hari</span>
-<span class="font-body-sm text-body-sm text-on-surface-variant block">Kulit Hijau Segar</span>
+<span class="font-label-md text-label-md text-primary font-bold block" style="color: rgb(122, 62, 0); font-weight: 700;">Hitam</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant block">Hitam Doff</span>
 </div>
 </button>
 <button class="ripeness-btn p-2.5 rounded-xl bg-surface-container-lowest ring-1 ring-surface-container-high hover:ring-primary/50 text-left flex items-start gap-2 transition-all" onclick="selectRipeness(this, 'Siap santap langsung hari ini!')">
 <span class="w-3 h-3 rounded-full bg-tertiary-container mt-1 shrink-0" style="background-color: rgb(230, 126, 0);"></span>
 <div>
-<span class="font-label-md text-label-md text-on-surface block">Siap Makan Hari Ini</span>
+<span class="font-label-md text-label-md text-on-surface block">Siap Kirim Hari Ini</span>
 <span class="font-body-sm text-body-sm text-on-surface-variant block">Kulit Gelap Empuk</span>
 </div>
 </button>
@@ -271,7 +279,7 @@
 <span class="w-2 h-2 rounded-full bg-error animate-ping" style="background-color: rgb(230, 126, 0);"></span>
               Stok Tersedia di Hub Jakarta Selatan:
             </span>
-<span class="font-label-md text-label-md text-error font-bold">Sisa 18 kg (Cepat Habis!)</span>
+<span class="font-label-md text-label-md text-error font-bold">Sisa 18 pcs (Cepat Habis!)</span>
 </div>
 <div class="w-full bg-surface-container h-2 rounded-full overflow-hidden">
 <div class="bg-primary-container h-full rounded-full transition-all duration-500" style="width: 82%; background-color: rgb(255, 184, 28);"></div>
@@ -325,15 +333,15 @@
 <div class="flex items-start gap-2.5">
 <span class="material-symbols-outlined text-primary text-[22px] mt-0.5" style="color: rgb(230, 126, 0);">ac_unit</span>
 <div>
-<p class="font-label-md text-label-md text-on-surface font-semibold">Sameday Dingin Berinsulasi</p>
-<p class="font-body-sm text-body-sm text-on-surface-variant">Kemasan Thermafreeze pendingin buah segar tiba sore</p>
+<p class="font-label-md text-label-md text-on-surface font-semibold">Sameday Zelva Shop</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Kemasan aman, barang tiba dengan selamat</p>
 </div>
 </div>
 <span class="font-label-sm text-label-sm text-primary font-bold shrink-0" style="color: rgb(122, 62, 0); font-weight: 700;">Rp10.000</span>
 </div>
 <div class="flex items-center gap-2 px-2 py-1 text-on-surface-variant font-body-sm text-body-sm">
 <span class="material-symbols-outlined text-primary text-[18px]" style="color: rgb(122, 62, 0);">shield</span>
-<span>Dipacking jaring busa tebal (fruit netting) anti memar &amp; kardus corrugated box tebal.</span>
+<span>Dipacking jaring busa tebal anti gores &amp; kardus corrugated box tebal.</span>
 </div>
 </div>
 </div>
@@ -358,56 +366,51 @@
 <!-- Tab Content 1: Deskripsi -->
 <div class="tab-panel flex flex-col lg:flex-row gap-space-xl" id="content-deskripsi">
 <div class="flex-1 flex flex-col gap-space-md bg-surface-container-lowest p-space-lg rounded-2xl shadow-sm">
-<h2 class="font-headline-sm text-headline-sm text-on-surface">Keistimewaan Alpukat Mentega Probolinggo Zelva Shop</h2>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Keistimewaan Headphone Wireless ANC Zelva Shop</h2>
 <p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
-            Ditanam di lereng pegunungan vulkanis Probolinggo pada elevasi optimal &gt;800 mdpl. Paparan sinar matahari tropis berpadu dengan tanah vulkanis kaya mineral menghasilkan buah alpukat dengan kadar air minimal, tekstur luar biasa pulen (creamy custard), dan rasa gurih manis alami tanpa sensasi pahit.
+            Headphone Wireless ANC Zelva Shop memakai driver 40mm dengan suara bass yang dalam dan jernih, Active Noise Cancellation hingga 35dB, dan baterai tahan hingga 40 jam pemakaian. Desain lipat yang ringan dan bantalan telinga empuk membuatnya nyaman dipakai seharian.
           </p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-space-md my-2">
 <div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-2">
 <span class="material-symbols-outlined text-primary text-[28px]" style="color: rgb(230, 126, 0);">energy_savings_leaf</span>
-<h3 class="font-label-lg text-label-lg text-on-surface">Organik &amp; Tanpa Pengawet Kimia</h3>
-<p class="font-body-sm text-body-sm text-on-surface-variant">Bebas karbit sintetis. Pematangan berlangsung secara organik dan alami di pohon demi nutrisi lemak tak jenuh ganda maksimal.</p>
+<h3 class="font-label-lg text-label-lg text-on-surface">Original &amp; Berkualitas</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Original 100% dengan garansi resmi 12 bulan. Setiap unit melewati quality control ketat sebelum dikirim dari gudang Zelva Shop.</p>
 </div>
 <div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-2">
 <span class="material-symbols-outlined text-primary text-[28px]" style="color: rgb(230, 126, 0);">nutrition</span>
-<h3 class="font-label-lg text-label-lg text-on-surface">Biji Sangat Kecil, Daging Tebal</h3>
-<p class="font-body-sm text-body-sm text-on-surface-variant">Rasio daging buah mencapai lebih dari 85% dengan warna kuning cerah mentega berkilau tanpa serat kasar hitam.</p>
+<h3 class="font-label-lg text-label-lg text-on-surface">Biji Sangat Kecil, produk Tebal</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Rasio harga dan kualitas terbaik di kelasnya: suara jernih, bass mantap, dan mikrofon jernih untuk telepon dan meeting online.</p>
 </div>
 </div>
-<h3 class="font-headline-sm text-headline-sm text-on-surface pt-2">Panduan Tingkat Kematangan &amp; Penyajian</h3>
-<ul class="flex flex-col gap-2 font-body-md text-body-md text-on-surface-variant"><li class="flex items-start gap-2"><span class="material-symbols-outlined text-[20px] shrink-0 mt-0.5" style="color: #E67E00;">check_circle</span><span><strong>Jika tiba masih agak keras:</strong> Simpan di suhu ruang terbuka selama 1-2 hari. Jangan langsung dimasukkan kulkas agar proses pematangan tidak terhenti.</span></li><li class="flex items-start gap-2"><span class="material-symbols-outlined text-[20px] shrink-0 mt-0.5" style="color: #E67E00;">check_circle</span><span><strong>Jika sudah empuk membal:</strong> Kulit sedikit menggelap dan pangkal batang mudah dilepas. Siap langsung dinikmati atau disimpan di chiller kulkas hingga 4-5 hari.</span></li><li class="flex items-start gap-2"><span class="material-symbols-outlined text-[20px] shrink-0 mt-0.5" style="color: #E67E00;">check_circle</span><span><strong>Kreasi Kuliner:</strong> Sangat nikmat untuk alpukat kocok, topping salad sehat, olesan roti panggang panggang (avocado toast), hingga MPASI bayi karena teksturnya yang sangat halus.</span></li></ul>
+<h3 class="font-headline-sm text-headline-sm text-on-surface pt-2">Panduan Penggunaan &amp; Perawatan</h3>
+<ul class="flex flex-col gap-2 font-body-md text-body-md text-on-surface-variant"><li class="flex items-start gap-2"><span class="material-symbols-outlined text-[20px] shrink-0 mt-0.5" style="color: #E67E00;">check_circle</span><span><strong>Jika tiba masih agak keras:</strong> Simpan di suhu ruang terbuka selama 1-2 hari. Jangan langsung dimasukkan kulkas agar proses pematangan tidak terhenti.</span></li><li class="flex items-start gap-2"><span class="material-symbols-outlined text-[20px] shrink-0 mt-0.5" style="color: #E67E00;">check_circle</span><span><strong>Jika sudah empuk membal:</strong> Kulit sedikit menggelap dan pangkal batang mudah dilepas. Siap langsung dinikmati atau disimpan di chiller kulkas hingga 4-5 hari.</span></li><li class="flex items-start gap-2"><span class="material-symbols-outlined text-[20px] shrink-0 mt-0.5" style="color: #E67E00;">check_circle</span><span><strong>Kreasi Produk:</strong> Sangat cocok untuk mendengarkan musik, menonton film, bekerja, hingga meeting online karena suaranya jernih dan nyaman dipakai lama.</span></li></ul>
 </div>
 <div class="lg:w-80 flex flex-col gap-space-md shrink-0">
 <div class="bg-surface-container-lowest p-space-md rounded-2xl shadow-sm flex flex-col gap-3">
-<h3 class="font-label-lg text-label-lg text-on-surface">Informasi Nutrisi per 100g</h3>
+<h3 class="font-label-lg text-label-lg text-on-surface">Spesifikasi Teknis</h3>
 <div class="flex flex-col gap-2 text-body-sm font-body-sm">
 <div class="flex justify-between py-1 border-b border-surface-container">
-<span class="text-on-surface-variant">Energi</span>
-<span class="font-semibold text-on-surface">160 kkal</span>
+<span class="text-on-surface-variant">Baterai</span> <span class="font-semibold text-on-surface">40 jam</span>
 </div>
 <div class="flex justify-between py-1 border-b border-surface-container">
-<span class="text-on-surface-variant">Lemak Sehat (MUFA)</span>
-<span class="font-semibold text-primary" style="color: rgb(122, 62, 0); font-weight: 700;">14.7 g</span>
+<span class="text-on-surface-variant">Bluetooth</span> <span class="font-semibold text-primary" style="color: rgb(122, 62, 0); font-weight: 700;">5.3</span>
 </div>
 <div class="flex justify-between py-1 border-b border-surface-container">
-<span class="text-on-surface-variant">Serat Pangan</span>
-<span class="font-semibold text-on-surface">6.7 g</span>
+<span class="text-on-surface-variant">Berat</span> <span class="font-semibold text-on-surface">250 g</span>
 </div>
 <div class="flex justify-between py-1 border-b border-surface-container">
-<span class="text-on-surface-variant">Kalium (Potassium)</span>
-<span class="font-semibold text-on-surface">485 mg</span>
+<span class="text-on-surface-variant">Driver</span> <span class="font-semibold text-on-surface">40 mm</span>
 </div>
 <div class="flex justify-between py-1">
-<span class="text-on-surface-variant">Vitamin E &amp; Folat</span>
-<span class="font-semibold text-on-surface">Tinggi (28% AKG)</span>
+<span class="text-on-surface-variant">Garansi</span> <span class="font-semibold text-on-surface">1 Tahun</span>
 </div>
 </div>
 </div>
 <div class="bg-surface-container p-space-md rounded-2xl flex flex-col gap-2" style="background-color: rgb(255, 248, 225);">
 <span class="material-symbols-outlined text-primary text-[32px]" style="color: rgb(230, 126, 0);">handshake</span>
-<h3 class="font-label-lg text-label-lg text-primary" style="color: rgb(122, 62, 0);">Pemberdayaan Petani Lokal</h3>
+<h3 class="font-label-lg text-label-lg text-primary" style="color: rgb(122, 62, 0);">Kemitraan Pemasok Lokal</h3>
 <p class="font-body-sm text-body-sm text-on-surface-variant">
-              Setiap pembelian alpukat ini mendukung kemitraan langsung dengan lebih dari 120 petani buah di Sukapura, Probolinggo dengan skema perdagangan adil (Fair Trade).
+              Setiap pembelian produk ini mendukung kemitraan langsung dengan lebih dari 120 pemasok lokal di seluruh Indonesia.
             </p>
 </div>
 </div>
@@ -419,19 +422,19 @@
 <div class="flex flex-col gap-3">
 <div class="flex justify-between py-2 border-b border-surface-container text-body-md font-body-md">
 <span class="text-on-surface-variant">Nama Ilmiah / Varietas</span>
-<span class="font-semibold text-on-surface">Persea americana (Alpukat Mentega Probolinggo)</span>
+<span class="font-semibold text-on-surface">Headphone Wireless ANC (Hitam)</span>
 </div>
 <div class="flex justify-between py-2 border-b border-surface-container text-body-md font-body-md">
 <span class="text-on-surface-variant">Asal Daerah</span>
 <span class="font-semibold text-on-surface">Probolinggo, Jawa Timur</span>
 </div>
 <div class="flex justify-between py-2 border-b border-surface-container text-body-md font-body-md">
-<span class="text-on-surface-variant">Kategori Grade</span>
-<span class="font-semibold text-primary">Grade A (Ukuran Seragam &amp; Mulus)</span>
+<span class="text-on-surface-variant">Kualitas</span>
+<span class="font-semibold text-primary">Original (Kualitas Terjamin)</span>
 </div>
 <div class="flex justify-between py-2 border-b border-surface-container text-body-md font-body-md">
-<span class="text-on-surface-variant">Sertifikasi Keamanan Pangan</span>
-<span class="font-semibold text-on-surface">Organik Indonesia No. ID-089-2024</span>
+<span class="text-on-surface-variant">Sertifikasi Keamanan Produk</span>
+<span class="font-semibold text-on-surface">Garansi Resmi No. ID-089-2024</span>
 </div>
 </div>
 <div class="flex flex-col gap-3">
@@ -441,11 +444,11 @@
 </div>
 <div class="flex justify-between py-2 border-b border-surface-container text-body-md font-body-md">
 <span class="text-on-surface-variant">Masa Simpan Lemari Es (Chiller)</span>
-<span class="font-semibold text-on-surface">5 - 7 Hari (Setelah matang)</span>
+<span class="font-semibold text-on-surface">12 Bulan (Garansi Resmi)</span>
 </div>
 <div class="flex justify-between py-2 border-b border-surface-container text-body-md font-body-md">
 <span class="text-on-surface-variant">Metode Pengepakan</span>
-<span class="font-semibold text-on-surface">Foam Netting &amp; Kotak Berpori Segar</span>
+<span class="font-semibold text-on-surface">Foam Netting &amp; Kotak Pelindung</span>
 </div>
 <div class="flex justify-between py-2 border-b border-surface-container text-body-md font-body-md">
 <span class="text-on-surface-variant">Jaminan Penggantian</span>
@@ -512,8 +515,8 @@
 <span class="font-label-md text-label-md text-primary font-bold" style="color: rgb(122, 62, 0); font-weight: 700;">98% Gurih</span>
 </div>
 <div class="p-2.5 rounded-xl bg-surface-container flex items-center justify-between">
-<span class="font-body-sm text-body-sm text-on-surface">Kondisi Tiba Segar</span>
-<span class="font-label-md text-label-md text-primary font-bold" style="color: rgb(122, 62, 0); font-weight: 700;">99.4% Mulus</span>
+<span class="font-body-sm text-body-sm text-on-surface">Kondisi Tiba Baik</span>
+<span class="font-label-md text-label-md text-primary font-bold" style="color: rgb(122, 62, 0); font-weight: 700;">99.4% Original</span>
 </div>
 <div class="p-2.5 rounded-xl bg-surface-container flex items-center justify-between">
 <span class="font-body-sm text-body-sm text-on-surface">Kecepatan Kurir</span>
@@ -526,16 +529,16 @@
 <h3 class="font-label-lg text-label-lg text-on-surface">Foto Dari Pembeli (284)</h3>
 <div class="flex gap-space-sm overflow-x-auto pb-2">
 <div class="w-24 h-24 rounded-xl overflow-hidden shrink-0 shadow-sm bg-surface-container">
-<img class="w-full h-full object-cover hover:scale-110 transition-transform" data-alt="Customer photo of unboxing fresh green avocados delivered in TokoSegar branded paper bag with ice pack." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAK5ji0saF4B-34mgOo10zuawSi500C2he9EDl8RmTWMVDK_kYBeFdo996ykw1AMA5lNZGIlx80vBuUakajY5NN0bSMXOXNrB4Ueq19bxypQqGlEzsLK2S_dTTbXLtCDz3rxlxAfGqhGWWgeKfdZGtA1ne-vFCWwDTa4gN52XShGv2lSISPspr8p2eeihH2WiHpHeOGjD4C9G5oBSmqnqGfHuzQp9D0pj03war4_IOJ">
+<img class="w-full h-full object-cover hover:scale-110 transition-transform" data-alt="Sepatu Lari Terraflow Trail" src="/assets/products/terraflow-trail.png">
 </div>
 <div class="w-24 h-24 rounded-xl overflow-hidden shrink-0 shadow-sm bg-surface-container">
-<img class="w-full h-full object-cover hover:scale-110 transition-transform" data-alt="Customer kitchen photo showing beautifully opened butter avocado with vivid yellow buttery flesh and zero dark fibers." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQaFoTM42Gmxr0zCsu8a_uWrIyW-2jr76hMApMj0Sw83tb40xsuxeIQvXqovySsjltPmwIiy2stAexAR79XNQluVcM5XSaESVFhWrdnL9Se3wSYyIrH9riu57JijJmeYjpDYaJnQmsnd51QRhui02halRxB9eLfkb90XsBC8uTNMwHQzcRIuuhjAUszFct7PdYL7jVa5Xo8lDtQiuYyYtfhUXvqEJ0pQRkzYCjb8rJ">
+<img class="w-full h-full object-cover hover:scale-110 transition-transform" data-alt="Headphone Wireless ANC — Bantalan Telinga" src="/assets/products/earcup.png">
 </div>
 <div class="w-24 h-24 rounded-xl overflow-hidden shrink-0 shadow-sm bg-surface-container">
-<img class="w-full h-full object-cover hover:scale-110 transition-transform" data-alt="Customer holding diced avocado cubes on white plate prepared for morning baby porridge breakfast." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAstnqvPkrJ0X9VU9phi69Dwa3GZhVnES7c17uFRF6JoprmY1K2f0Qx6cahuqX8-07zQ7lelmxMmRZpwi1wvyZ9vL7UPYuFFcfuMUz-48Hk312GdCMWZKsH5GLOJHiRtTn3xulOejqpxbVppCM_EhdJQUu5uViZX9jgBRqAHMna5v3oySoJkUrTNlriWFgpr0LqKhim3T-alQW1t-L7DGLTv-BR5yOWJ9xw2aXHdeMM">
+<img class="w-full h-full object-cover hover:scale-110 transition-transform" data-alt="Sepatu Lari Aura Solar Marathon" src="/assets/products/aura-solar.png">
 </div>
 <div class="w-24 h-24 rounded-xl overflow-hidden shrink-0 shadow-sm bg-surface-container">
-<img class="w-full h-full object-cover hover:scale-110 transition-transform" data-alt="Customer freshly made green avocado smoothie tall glass with chocolate condensed milk drizzle." src="https://lh3.googleusercontent.com/aida-public/AB6AXuACNGKcg1veP2rXOE_84vbTwG2JQySUJVXUcrVLoJw8KORnflG94zFJAedWILj0oWRrP_oNEsaBuhr8hHHovDnIpnY3rNO6OPnjKaw6sYGALESXq5t23DL8pP9987uGdltWUwW72oxVJRKxiXjtfudfuTj53eQ9AkhkxeSOhRXzJY0GM_3sCx3Crsvw1NmUDSV3RSIL7Y7DQEd-WnzLbrYgZiGbjXQj1IUkmpfV4wAT">
+<img class="w-full h-full object-cover hover:scale-110 transition-transform" data-alt="Sepatu Lari Terraflow Trail" src="/assets/products/terraflow-trail.png">
 </div>
 </div>
 </div>
@@ -556,7 +559,7 @@
                       Pembeli Terverifikasi
                     </span>
 </div>
-<span class="font-body-sm text-body-sm text-on-surface-variant">Varian: 1 kg (3-4 buah) • Matang 1-2 Hari • 2 hari yang lalu</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Varian: Hitam • Hitam • 2 hari yang lalu</span>
 </div>
 </div>
 <div class="flex text-tertiary-container">
@@ -568,7 +571,7 @@
 </div>
 </div>
 <p class="font-body-md text-body-md text-on-surface leading-relaxed">
-              "Gak pernah kecewa beli buah di TokoSegar! Alpukatnya beneran mentega banget, pas dipotong dagingnya kuning bersih tanpa serat item sama sekali. Biji kecil dagingnya tebel. Dikirim pake GrabExpress cuma 45 menit sampe Kebayoran Baru dan masih dingin seger."
+              "Beli headphone di sini nggak pernah kecewa. Suaranya jernih, bass mantap, dan nyaman dipakai lama. Dikirim cepat, packing rapi dan aman."
             </p>
 <div class="flex items-center gap-4 text-on-surface-variant font-label-sm text-label-sm">
 <button class="flex items-center gap-1 hover:text-primary transition-colors">
@@ -594,7 +597,7 @@
                       Pembeli Terverifikasi
                     </span>
 </div>
-<span class="font-body-sm text-body-sm text-on-surface-variant">Varian: 2 kg (Hemat Keluarga) • Siap Makan Hari Ini • Kemarin</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Varian: 2 pcs (Hemat) • Siap Kirim Hari Ini • Kemarin</span>
 </div>
 </div>
 <div class="flex text-tertiary-container">
@@ -606,7 +609,7 @@
 </div>
 </div>
 <p class="font-body-md text-body-md text-on-surface leading-relaxed">
-              "Pilih yang varian siap makan hari ini, pas dateng langsung dibuka buat sarapan avocado toast. Teksturnya legit gurih manis, ga berair. Packing kardus tebel plus jaring tiap buah jadi ga ada yang bonyok sama sekali. Mantap pertahankan kualitasnya!"
+              "Varian hitamnya cakep banget, langsung dipakai kerja seharian. ANC-nya mantap, baterai awet. Bakal repeat order lagi!"
             </p>
 <div class="flex items-center gap-4 text-on-surface-variant font-label-sm text-label-sm">
 <button class="flex items-center gap-1 hover:text-primary transition-colors">
@@ -621,12 +624,12 @@
 </div>
 </div>
 </section>
-<!-- Related Products & Farmer Picks -->
+<!-- Related Products & Zelva Picks -->
 <section class="max-w-7xl mx-auto w-full px-margin py-space-xl">
 <div class="flex items-center justify-between mb-space-lg">
 <div>
-<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider font-bold block mb-1" style="color: rgb(122, 62, 0);">Rekomendasi Segar</span>
-<h2 class="font-headline-md text-headline-md text-on-surface">Buah Pilihan Dari Petani Mitra</h2>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider font-bold block mb-1" style="color: rgb(122, 62, 0);">Rekomendasi Pilihan</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">produk Pilihan Dari Pemasok Mitra</h2>
 </div>
 <a class="font-label-lg text-label-lg text-primary hover:text-primary-container flex items-center gap-1 font-bold" href="/halaman/katalog" style="color: rgb(230, 126, 0);">
         Lihat Semua <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
@@ -637,7 +640,7 @@
 <!-- Card 1 -->
 <div class="flex flex-col bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-all group">
 <div class="relative aspect-square overflow-hidden bg-surface-container">
-<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Fresh vibrant Chinese Honey Murcott Santang mandarin oranges with green stems and leaves in rustic wooden crate with bright citrus lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8JGDbTk7po-x4pUX7nRtTxX7t1roGSuPHk0Q-qpW8mFIq-bmcn1n7JSYduM5sdHWQ6GP72i0hn5uipPYRBEn7TnKRrZxGUeHt9kdb1-474KnEtLF_1Z6q9FHkE7IW1P_ovr27inA50G6tI1O3hEZdaD7z4j1i7eGfANAAsl154nTJo_augol4NkfGXI5XTWY2q-YVIUCxXBLCxJEQU8oKCIQ-cDdtJPtn20VVBx3j">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Hardcase Headphone dan Kabel Audio" src="/assets/products/hardcase.png">
 <span class="absolute top-2 left-2 bg-error text-on-error font-label-sm text-label-sm px-2 py-0.5 rounded-full font-bold">
             -20%
           </span>
@@ -649,7 +652,7 @@
 <div>
 <span class="text-body-sm font-body-sm text-on-surface-variant block">Malang, Jatim</span>
 <h3 class="font-label-lg text-label-lg text-on-surface font-semibold line-clamp-2 group-hover:text-primary transition-colors">
-              Jeruk Santang Madu Daun Super Manis 1kg
+              Kacamata Hitam Polarized
             </h3>
 <div class="flex items-center gap-1 mt-1">
 <span class="material-symbols-outlined text-tertiary-container text-[15px]" style="font-variation-settings: 'FILL' 1;">star</span>
@@ -669,7 +672,7 @@
 <!-- Card 2 -->
 <div class="flex flex-col bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-all group">
 <div class="relative aspect-square overflow-hidden bg-surface-container">
-<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Crisp red Wangshan Fuji apples with dewdrops piled in market basket under studio softbox illumination, organic healthy theme." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdpe-y9Nlg7iemoxX3RkiecEjTDPcJRD3oaMHHoPua25rKm0nxWVBGd8knZvhxy0VzbcdDGQ_roiVKs-ZL-lJShTI_GtJxZN5YIdoxCsI4hx48p3NRTHoACHt-P09dF7rC0MmlOBjf7XsoYzr0D-N0UsNQE-lZNxXZi4NkOQaLQj3-3Kjj__fEmBETjulG38At4jEdOdU819_vF8s0nY6Pjmf0GI42ndD806E3-nGq">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Produk Zelva Shop" src="/assets/products/sepatu-koral.png">
 <span class="absolute top-2 left-2 bg-primary text-on-primary font-label-sm text-label-sm px-2 py-0.5 rounded-full font-bold" style="background-color: rgb(255, 184, 28); color: rgb(122, 62, 0); font-weight: 700;">
             Bebas Ongkir
           </span>
@@ -681,7 +684,7 @@
 <div>
 <span class="text-body-sm font-body-sm text-on-surface-variant block">Impor Pilihan</span>
 <h3 class="font-label-lg text-label-lg text-on-surface font-semibold line-clamp-2 group-hover:text-primary transition-colors">
-              Apel Fuji Wangshan Segar Manis Renyah 1kg
+              Tas Ransel Kulit Premium
             </h3>
 <div class="flex items-center gap-1 mt-1">
 <span class="material-symbols-outlined text-tertiary-container text-[15px]" style="font-variation-settings: 'FILL' 1;">star</span>
@@ -701,7 +704,7 @@
 <!-- Card 3 -->
 <div class="flex flex-col bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-all group">
 <div class="relative aspect-square overflow-hidden bg-surface-container">
-<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="A ripe pristine bunch of yellow Cavendish bananas with green crown arranged on clean white background, vibrant farm fresh commercial shot." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgssMwlGqr2Y8FK7OOg1e39LjiX1VJ2Y1pUsYuwveGd8Zyf10LlSBC9s1zgPQuxqzEeFJ07RuQEg2c9Gnj7fjvFgLTXF84-nPqNBmkCXnn0dDZ5jFtW9iRCVq3Ff2tE94YIGQDST17Hw-U5jqCsDlCbjm0caPpskJpAmuTvvsfCdi7HIoGoCquDal5LdmDojVABBa25n78LszHk2oVjM99Sx5UEFn4RKzIC1MURfDQ">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Produk Zelva Shop" src="/assets/products/sepatu-teal.png">
 <button aria-label="Favorit" class="absolute top-2 right-2 w-7 h-7 rounded-full bg-surface-container-lowest/80 text-on-surface-variant hover:text-error flex items-center justify-center">
 <span class="material-symbols-outlined text-[16px]">favorite</span>
 </button>
@@ -710,7 +713,7 @@
 <div>
 <span class="text-body-sm font-body-sm text-on-surface-variant block">Lampung Timur</span>
 <h3 class="font-label-lg text-label-lg text-on-surface font-semibold line-clamp-2 group-hover:text-primary transition-colors">
-              Pisang Cavendish Sunpride Premium 1 Sisir
+              Dompet Kulit Pria Premium
             </h3>
 <div class="flex items-center gap-1 mt-1">
 <span class="material-symbols-outlined text-tertiary-container text-[15px]" style="font-variation-settings: 'FILL' 1;">star</span>
@@ -729,9 +732,9 @@
 <!-- Card 4 -->
 <div class="flex flex-col bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-all group">
 <div class="relative aspect-square overflow-hidden bg-surface-container">
-<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Pure golden wild forest raw honey in glass jar with wooden honey dipper and honeycomb pieces, warm organic natural sunlight." src="https://lh3.googleusercontent.com/aida-public/AB6AXuANqqwdBZRDcQZFjbfKngGHXNtl-L9RIulNNONsLq965tvEJNiHq2218DY59IYIfUFNvAok_ht6Hf1_nRK_2SL0_qXADSvLeyZzAQ6bDfE7I7Wv1Kbzd6wbfPiaW1j4un1txmX34PV0ttFAIPxT1DXMBdV312tetYicnpQVjsYuS4iT1Lj2Hh0rlDZhPCgeMoZvwPURDNPyeLL-HnQpGdDamG4_VBuE3P5fhkWBTfMV">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Toko online Zelva Shop — elektronik, fashion, dan sepatu pilihan" src="/assets/products/stealth-nitro.png">
 <span class="absolute top-2 left-2 bg-tertiary-container text-on-tertiary-container font-label-sm text-label-sm px-2 py-0.5 rounded-full font-bold">
-            Organik Murni
+            Original 100%
           </span>
 <button aria-label="Favorit" class="absolute top-2 right-2 w-7 h-7 rounded-full bg-surface-container-lowest/80 text-on-surface-variant hover:text-error flex items-center justify-center">
 <span class="material-symbols-outlined text-[16px]">favorite</span>
@@ -739,9 +742,9 @@
 </div>
 <div class="p-3.5 flex flex-col flex-1 justify-between gap-2">
 <div>
-<span class="text-body-sm font-body-sm text-on-surface-variant block">Sumbawa, NTB</span>
+<span class="text-body-sm font-body-sm text-on-surface-variant block">Jakarta, Indonesia</span>
 <h3 class="font-label-lg text-label-lg text-on-surface font-semibold line-clamp-2 group-hover:text-primary transition-colors">
-              Madu Hutan Murni Liar Sumbawa Asli 350ml
+              Parfum Eau de Toilette 350ml
             </h3>
 <div class="flex items-center gap-1 mt-1">
 <span class="material-symbols-outlined text-tertiary-container text-[15px]" style="font-variation-settings: 'FILL' 1;">star</span>
@@ -765,7 +768,7 @@
 <span class="material-symbols-outlined text-inverse-primary text-[24px]">check_circle</span>
 <div>
 <p class="font-label-md text-label-md font-semibold">Berhasil dimasukkan keranjang!</p>
-<p class="font-body-sm text-body-sm text-surface-variant">Alpukat Mentega Probolinggo telah ditambahkan ke keranjang Zelva Shop.</p>
+<p class="font-body-sm text-body-sm text-surface-variant">Headphone Wireless ANC telah ditambahkan ke keranjang Zelva Shop.</p>
 </div>
 </div>
 <script>
@@ -863,7 +866,7 @@
       }, 3000);
     }
   </script>
-</div></main><footer class="w-full bg-surface-container-low pt-space-xl pb-space-lg mt-space-xl" style="background-color: rgb(255, 248, 225);"><div class="max-w-7xl mx-auto px-margin"><div class="grid grid-cols-1 md:grid-cols-4 gap-space-xl pb-space-xl"><div class="flex flex-col gap-space-sm"><div class="flex items-center gap-space-sm"><span class="font-headline-sm text-headline-sm text-primary">Zelva Shop</span></div><p class="font-body-sm text-body-sm text-on-surface-variant">Pusat belanja kebutuhan pangan harian segar langsung dari petani dan nelayan nusantara dengan jaminan mutu terbaik.</p><div class="flex items-center gap-space-xs text-primary font-label-md text-label-md mt-space-sm" style="color: rgb(122, 62, 0);"><span class="material-symbols-outlined">support_agent</span><span>Careline: 0800-1-SEGAR (73427)</span></div></div><div><span class="font-label-lg text-label-lg text-on-surface block mb-space-sm">Metode Pembayaran</span><div class="flex flex-wrap gap-space-xs font-label-sm text-label-sm text-on-surface-variant"><span class="bg-surface-container-lowest px-space-sm py-space-xs rounded-lg">BCA</span><span class="bg-surface-container-lowest px-space-sm py-space-xs rounded-lg">Mandiri</span><span class="bg-surface-container-lowest px-space-sm py-space-xs rounded-lg">BRI</span><span class="bg-surface-container-lowest px-space-sm py-space-xs rounded-lg">QRIS</span><span class="bg-surface-container-lowest px-space-sm py-space-xs rounded-lg">GoPay</span><span class="bg-surface-container-lowest px-space-sm py-space-xs rounded-lg">OVO</span></div></div><div><span class="font-label-lg text-label-lg text-on-surface block mb-space-sm">Mitra Logistik Cepat</span><div class="flex flex-wrap gap-space-xs font-label-sm text-label-sm text-on-surface-variant"><span class="bg-surface-container-lowest px-space-sm py-space-xs rounded-lg">GrabExpress</span><span class="bg-surface-container-lowest px-space-sm py-space-xs rounded-lg">GoSend Instant</span><span class="bg-surface-container-lowest px-space-sm py-space-xs rounded-lg">SiCepat Segar</span></div><div class="mt-space-md"><span class="font-label-sm text-label-sm text-on-surface block mb-space-xs">Jaminan Keamanan</span><span class="font-body-sm text-body-sm text-outline">100% Garansi Kesegaran atau Uang Kembali</span></div></div><div><span class="font-label-lg text-label-lg text-on-surface block mb-space-sm">Unduh Aplikasi</span><p class="font-body-sm text-body-sm text-on-surface-variant mb-space-sm">Belanja lebih mudah dengan diskon ongkir eksklusif di genggaman Anda.</p><div class="flex flex-col gap-space-xs"><div class="bg-surface-container-lowest px-space-md py-space-xs rounded-lg flex items-center gap-space-sm"><span class="material-symbols-outlined text-primary">Zelva Shop</span><div><span class="font-label-sm text-label-sm block text-on-surface-variant">TERSEDIA DI</span><span class="font-label-md text-label-md text-on-surface">Google Play Store</span></div></div><div class="bg-surface-container-lowest px-space-md py-space-xs rounded-lg flex items-center gap-space-sm"><span class="material-symbols-outlined text-primary">Zelva Shop</span><div><span class="font-label-sm text-label-sm block text-on-surface-variant">DOWNLOAD DI</span><span class="font-label-md text-label-md text-on-surface">Apple App Store</span></div></div></div></div></div><div class="pt-space-md border-t border-surface-container-high flex flex-col md:flex-row items-center justify-between gap-space-sm font-body-sm text-body-sm text-outline"><span>© 2025 PT Zelva Shop Nusantara. Seluruh hak cipta dilindungi.</span><span>Zelva Shop</span></div></div></footer>
+</div></main><footer class="w-full bg-surface-container-low pt-space-xl pb-space-lg mt-space-xl" style="background-color: rgb(255, 248, 225);"><div class="max-w-7xl mx-auto px-margin"><div class="grid grid-cols-1 md:grid-cols-4 gap-space-xl pb-space-xl"><div class="flex flex-col gap-space-sm"><div class="flex items-center gap-space-sm"><span class="font-headline-sm text-headline-sm text-primary">Zelva Shop</span></div><p class="font-body-sm text-body-sm text-on-surface-variant">Pusat belanja kebutuhan barang harian langsung dari pemasok tepercaya di seluruh Indonesia dengan jaminan mutu terbaik.</p><div class="flex items-center gap-space-xs text-primary font-label-md text-label-md mt-space-sm" style="color: rgb(122, 62, 0);"><span class="material-symbols-outlined">support_agent</span><span>Careline: 0800-1-ZELVA (73427)</span></div></div><div><span class="font-label-lg text-label-lg text-on-surface block mb-space-sm">Metode Pembayaran</span><div class="flex flex-wrap gap-space-xs font-label-sm text-label-sm text-on-surface-variant"><span class="bg-surface-container-lowest px-space-sm py-space-xs rounded-lg">BCA</span><span class="bg-surface-container-lowest px-space-sm py-space-xs rounded-lg">Mandiri</span><span class="bg-surface-container-lowest px-space-sm py-space-xs rounded-lg">BRI</span><span class="bg-surface-container-lowest px-space-sm py-space-xs rounded-lg">QRIS</span><span class="bg-surface-container-lowest px-space-sm py-space-xs rounded-lg">GoPay</span><span class="bg-surface-container-lowest px-space-sm py-space-xs rounded-lg">OVO</span></div></div><div><span class="font-label-lg text-label-lg text-on-surface block mb-space-sm">Mitra Logistik Cepat</span><div class="flex flex-wrap gap-space-xs font-label-sm text-label-sm text-on-surface-variant"><span class="bg-surface-container-lowest px-space-sm py-space-xs rounded-lg">GrabExpress</span><span class="bg-surface-container-lowest px-space-sm py-space-xs rounded-lg">GoSend Instant</span><span class="bg-surface-container-lowest px-space-sm py-space-xs rounded-lg">SiCepat REG</span></div><div class="mt-space-md"><span class="font-label-sm text-label-sm text-on-surface block mb-space-xs">Jaminan Keamanan</span><span class="font-body-sm text-body-sm text-outline">100% Garansi Keaslian atau Uang Kembali</span></div></div><div><span class="font-label-lg text-label-lg text-on-surface block mb-space-sm">Unduh Aplikasi</span><p class="font-body-sm text-body-sm text-on-surface-variant mb-space-sm">Belanja lebih mudah dengan diskon ongkir eksklusif di genggaman Anda.</p><div class="flex flex-col gap-space-xs"><div class="bg-surface-container-lowest px-space-md py-space-xs rounded-lg flex items-center gap-space-sm"><span class="material-symbols-outlined text-primary">Zelva Shop</span><div><span class="font-label-sm text-label-sm block text-on-surface-variant">TERSEDIA DI</span><span class="font-label-md text-label-md text-on-surface">Google Play Store</span></div></div><div class="bg-surface-container-lowest px-space-md py-space-xs rounded-lg flex items-center gap-space-sm"><span class="material-symbols-outlined text-primary">Zelva Shop</span><div><span class="font-label-sm text-label-sm block text-on-surface-variant">DOWNLOAD DI</span><span class="font-label-md text-label-md text-on-surface">Apple App Store</span></div></div></div></div></div><div class="pt-space-md border-t border-surface-container-high flex flex-col md:flex-row items-center justify-between gap-space-sm font-body-sm text-body-sm text-outline"><span>© 2025 PT Zelva Shop Nusantara. Seluruh hak cipta dilindungi.</span><span>Zelva Shop</span></div></div></footer>
 
 
 
@@ -875,4 +878,6 @@
 
 
 
-<a href="https://wa.me/6281234567890?text=Halo%20Zelva%20Shop%2C%20saya%20mau%20tanya%20tentang%20produk." target="_blank" rel="noopener noreferrer" aria-label="Hubungi via WhatsApp" class="fixed w-14 h-14 md:w-[60px] md:h-[60px] rounded-full flex items-center justify-center hover:scale-[1.08] hover:bg-[#1EBE5D] transition-all duration-200 shadow-lg" style="bottom: 20px; right: 20px; z-index: 9999; background-color: rgb(37, 211, 102);"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" class="w-7 h-7 md:w-8 md:h-8 fill-white" aria-hidden="true"><path d="M16.004 3.2c-7.06 0-12.8 5.74-12.8 12.8 0 2.256.59 4.46 1.71 6.402L3.1 28.8l6.556-1.72a12.76 12.76 0 0 0 6.348 1.68h.006c7.058 0 12.796-5.74 12.796-12.8 0-3.42-1.332-6.634-3.75-9.052A12.716 12.716 0 0 0 16.004 3.2zm0 23.404h-.004a10.63 10.63 0 0 1-5.418-1.484l-.388-.23-3.89 1.02 1.038-3.792-.252-.402a10.598 10.598 0 0 1-1.628-5.66c0-5.858 4.766-10.624 10.628-10.624 2.838 0 5.506 1.106 7.512 3.114a10.556 10.556 0 0 1 3.112 7.512c0 5.86-4.768 10.626-10.628 10.626zm5.828-7.958c-.32-.16-1.89-.932-2.182-1.038-.292-.106-.504-.16-.718.16-.212.32-.824 1.038-1.01 1.25-.186.214-.372.24-.692.08-.32-.16-1.35-.498-2.57-1.586-.95-.846-1.592-1.892-1.778-2.212-.186-.32-.02-.492.14-.652.144-.144.32-.372.48-.558.16-.186.212-.32.32-.532.106-.214.054-.4-.026-.56-.08-.16-.718-1.73-.984-2.37-.26-.624-.524-.54-.718-.55l-.612-.01c-.212 0-.558.08-.85.4-.292.32-1.116 1.09-1.116 2.66s1.142 3.086 1.302 3.3c.16.212 2.248 3.434 5.446 4.814.76.328 1.354.524 1.816.672.764.242 1.458.208 2.008.126.612-.092 1.89-.772 2.156-1.518.266-.746.266-1.384.186-1.518-.08-.134-.292-.214-.612-.374z"></path></svg></a></body></html>
+<a href="https://wa.me/6281234567890?text=Halo%20Zelva%20Shop%2C%20saya%20mau%20tanya%20tentang%20produk." target="_blank" rel="noopener noreferrer" aria-label="Hubungi via WhatsApp" class="fixed w-14 h-14 md:w-[60px] md:h-[60px] rounded-full flex items-center justify-center hover:scale-[1.08] hover:bg-[#1EBE5D] transition-all duration-200 shadow-lg" style="bottom: 20px; right: 20px; z-index: 9999; background-color: rgb(37, 211, 102);"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" class="w-7 h-7 md:w-8 md:h-8 fill-white" aria-hidden="true"><path d="M16.004 3.2c-7.06 0-12.8 5.74-12.8 12.8 0 2.256.59 4.46 1.71 6.402L3.1 28.8l6.556-1.72a12.76 12.76 0 0 0 6.348 1.68h.006c7.058 0 12.796-5.74 12.796-12.8 0-3.42-1.332-6.634-3.75-9.052A12.716 12.716 0 0 0 16.004 3.2zm0 23.404h-.004a10.63 10.63 0 0 1-5.418-1.484l-.388-.23-3.89 1.02 1.038-3.792-.252-.402a10.598 10.598 0 0 1-1.628-5.66c0-5.858 4.766-10.624 10.628-10.624 2.838 0 5.506 1.106 7.512 3.114a10.556 10.556 0 0 1 3.112 7.512c0 5.86-4.768 10.626-10.628 10.626zm5.828-7.958c-.32-.16-1.89-.932-2.182-1.038-.292-.106-.504-.16-.718.16-.212.32-.824 1.038-1.01 1.25-.186.214-.372.24-.692.08-.32-.16-1.35-.498-2.57-1.586-.95-.846-1.592-1.892-1.778-2.212-.186-.32-.02-.492.14-.652.144-.144.32-.372.48-.558.16-.186.212-.32.32-.532.106-.214.054-.4-.026-.56-.08-.16-.718-1.73-.984-2.37-.26-.624-.524-.54-.718-.55l-.612-.01c-.212 0-.558.08-.85.4-.292.32-1.116 1.09-1.116 2.66s1.142 3.086 1.302 3.3c.16.212 2.248 3.434 5.446 4.814.76.328 1.354.524 1.816.672.764.242 1.458.208 2.008.126.612-.092 1.89-.772 2.156-1.518.266-.746.266-1.384.186-1.518-.08-.134-.292-.214-.612-.374z"></path></svg></a><script>
+(function(){var btn=document.getElementById('zv-menu-btn');var aside=document.getElementById('zv-sidebar');var back=document.getElementById('zv-sidebar-backdrop');if(!btn||!aside){return;}function isDesktop(){return window.matchMedia('(min-width:1024px)').matches;}function setOpen(open){document.body.classList.toggle('zv-sidebar-open',open);document.body.classList.toggle('zv-sidebar-closed',!open);if(back){back.style.display=(open&&!isDesktop())?'block':'none';}btn.setAttribute('aria-expanded',open?'true':'false');}setOpen(isDesktop());btn.addEventListener('click',function(){setOpen(!document.body.classList.contains('zv-sidebar-open'));});if(back){back.addEventListener('click',function(){setOpen(false);});}aside.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){if(!isDesktop()){setOpen(false);}});});window.addEventListener('resize',function(){if(back){back.style.display=(document.body.classList.contains('zv-sidebar-open')&&!isDesktop())?'block':'none';}});})();
+</script></body></html>
