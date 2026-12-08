@@ -218,6 +218,16 @@ atasnya) — jangan taruh `.env` di dalam `public_html`.
    `0 * * * * /usr/bin/php /home/username/zelva-shop/scripts/expire-orders.php >> /home/username/expire.log 2>&1`
 6. PHP 8.2+ dan MySQL. Tanpa Composer, tanpa framework, tanpa VPS.
 
+## Lihat desain di GitHub Pages (statis, tanpa PHP)
+
+Folder `docs/` adalah salinan statis dari 33 layar untuk GitHub Pages
+(PHP tidak jalan di Pages). Dibangun dari `views/pages/*.php` dengan
+header PHP dibuang dan link `/halaman/<slug>` diubah jadi `<slug>.html`;
+HTML, CSS, teks, dan gambar tidak diubah. `docs/index.html` = Beranda,
+`docs/galeri.html` = daftar semua layar. Repo harus publik agar Pages
+jalan (akun gratis). Aplikasi PHP-nya (`public/`, `lib/`, `config.php`)
+tetap utuh dan tidak terpengaruh.
+
 ## Jalankan lokal
 
 ```bash
