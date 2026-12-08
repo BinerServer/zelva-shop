@@ -259,6 +259,27 @@ tetap utuh dan tidak terpengaruh.
 - `docs/` selalu dibuat ulang dari `views/pages/*.php` (header PHP
   dibuang, `/halaman/<slug>` → `<slug>.html`, `/assets/` → `assets/`).
 
+## Admin: hamburger HP + navbar Laporan disamakan (8 Des 2026 malam)
+
+- Tombol hamburger (`menu`, Material Symbols) di kiri atas header semua
+  11 layar admin, warna emas `#FFB81C` + coklat `#7A3E00`, hanya muncul
+  di bawah `lg` (`lg:hidden`). Ketuk: sidebar terbuka + backdrop gelap;
+  ketuk backdrop / tombol lagi / link di sidebar: sidebar tertutup.
+  Di desktop (`lg+`) sidebar tetap selalu terlihat, tidak berubah.
+- Navbar Laporan Penjualan tadinya beda sendiri: sidebar krem muda
+  (`bg-surface-container-lowest`) + logo teks "TokoSegar" + ikon `eco`,
+  header tanpa breadcrumb (kotak cari besar di kiri), footer sidebar
+  mengulang logo. Sekarang sama persis dengan navbar admin kanonis
+  (Dashboard Lengkap): sidebar coklat tua + logo matahari SVG +
+  "Zelva Shop", menu sama + "Laporan" aktif (emas `#FFB81C`), header
+  breadcrumb "Zelva Shop Admin / Pusat Pengelolaan Mitra", footer
+  "Hub Segar Jakarta". Isi utama Laporan (grafik, statistik, tabel)
+  tidak diubah. Sidebar Manajemen Produk juga disamakan ke kanonis
+  yang sama (logonya masih tertulis "TokoSegar", sekarang "Zelva Shop").
+- Catatan: sidebar 8 layar admin lainnya masih varian asli Stitch
+  masing-masing (bukan hasil penulisan ulang) — hanya Laporan dan
+  Manajemen Produk yang disamakan ke kanonis di langkah ini.
+
 ## Jalankan lokal
 
 ```bash
