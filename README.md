@@ -7,12 +7,13 @@ manual, ongkir + resi + tracking api.co.id).
 ## Struktur
 
 ```
-public/index.php      # front controller: halaman Stitch + semua endpoint API
+public/index.php      # front controller: halaman toko + semua endpoint API
 public/.htaccess      # Apache: arahkan semua request ke index.php, blokir .env
-views/stitch/         # export Google Stitch (TokoSegar) — JANGAN DIUBAH
-  tokosegar_homepage_storefront/code.html   # Beranda (GET /)
-  tokosegar_katalog_produk_pangan_segar/code.html
-  ... 33 layar, masing-masing code.html + screen.png
+public/assets/thumbs/ # thumbnail 29 layar (dari screen.png export Stitch)
+views/pages/          # 33 layar toko sebagai halaman PHP (lihat "Desain" di bawah)
+  beranda.php, katalog.php, detail-produk.php, keranjang.php, ...
+views/stitch/         # arsip export Google Stitch (TokoSegar) — gambar produk
+  <8 folder gambar produk>/screen.png
   tokosegar_fresh_commerce/DESIGN.md       # token tema
   warm_sunlit_market/DESIGN.md
 config.php            # baca .env, semua setting di satu tempat
@@ -29,20 +30,85 @@ tests/smoke.py        # tes end-to-end via php -S + SQLite: bash tests/smoke.sh
 ganti-nomor-wa.sh     # ganti nomor WA placeholder di semua layar
 ```
 
-## Desain: jangan diubah
+## Desain: jangan diubah (kecuali navigasi)
 
-`views/stitch/` adalah export proyek Stitch **TokoSegar Indonesian
-E-Commerce Platform** (8 Desember 2026), 33 layar. Isinya diverifikasi
-byte-for-byte dengan sha256 sebelum dipindah ke folder ini (33/33 code.html
-identik, 72/72 file export identik) — dan tidak ada satu karakter pun yang
-diubah sesudahnya. Halaman disajikan lewat `readfile()` di
-`public/index.php`, tanpa injeksi markup, CSS, atau script.
+`views/pages/*.php` adalah 33 layar export proyek Stitch **TokoSegar
+Indonesian E-Commerce Platform** (8 Desember 2026), diubah dari `code.html`
+menjadi halaman PHP. Yang berubah **hanya atribut `href`** (navigasi, lihat
+bagian di bawah) — HTML, CSS, teks, dan gambar tidak diubah. Bukti: output
+tiap halaman yang disajikan server, dibandingkan dengan `code.html` aslinya
+dengan mengabaikan atribut `href`, identik 33/33 (0 perbedaan). Tiap halaman
+menyimpan head + konfigurasi Tailwind-nya sendiri seperti hasil export;
+tidak ada layout bersama yang diekstrak. File `code.html` yang lama sudah
+dihapus (tidak ada duplikat); thumbnail pindah ke
+`public/assets/thumbs/<folder-asli>.png` (29 file — 4 layar tidak punya
+`screen.png` di exportnya), dan sisa export (gambar produk + `DESIGN.md`)
+masih di `views/stitch/` sebagai arsip.
 
-Catatan: link antar-layar di dalam HTML Stitch masih memakai nama prototipe
-Stitch (mis. `href="TokoSegar - Keranjang Belanja & Status Kosong"`), bukan
-URL — itu bawaan export Stitch, bukan bug di sini. Navigasi antar-layar
-yang berfungsi adalah lewat route `/halaman/<slug>` di bawah. Galeri lama
-`index.html` di root sudah dihapus dan diganti route dev-only `/galeri`.
+## Navigasi: semua layar terhubung
+
+Semua link prototipe Stitch di dalam layar sudah diganti ke route asli:
+
+- `href="{{DATA:SCREEN:SCREEN_n}}"` (288 link) → `/halaman/<slug>`,
+  dipecahkan dari teks link + atribut `data-path` Stitch sendiri. Contoh:
+  SCREEN_2 → Pengaturan, 4 → Laporan, 6 → Pembayaran (admin),
+  8 → Pelanggan, 10 → Pesanan, 12 → Kategori, 21 → Tambah Produk,
+  23 → Manajemen Produk, 25 → Dashboard Admin, 36 → Pembayaran (VA),
+  38 → Checkout, 40 → Keranjang, 50 → Detail Produk, 52 → Katalog,
+  54 → Beranda.
+- `href="TokoSegar - ..."` (6 link) → route yang sama (Keranjang, Login,
+  Hasil Pencarian Desktop).
+- `href="#"` (225 link) → 172 diganti berdasarkan `data-path` dan teks
+  link yang tidak ambigu (navigasi kategori → Katalog, sidebar admin →
+  layar adminnya, "Daftar Sekarang" → Register, "Masuk di sini" → Login,
+  logo → Beranda, ikon keranjang → Keranjang, dsb.); 53 sengaja dibiarkan
+  (lihat di bawah).
+
+Total yang diganti: **465 link**. Alur pembeli sudah bisa diklik penuh:
+Beranda → Katalog → Detail Produk → Keranjang → Checkout → Pembayaran →
+Riwayat Pesanan. Sidebar admin juga terhubung penuh (Dashboard, Produk,
+Kategori, Pesanan, Pelanggan, Pembayaran, Laporan, Pengaturan, Tambah
+Produk).
+
+Dua pengecualian kecil di CSS: tema Stitch memakai selektor
+`a[href*="SCREEN_21"]` (tombol "+ Tambah Produk Baru" di Admin) dan
+`a[href*="SCREEN_36"]` (tombol "Buat Pesanan & Bayar" di Checkout) untuk
+pewarnaan kuning. Selektor itu ikut diubah ke href barunya supaya warnanya
+tetap sama — ini perubahan href juga, bukan perubahan desain.
+
+### Yang sengaja dibiarkan (54 link)
+
+- **1 link prototipe:** "WhatsApp Care" di layar Pembayaran
+  (`SCREEN_34`) — 2 link lain di layar yang sama ("Cek Status Pembayaran",
+  "Lihat Riwayat Pesanan Saya") mengarah ke Riwayat Pesanan, tapi "WhatsApp
+  Care" bukan layar Riwayat; tidak ada layar customer care, jadi
+  placeholder-nya dibiarkan apa adanya. Catatan: SCREEN_34 sendiri
+  dipetakan ke Riwayat Pesanan berdasarkan 2 dari 3 teks linknya.
+- **12 link "edit"** (`data-path=admin-edit-produk`) — ada 2 varian layar
+  Edit Produk (v1/v2), tidak jelas yang mana yang dimaksud.
+- **16 link "delete" / "Hapus Terpilih" / "Ya, Hapus Produk"**
+  (`data-path=admin-konfirmasi-hapus`) — ada 2 varian layar Konfirmasi
+  Hapus (v1/v2), dan sebagian adalah tombol aksi, bukan navigasi.
+- **11 link "Mitra TokoSegar / Mitra Zelva Shop"** — tidak ada layar mitra.
+- **3 link "Kebijakan Privasi" + 3 link "Syarat & Ketentuan"** — belum ada
+  layar kebijakan/ketentuan.
+- **2 link "Bantuan & Layanan"** — tidak ada layar bantuan.
+- **1 link "Lupa kata sandi?"** — tidak ada layar reset kata sandi.
+- **5 link lain:** "Restock Pemasok Sekarang" (tidak ada layar pemasok),
+  "Riwayat Perubahan", "Wishlist", "Voucher Saya", "Ulasan & Rating"
+  (tidak ada layar untuk itu).
+
+Tidak disentuh: tombol WA melayang (`wa.me/6281234567890`, masih placeholder
+— lihat bagian Nomor WhatsApp), link `tel:`, URL font/CDN/gambar, dan
+anchor dalam halaman (`#tab-ulasan`, `#profil-saya`, dsb.).
+
+Catatan: ada 2 layar yang hampir kembar (Homepage Storefront vs Marketplace
+Storefront, Admin Dashboard vs Admin Dashboard Lengkap). Route `/` memakai
+Homepage Storefront; Marketplace tetap ada di `/halaman/marketplace`.
+Data `data-path` Stitch di 2 link ("Semua Kategori", "Beranda") menunjuk
+`marketplace-storefront`, tapi dipetakan ke Katalog dan Beranda (`/`) sesuai
+alur pembeli yang sudah disepakati — layar Marketplace sendiri tidak
+dihapus.
 
 ## Halaman (route)
 

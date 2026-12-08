@@ -53,69 +53,107 @@ if ($method === 'GET' && $path === '/health') {
     zelva_json_out(200, ['status' => 'ok', 'app' => 'zelva-shop-php']);
 }
 
-// --- Halaman Stitch (desain, disajikan apa adanya) ---------------------------
-// views/stitch/ adalah export Google Stitch yang TIDAK BOLEH diubah.
-// Setiap code.html disajikan byte-for-byte lewat readfile(), tanpa injeksi
-// markup, CSS, atau script apa pun. Link antar-layar di dalam HTML Stitch
-// masih memakai nama prototipe Stitch (bukan URL), jadi navigasi antar-layar
-// lewat /halaman/<slug> di bawah ini. GET / = Beranda.
-$stitch_pages = [
-    'beranda'            => ['tokosegar_homepage_storefront', 'Beranda'],
-    'marketplace'        => ['tokosegar_marketplace_storefront', 'Marketplace Storefront'],
-    'katalog'            => ['tokosegar_katalog_produk_pangan_segar', 'Katalog Produk'],
-    'detail-produk'      => ['tokosegar_detail_produk_pangan_segar', 'Detail Produk'],
-    'pencarian-mobile-1' => ['tokosegar_hasil_pencarian_panel_filter_mobile_1', 'Hasil Pencarian (Mobile) v1'],
-    'pencarian-mobile-2' => ['tokosegar_hasil_pencarian_panel_filter_mobile_2', 'Hasil Pencarian (Mobile) v2'],
-    'pencarian-desktop-1' => ['tokosegar_hasil_pencarian_sepatu_lari_desktop_1', 'Hasil Pencarian (Desktop) v1'],
-    'pencarian-desktop-2' => ['tokosegar_hasil_pencarian_sepatu_lari_desktop_2', 'Hasil Pencarian (Desktop) v2'],
-    'keranjang'          => ['tokosegar_keranjang_belanja_status_kosong', 'Keranjang Belanja'],
-    'checkout'           => ['tokosegar_checkout_pengiriman', 'Checkout & Pengiriman'],
-    'pembayaran'         => ['tokosegar_pembayaran_virtual_account', 'Pembayaran — Virtual Account'],
-    'riwayat'            => ['tokosegar_riwayat_pesanan_order_history_1', 'Riwayat Pesanan'],
-    'riwayat-2'          => ['tokosegar_riwayat_pesanan_order_history_2', 'Riwayat Pesanan v2'],
-    'login'              => ['tokosegar_masuk_ke_akun_login', 'Masuk ke Akun (Login)'],
-    'register'           => ['tokosegar_pendaftaran_akun_baru_register', 'Pendaftaran Akun Baru (Register)'],
-    'profil'             => ['tokosegar_profil_pelanggan_customer_profile', 'Profil Pelanggan'],
-    'admin'              => ['tokosegar_admin_dashboard_lengkap', 'Admin Dashboard Lengkap'],
-    'admin-dashboard-1'  => ['tokosegar_admin_dashboard_1', 'Admin Dashboard v1'],
-    'admin-dashboard-2'  => ['tokosegar_admin_dashboard_2', 'Admin Dashboard v2'],
-    'manajemen-produk'   => ['tokosegar_manajemen_produk_inventaris_admin', 'Manajemen Produk & Inventaris'],
-    'tambah-produk'      => ['tokosegar_tambah_produk_baru_admin_form', 'Tambah Produk Baru'],
-    'edit-produk-1'      => ['tokosegar_edit_produk_headphone_wireless_anc_1', 'Edit Produk v1'],
-    'edit-produk-2'      => ['tokosegar_edit_produk_headphone_wireless_anc_2', 'Edit Produk v2'],
-    'konfirmasi-hapus-1' => ['tokosegar_pola_konfirmasi_hapus_produk_admin_1', 'Konfirmasi Hapus Produk v1'],
-    'konfirmasi-hapus-2' => ['tokosegar_pola_konfirmasi_hapus_produk_admin_2', 'Konfirmasi Hapus Produk v2'],
-    'manajemen-kategori' => ['tokosegar_manajemen_kategori_taksonomi_admin', 'Manajemen Kategori'],
-    'manajemen-pesanan'  => ['tokosegar_manajemen_pesanan_detail_order_admin', 'Manajemen Pesanan & Detail Order'],
-    'manajemen-pelanggan' => ['tokosegar_manajemen_pelanggan_admin', 'Manajemen Pelanggan'],
-    'manajemen-pembayaran' => ['tokosegar_manajemen_pembayaran_audit_transaksi_admin', 'Manajemen Pembayaran'],
-    'laporan-penjualan'  => ['tokosegar_laporan_penjualan_analitik_finansial_admin', 'Laporan Penjualan'],
-    'pengaturan-website' => ['tokosegar_pengaturan_website_toko_admin', 'Pengaturan Website & Toko'],
-    'prototype-1'        => ['untitled_prototype_1', 'Prototype (tanpa judul) 1'],
-    'prototype-2'        => ['untitled_prototype_2', 'Prototype (tanpa judul) 2'],
+// --- Halaman toko (PHP, dari export Stitch) ----------------------------------
+// views/pages/<slug>.php adalah layar Google Stitch "TokoSegar" yang diubah
+// ke PHP: HANYA atribut href yang diubah (navigasi antar-layar ke
+// /halaman/<slug>); HTML, CSS, teks, dan gambar tidak diubah. Setiap halaman
+// menyimpan head + konfigurasi Tailwind-nya sendiri seperti hasil export.
+// Thumbnail layar ada di public/assets/thumbs/<folder-asli>.png; sisa export
+// (gambar produk + DESIGN.md) masih di views/stitch/ sebagai arsip.
+$pages = [
+    'beranda'             => 'Beranda',
+    'marketplace'         => 'Marketplace Storefront',
+    'katalog'             => 'Katalog Produk',
+    'detail-produk'       => 'Detail Produk',
+    'pencarian-mobile-1'  => 'Hasil Pencarian (Mobile) v1',
+    'pencarian-mobile-2'  => 'Hasil Pencarian (Mobile) v2',
+    'pencarian-desktop-1' => 'Hasil Pencarian (Desktop) v1',
+    'pencarian-desktop-2' => 'Hasil Pencarian (Desktop) v2',
+    'keranjang'           => 'Keranjang Belanja',
+    'checkout'            => 'Checkout & Pengiriman',
+    'pembayaran'          => 'Pembayaran — Virtual Account',
+    'riwayat'             => 'Riwayat Pesanan',
+    'riwayat-2'           => 'Riwayat Pesanan v2',
+    'login'               => 'Masuk ke Akun (Login)',
+    'register'            => 'Pendaftaran Akun Baru (Register)',
+    'profil'              => 'Profil Pelanggan',
+    'admin'               => 'Admin Dashboard Lengkap',
+    'admin-dashboard-1'   => 'Admin Dashboard v1',
+    'admin-dashboard-2'   => 'Admin Dashboard v2',
+    'manajemen-produk'    => 'Manajemen Produk & Inventaris',
+    'tambah-produk'       => 'Tambah Produk Baru',
+    'edit-produk-1'       => 'Edit Produk v1',
+    'edit-produk-2'       => 'Edit Produk v2',
+    'konfirmasi-hapus-1'  => 'Konfirmasi Hapus Produk v1',
+    'konfirmasi-hapus-2'  => 'Konfirmasi Hapus Produk v2',
+    'manajemen-kategori'  => 'Manajemen Kategori',
+    'manajemen-pesanan'   => 'Manajemen Pesanan & Detail Order',
+    'manajemen-pelanggan' => 'Manajemen Pelanggan',
+    'manajemen-pembayaran' => 'Manajemen Pembayaran',
+    'laporan-penjualan'   => 'Laporan Penjualan',
+    'pengaturan-website'  => 'Pengaturan Website & Toko',
+    'prototype-1'         => 'Prototype (tanpa judul) 1',
+    'prototype-2'         => 'Prototype (tanpa judul) 2',
 ];
-function zelva_serve_stitch(string $folder): void {
-    $file = dirname(__DIR__) . '/views/stitch/' . $folder . '/code.html';
-    if (!is_file($file)) zelva_json_out(404, ['error' => 'halaman tidak ditemukan']);
+// Folder export Stitch asal tiap halaman (untuk thumbnail /galeri).
+$page_folders = [
+    'beranda' => 'tokosegar_homepage_storefront',
+    'marketplace' => 'tokosegar_marketplace_storefront',
+    'katalog' => 'tokosegar_katalog_produk_pangan_segar',
+    'detail-produk' => 'tokosegar_detail_produk_pangan_segar',
+    'pencarian-mobile-1' => 'tokosegar_hasil_pencarian_panel_filter_mobile_1',
+    'pencarian-mobile-2' => 'tokosegar_hasil_pencarian_panel_filter_mobile_2',
+    'pencarian-desktop-1' => 'tokosegar_hasil_pencarian_sepatu_lari_desktop_1',
+    'pencarian-desktop-2' => 'tokosegar_hasil_pencarian_sepatu_lari_desktop_2',
+    'keranjang' => 'tokosegar_keranjang_belanja_status_kosong',
+    'checkout' => 'tokosegar_checkout_pengiriman',
+    'pembayaran' => 'tokosegar_pembayaran_virtual_account',
+    'riwayat' => 'tokosegar_riwayat_pesanan_order_history_1',
+    'riwayat-2' => 'tokosegar_riwayat_pesanan_order_history_2',
+    'login' => 'tokosegar_masuk_ke_akun_login',
+    'register' => 'tokosegar_pendaftaran_akun_baru_register',
+    'profil' => 'tokosegar_profil_pelanggan_customer_profile',
+    'admin' => 'tokosegar_admin_dashboard_lengkap',
+    'admin-dashboard-1' => 'tokosegar_admin_dashboard_1',
+    'admin-dashboard-2' => 'tokosegar_admin_dashboard_2',
+    'manajemen-produk' => 'tokosegar_manajemen_produk_inventaris_admin',
+    'tambah-produk' => 'tokosegar_tambah_produk_baru_admin_form',
+    'edit-produk-1' => 'tokosegar_edit_produk_headphone_wireless_anc_1',
+    'edit-produk-2' => 'tokosegar_edit_produk_headphone_wireless_anc_2',
+    'konfirmasi-hapus-1' => 'tokosegar_pola_konfirmasi_hapus_produk_admin_1',
+    'konfirmasi-hapus-2' => 'tokosegar_pola_konfirmasi_hapus_produk_admin_2',
+    'manajemen-kategori' => 'tokosegar_manajemen_kategori_taksonomi_admin',
+    'manajemen-pesanan' => 'tokosegar_manajemen_pesanan_detail_order_admin',
+    'manajemen-pelanggan' => 'tokosegar_manajemen_pelanggan_admin',
+    'manajemen-pembayaran' => 'tokosegar_manajemen_pembayaran_audit_transaksi_admin',
+    'laporan-penjualan' => 'tokosegar_laporan_penjualan_analitik_finansial_admin',
+    'pengaturan-website' => 'tokosegar_pengaturan_website_toko_admin',
+    'prototype-1' => 'untitled_prototype_1',
+    'prototype-2' => 'untitled_prototype_2',
+];
+function zelva_serve_page(string $slug): void {
+    global $pages;
+    $file = dirname(__DIR__) . '/views/pages/' . $slug . '.php';
+    if (!isset($pages[$slug]) || !is_file($file)) zelva_json_out(404, ['error' => 'halaman tidak ditemukan']);
     header('Content-Type: text/html; charset=utf-8');
-    readfile($file);
+    include $file;
     exit;
 }
-if ($method === 'GET' && $path === '/') zelva_serve_stitch($stitch_pages['beranda'][0]);
+if ($method === 'GET' && $path === '/') zelva_serve_page('beranda');
 if ($method === 'GET' && preg_match('#^/halaman/([a-z0-9-]+)$#', $path, $m)) {
-    if (!isset($stitch_pages[$m[1]])) zelva_json_out(404, ['error' => 'halaman tidak ditemukan']);
-    zelva_serve_stitch($stitch_pages[$m[1]][0]);
+    zelva_serve_page($m[1]);
 }
 // --- GET /galeri (dev only) ---------------------------------------------------
-// Daftar 33 layar Stitch + thumbnail. Ini BUKAN halaman toko, hanya daftar
-// untuk developer. Thumbnail disajikan lewat /thumb/<folder>.
+// Daftar 33 layar + thumbnail. Ini BUKAN halaman toko, hanya daftar
+// untuk developer. Thumbnail disajikan lewat /thumb/<folder-asli>.
 if ($method === 'GET' && $path === '/galeri') {
     header('Content-Type: text/html; charset=utf-8');
     echo '<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><title>Zelva Shop — Galeri Layar (dev only)</title></head><body>';
     echo '<h1>Zelva Shop — Galeri Layar (dev only)</h1>';
-    echo '<p>Export Google Stitch (TokoSegar), 33 layar. Bukan halaman toko — klik kartu untuk membuka layarnya lewat /halaman/&lt;slug&gt;.</p>';
-    foreach ($stitch_pages as $slug => [$folder, $title]) {
-        $thumb = is_file(dirname(__DIR__) . '/views/stitch/' . $folder . '/screen.png')
+    echo '<p>Layar toko Zelva Shop (dari export Google Stitch TokoSegar), 33 layar. Bukan halaman toko — klik kartu untuk membuka layarnya lewat /halaman/&lt;slug&gt;.</p>';
+    foreach ($pages as $slug => $title) {
+        $folder = $page_folders[$slug];
+        $thumb = is_file(__DIR__ . '/assets/thumbs/' . $folder . '.png')
             ? '<img src="/thumb/' . htmlspecialchars($folder) . '" alt="" style="width:240px">'
             : '(tanpa thumbnail)';
         echo '<p>' . $thumb . '<br><a href="/halaman/' . $slug . '">' . htmlspecialchars($title)
@@ -126,7 +164,7 @@ if ($method === 'GET' && $path === '/galeri') {
 }
 if ($method === 'GET' && preg_match('#^/thumb/([A-Za-z0-9_.-]+)$#', $path, $m)) {
     if (str_contains($m[1], '..')) zelva_json_out(404, ['error' => 'thumbnail tidak ditemukan']);
-    $file = dirname(__DIR__) . '/views/stitch/' . $m[1] . '/screen.png';
+    $file = __DIR__ . '/assets/thumbs/' . $m[1] . '.png';
     if (!is_file($file)) zelva_json_out(404, ['error' => 'thumbnail tidak ditemukan']);
     header('Content-Type: image/png');
     readfile($file);
