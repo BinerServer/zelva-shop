@@ -1,5 +1,5 @@
 <?php
-// Zelva Shop — Konfirmasi Hapus Produk v2 (/halaman/konfirmasi-hapus-2)
+// Zelva Shop — Konfirmasi Hapus Produk (/halaman/konfirmasi-hapus)
 // Layar export Google Stitch "TokoSegar" (2026-12-08), diubah ke PHP.
 // Hanya atribut href yang diubah (navigasi ke /halaman/<slug>);
 // HTML, CSS, teks, dan gambar tidak diubah.

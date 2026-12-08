@@ -9,8 +9,8 @@ manual, ongkir + resi + tracking api.co.id).
 ```
 public/index.php      # front controller: halaman toko + semua endpoint API
 public/.htaccess      # Apache: arahkan semua request ke index.php, blokir .env
-public/assets/thumbs/ # thumbnail 29 layar (dari screen.png export Stitch)
-views/pages/          # 33 layar toko sebagai halaman PHP (lihat "Desain" di bawah)
+public/assets/thumbs/ # thumbnail 23 layar (dari screen.png export Stitch)
+views/pages/          # 23 layar toko sebagai halaman PHP (lihat "Desain" di bawah)
   beranda.php, katalog.php, detail-produk.php, keranjang.php, ...
 views/stitch/         # arsip export Google Stitch (TokoSegar) — gambar produk
   <8 folder gambar produk>/screen.png
@@ -32,18 +32,19 @@ ganti-nomor-wa.sh     # ganti nomor WA placeholder di semua layar
 
 ## Desain: jangan diubah (kecuali navigasi)
 
-`views/pages/*.php` adalah 33 layar export proyek Stitch **TokoSegar
+`views/pages/*.php` adalah layar export proyek Stitch **TokoSegar
 Indonesian E-Commerce Platform** (8 Desember 2026), diubah dari `code.html`
 menjadi halaman PHP. Yang berubah **hanya atribut `href`** (navigasi, lihat
 bagian di bawah) — HTML, CSS, teks, dan gambar tidak diubah. Bukti: output
 tiap halaman yang disajikan server, dibandingkan dengan `code.html` aslinya
-dengan mengabaikan atribut `href`, identik 33/33 (0 perbedaan). Tiap halaman
+dengan mengabaikan atribut `href`, identik 33/33 (0 perbedaan) saat pertama
+diubah ke PHP. Setelah itu 10 varian/duplikat dihapus sehingga tersisa
+**23 layar kanonis** (lihat "Layar yang dihapus" di bawah). Tiap halaman
 menyimpan head + konfigurasi Tailwind-nya sendiri seperti hasil export;
 tidak ada layout bersama yang diekstrak. File `code.html` yang lama sudah
 dihapus (tidak ada duplikat); thumbnail pindah ke
-`public/assets/thumbs/<folder-asli>.png` (29 file — 4 layar tidak punya
-`screen.png` di exportnya), dan sisa export (gambar produk + `DESIGN.md`)
-masih di `views/stitch/` sebagai arsip.
+`public/assets/thumbs/<folder-asli>.png` (23 file), dan sisa export (gambar
+produk + `DESIGN.md`) masih di `views/stitch/` sebagai arsip.
 
 ## Navigasi: semua layar terhubung
 
@@ -64,7 +65,12 @@ Semua link prototipe Stitch di dalam layar sudah diganti ke route asli:
   logo → Beranda, ikon keranjang → Keranjang, dsb.); 53 sengaja dibiarkan
   (lihat di bawah).
 
-Total yang diganti: **465 link**. Alur pembeli sudah bisa diklik penuh:
+Total yang diganti saat pertama dihubungkan: **465 link**. Setelah
+perapian (hapus varian, lihat di bawah), ditambah 28 link: tombol "Cari" di
+Beranda + 6 chip pencarian di Hasil Pencarian Desktop diarahkan ke layar
+kanonis, dan 28 link edit/hapus di Manajemen Produk (12 edit + 16 hapus)
+yang tadinya dibiarkan karena ada 2 varian, kini mengarah ke layar
+Edit Produk / Konfirmasi Hapus yang sudah tinggal satu. Alur pembeli sudah bisa diklik penuh:
 Beranda → Katalog → Detail Produk → Keranjang → Checkout → Pembayaran →
 Riwayat Pesanan. Sidebar admin juga terhubung penuh (Dashboard, Produk,
 Kategori, Pesanan, Pelanggan, Pembayaran, Laporan, Pengaturan, Tambah
@@ -76,7 +82,7 @@ Dua pengecualian kecil di CSS: tema Stitch memakai selektor
 pewarnaan kuning. Selektor itu ikut diubah ke href barunya supaya warnanya
 tetap sama — ini perubahan href juga, bukan perubahan desain.
 
-### Yang sengaja dibiarkan (54 link)
+### Yang sengaja dibiarkan (26 link)
 
 - **1 link prototipe:** "WhatsApp Care" di layar Pembayaran
   (`SCREEN_34`) — 2 link lain di layar yang sama ("Cek Status Pembayaran",
@@ -84,11 +90,6 @@ tetap sama — ini perubahan href juga, bukan perubahan desain.
   Care" bukan layar Riwayat; tidak ada layar customer care, jadi
   placeholder-nya dibiarkan apa adanya. Catatan: SCREEN_34 sendiri
   dipetakan ke Riwayat Pesanan berdasarkan 2 dari 3 teks linknya.
-- **12 link "edit"** (`data-path=admin-edit-produk`) — ada 2 varian layar
-  Edit Produk (v1/v2), tidak jelas yang mana yang dimaksud.
-- **16 link "delete" / "Hapus Terpilih" / "Ya, Hapus Produk"**
-  (`data-path=admin-konfirmasi-hapus`) — ada 2 varian layar Konfirmasi
-  Hapus (v1/v2), dan sebagian adalah tombol aksi, bukan navigasi.
 - **11 link "Mitra TokoSegar / Mitra Zelva Shop"** — tidak ada layar mitra.
 - **3 link "Kebijakan Privasi" + 3 link "Syarat & Ketentuan"** — belum ada
   layar kebijakan/ketentuan.
@@ -102,13 +103,30 @@ Tidak disentuh: tombol WA melayang (`wa.me/6281234567890`, masih placeholder
 — lihat bagian Nomor WhatsApp), link `tel:`, URL font/CDN/gambar, dan
 anchor dalam halaman (`#tab-ulasan`, `#profil-saya`, dsb.).
 
-Catatan: ada 2 layar yang hampir kembar (Homepage Storefront vs Marketplace
-Storefront, Admin Dashboard vs Admin Dashboard Lengkap). Route `/` memakai
-Homepage Storefront; Marketplace tetap ada di `/halaman/marketplace`.
-Data `data-path` Stitch di 2 link ("Semua Kategori", "Beranda") menunjuk
-`marketplace-storefront`, tapi dipetakan ke Katalog dan Beranda (`/`) sesuai
-alur pembeli yang sudah disepakati — layar Marketplace sendiri tidak
-dihapus.
+## Layar yang dihapus (varian/duplikat — 8 Des 2026 malam)
+
+Dari 33 layar export, 10 dihapus supaya hanya layar yang dipakai yang
+tersisa (23 layar). Yang disimpan selalu varian **Zelva Sunny**
+(kuning `#FFB81C` / oranye) dan yang paling lengkap; varian `_1` adalah
+tema hijau lama (emerald) sebelum recolor.
+
+| Dihapus | Alasan |
+|---|---|
+| Marketplace Storefront | Duplikat Beranda (hero berbeda, flash sale di depan); Beranda yang dipakai sebagai `/` |
+| Admin Dashboard v1 | Bukan dashboard — isinya Daftar Produk & Inventaris + modal hapus |
+| Admin Dashboard v2 | Varian dashboard yang lebih pendek (tanpa "Produk Terlaris", ada "Komposisi Kategori"); Admin Dashboard Lengkap lebih lengkap |
+| Edit Produk v1 | Sama isinya dengan v2, hanya tema hijau lama; v2 (Zelva) yang disimpan |
+| Konfirmasi Hapus Produk v1 | Teks sama dengan v2, tema hijau lama; v2 juga punya tombol WA |
+| Hasil Pencarian (Mobile) v1 | Varian lama, tema hijau; v2 (Zelva) yang disimpan |
+| Hasil Pencarian (Desktop) v1 | Produk sama dengan v2, tema hijau lama; v2 (Zelva) yang disimpan |
+| Riwayat Pesanan v2 | Bukan riwayat sama sekali — 536/541 kata sama dengan Beranda (salinan storefront yang salah label) |
+| Prototype 1 & 2 (tanpa judul) | Bukan layar — salinan Admin Dashboard Lengkap, tanpa judul |
+
+Link ke layar yang dihapus sudah diarahkan ulang ke layar kanonisnya
+(`marketplace` → Beranda, `admin-dashboard-1/2` → Admin, `edit-produk-1/2`
+→ Edit Produk, `konfirmasi-hapus-1/2` → Konfirmasi Hapus,
+`pencarian-*-1/2` → `pencarian-*`, `riwayat-2` → Riwayat,
+`prototype-1/2` → Admin). Route layar yang dihapus kini 404.
 
 ## Halaman (route)
 
@@ -125,23 +143,20 @@ dihapus.
 | `GET /halaman/login` | Masuk ke Akun (Login) |
 | `GET /halaman/register` | Pendaftaran Akun Baru |
 | `GET /halaman/profil` | Profil Pelanggan |
-| `GET /halaman/pencarian-mobile-1` / `-2` | Hasil Pencarian (Mobile) v1/v2 |
-| `GET /halaman/pencarian-desktop-1` / `-2` | Hasil Pencarian (Desktop) v1/v2 |
-| `GET /halaman/marketplace` | Marketplace Storefront |
+| `GET /halaman/pencarian-mobile` | Hasil Pencarian (Mobile) |
+| `GET /halaman/pencarian-desktop` | Hasil Pencarian (Desktop) |
 | `GET /halaman/admin` | Admin Dashboard Lengkap |
-| `GET /halaman/admin-dashboard-1` / `-2` | Admin Dashboard v1/v2 |
 | `GET /halaman/manajemen-produk` | Manajemen Produk & Inventaris |
 | `GET /halaman/tambah-produk` | Tambah Produk Baru |
-| `GET /halaman/edit-produk-1` / `-2` | Edit Produk v1/v2 |
-| `GET /halaman/konfirmasi-hapus-1` / `-2` | Konfirmasi Hapus Produk v1/v2 |
+| `GET /halaman/edit-produk` | Edit Produk |
+| `GET /halaman/konfirmasi-hapus` | Konfirmasi Hapus Produk |
 | `GET /halaman/manajemen-kategori` | Manajemen Kategori |
 | `GET /halaman/manajemen-pesanan` | Manajemen Pesanan & Detail Order |
 | `GET /halaman/manajemen-pelanggan` | Manajemen Pelanggan |
 | `GET /halaman/manajemen-pembayaran` | Manajemen Pembayaran |
 | `GET /halaman/laporan-penjualan` | Laporan Penjualan |
 | `GET /halaman/pengaturan-website` | Pengaturan Website & Toko |
-| `GET /halaman/prototype-1` / `-2` | Prototype (tanpa judul) 1/2 |
-| `GET /galeri` | Daftar 33 layar + thumbnail — **dev only, bukan halaman toko** |
+| `GET /galeri` | Daftar 23 layar + thumbnail — **dev only, bukan halaman toko** |
 | `GET /health` | Cek hidup (JSON `{"status":"ok"}`) |
 
 ## Endpoint API
@@ -186,7 +201,7 @@ tidak ikut expired.
 
 ## Nomor WhatsApp (placeholder — ganti dulu sebelum publikasi)
 
-Tombol WA melayang ada di 23 dari 33 layar dan masih mengarah ke nomor
+Tombol WA melayang ada di 23 dari 23 layar (semua layar) dan masih mengarah ke nomor
 contoh `wa.me/6281234567890`. Ganti dengan nomor contact person asli:
 
 ```bash
@@ -220,7 +235,7 @@ atasnya) — jangan taruh `.env` di dalam `public_html`.
 
 ## Lihat desain di GitHub Pages (statis, tanpa PHP)
 
-Folder `docs/` adalah salinan statis dari 33 layar untuk GitHub Pages
+Folder `docs/` adalah salinan statis dari 23 layar untuk GitHub Pages
 (PHP tidak jalan di Pages). Dibangun dari `views/pages/*.php` dengan
 header PHP dibuang dan link `/halaman/<slug>` diubah jadi `<slug>.html`;
 HTML, CSS, teks, dan gambar tidak diubah. `docs/index.html` = Beranda,

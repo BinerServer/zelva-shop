@@ -1,5 +1,5 @@
 <?php
-// Zelva Shop — Edit Produk v2 (/halaman/edit-produk-2)
+// Zelva Shop — Edit Produk (/halaman/edit-produk)
 // Layar export Google Stitch "TokoSegar" (2026-12-08), diubah ke PHP.
 // Hanya atribut href yang diubah (navigasi ke /halaman/<slug>);
 // HTML, CSS, teks, dan gambar tidak diubah.
