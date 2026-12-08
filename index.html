@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zelva Shop — Galeri Layar (Stitch Export)</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box} body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:#FFF8E1;color:#3d2b00}
+header{background:linear-gradient(135deg,#FFB81C,#FF8F00);color:#fff;padding:28px 20px 22px}
+header h1{font-family:'Baloo 2',cursive;margin:0;font-size:28px;line-height:1.15}
+header p{margin:8px 0 0;opacity:.95;max-width:720px;font-size:14px;line-height:1.6}
+main{max-width:1060px;margin:0 auto;padding:20px 16px 48px}
+.notice{background:#fff;border:2px solid #FFB81C;border-radius:14px;padding:14px 16px;font-size:13.5px;line-height:1.65;margin:0 0 22px}
+.notice b{color:#7A3E00} .notice code{background:#FFF3D6;padding:1px 6px;border-radius:6px;font-size:12.5px}
+h2{font-family:'Baloo 2',cursive;color:#7A3E00;font-size:20px;margin:26px 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.card{display:block;background:#fff;border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;box-shadow:0 2px 10px rgba(122,62,0,.10);border:1px solid #f3e2b8}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;display:block;background:#f6ead0}
+.nothumb{aspect-ratio:16/10;display:flex;align-items:center;justify-content:center;text-align:center;background:linear-gradient(135deg,#FFE9A8,#FFB81C);color:#7A3E00;font-family:'Baloo 2',cursive;font-weight:700;font-size:17px;line-height:1.4;padding:12px}
+.card-body{padding:12px 14px 14px}
+.card-title{font-weight:700;font-size:15px;color:#7A3E00}
+.card-note{font-size:12.5px;color:#7a6a45;margin:3px 0 8px;line-height:1.45}
+.card-path{font-size:11px;color:#a08c5a;margin-top:8px;word-break:break-all}
+.badge{display:inline-block;font-size:11px;font-weight:700;padding:3px 9px;border-radius:99px}
+.badge.wa{background:#dcf8e7;color:#137a3f} .badge.nowa{background:#fdeeda;color:#9a6200}
+footer{text-align:center;font-size:12px;color:#a08c5a;padding:0 16px 32px}
+</style>
+</head>
+<body>
+<header>
+<h1>☀️ Zelva Shop — Galeri Layar</h1>
+<p>Export code dari Google Stitch (proyek TokoSegar), 8 Desember 2026. 33 layar HTML statis + aset gambar. Klik kartu untuk membuka layarnya. Ini desain saja — tanpa logika keranjang, pembayaran, atau backend.</p>
+</header>
+<main>
+<div class="notice">⚠️ <b>Nomor WA masih placeholder.</b> Tombol WhatsApp melayang di 23 layar masih mengarah ke <code>wa.me/6281234567890</code> — ganti dulu dengan nomor contact person asli sebelum dipublikasikan. Caranya: <code>./ganti-nomor-wa.sh 628xxxxxxxxxx</code> &nbsp;•&nbsp; 10 layar belum ada tombol WA-nya (kebanyakan duplikat/varian lama + 2 prototype). &nbsp;•&nbsp; Nomor <code>6281289219920</code> di layar Detail Pesanan itu nomor pelanggan dummy (Ibu Ratna Kusuma), bukan nomor contact person.</div>
+<h2>🛍️ Alur Pembeli — 7 layar utama</h2><div class="grid"><a class="card" href="tokosegar_homepage_storefront/code.html">
+<img src="tokosegar_homepage_storefront/screen.png" alt="Beranda" loading="lazy">
+<div class="card-body"><div class="card-title">Beranda</div><div class="card-note">Homepage Storefront — layar awal</div><span class="badge wa">Tombol WA ✓</span><div class="card-path">tokosegar_homepage_storefront/code.html</div></div></a><a class="card" href="tokosegar_katalog_produk_pangan_segar/code.html">
+<img src="tokosegar_katalog_produk_pangan_segar/screen.png" alt="Katalog Produk" loading="lazy">
+<div class="card-body"><div class="card-title">Katalog Produk</div><div class="card-note">Katalog produk pangan segar</div><span class="badge wa">Tombol WA ✓</span><div class="card-path">tokosegar_katalog_produk_pangan_segar/code.html</div></div></a><a class="card" href="tokosegar_detail_produk_pangan_segar/code.html">
+<img src="tokosegar_detail_produk_pangan_segar/screen.png" alt="Detail Produk" loading="lazy">
+<div class="card-body"><div class="card-title">Detail Produk</div><div class="card-note">Detail produk pangan segar</div><span class="badge wa">Tombol WA ✓</span><div class="card-path">tokosegar_detail_produk_pangan_segar/code.html</div></div></a><a class="card" href="tokosegar_keranjang_belanja_status_kosong/code.html">
+<img src="tokosegar_keranjang_belanja_status_kosong/screen.png" alt="Keranjang Belanja" loading="lazy">
+<div class="card-body"><div class="card-title">Keranjang Belanja</div><div class="card-note">Keranjang + status kosong</div><span class="badge wa">Tombol WA ✓</span><div class="card-path">tokosegar_keranjang_belanja_status_kosong/code.html</div></div></a><a class="card" href="tokosegar_checkout_pengiriman/code.html">
+<img src="tokosegar_checkout_pengiriman/screen.png" alt="Checkout & Pengiriman" loading="lazy">
+<div class="card-body"><div class="card-title">Checkout & Pengiriman</div><div class="card-note">Checkout + pilih pengiriman</div><span class="badge wa">Tombol WA ✓</span><div class="card-path">tokosegar_checkout_pengiriman/code.html</div></div></a><a class="card" href="tokosegar_pembayaran_virtual_account/code.html">
+<img src="tokosegar_pembayaran_virtual_account/screen.png" alt="Pembayaran — Virtual Account" loading="lazy">
+<div class="card-body"><div class="card-title">Pembayaran — Virtual Account</div><div class="card-note">Pembayaran via VA</div><span class="badge wa">Tombol WA ✓</span><div class="card-path">tokosegar_pembayaran_virtual_account/code.html</div></div></a><a class="card" href="tokosegar_riwayat_pesanan_order_history_1/code.html">
+<img src="tokosegar_riwayat_pesanan_order_history_1/screen.png" alt="Riwayat Pesanan" loading="lazy">
+<div class="card-body"><div class="card-title">Riwayat Pesanan</div><div class="card-note">Order history</div><span class="badge wa">Tombol WA ✓</span><div class="card-path">tokosegar_riwayat_pesanan_order_history_1/code.html</div></div></a></div><h2>🔍 Pembeli — layar lain</h2><div class="grid"><a class="card" href="tokosegar_marketplace_storefront/code.html">
+<img src="tokosegar_marketplace_storefront/screen.png" alt="Marketplace Storefront" loading="lazy">
+<div class="card-body"><div class="card-title">Marketplace Storefront</div><div class="card-note">Duplikat Beranda — versi marketplace</div><span class="badge nowa">Tanpa tombol WA</span><div class="card-path">tokosegar_marketplace_storefront/code.html</div></div></a><a class="card" href="tokosegar_hasil_pencarian_panel_filter_mobile_1/code.html">
+<img src="tokosegar_hasil_pencarian_panel_filter_mobile_1/screen.png" alt="Hasil Pencarian (Mobile)" loading="lazy">
+<div class="card-body"><div class="card-title">Hasil Pencarian (Mobile)</div><div class="card-note">Panel filter mobile — v1</div><span class="badge nowa">Tanpa tombol WA</span><div class="card-path">tokosegar_hasil_pencarian_panel_filter_mobile_1/code.html</div></div></a><a class="card" href="tokosegar_hasil_pencarian_panel_filter_mobile_2/code.html">
+<img src="tokosegar_hasil_pencarian_panel_filter_mobile_2/screen.png" alt="Hasil Pencarian (Mobile)" loading="lazy">
+<div class="card-body"><div class="card-title">Hasil Pencarian (Mobile)</div><div class="card-note">Panel filter mobile — v2</div><span class="badge wa">Tombol WA ✓</span><div class="card-path">tokosegar_hasil_pencarian_panel_filter_mobile_2/code.html</div></div></a><a class="card" href="tokosegar_hasil_pencarian_sepatu_lari_desktop_1/code.html">
+<img src="tokosegar_hasil_pencarian_sepatu_lari_desktop_1/screen.png" alt="Hasil Pencarian (Desktop)" loading="lazy">
+<div class="card-body"><div class="card-title">Hasil Pencarian (Desktop)</div><div class="card-note">Pencarian sepatu lari — v1</div><span class="badge nowa">Tanpa tombol WA</span><div class="card-path">tokosegar_hasil_pencarian_sepatu_lari_desktop_1/code.html</div></div></a><a class="card" href="tokosegar_hasil_pencarian_sepatu_lari_desktop_2/code.html">
+<img src="tokosegar_hasil_pencarian_sepatu_lari_desktop_2/screen.png" alt="Hasil Pencarian (Desktop)" loading="lazy">
+<div class="card-body"><div class="card-title">Hasil Pencarian (Desktop)</div><div class="card-note">Pencarian sepatu lari — v2</div><span class="badge wa">Tombol WA ✓</span><div class="card-path">tokosegar_hasil_pencarian_sepatu_lari_desktop_2/code.html</div></div></a><a class="card" href="tokosegar_masuk_ke_akun_login/code.html">
+<img src="tokosegar_masuk_ke_akun_login/screen.png" alt="Login" loading="lazy">
+<div class="card-body"><div class="card-title">Login</div><div class="card-note">Masuk ke akun</div><span class="badge wa">Tombol WA ✓</span><div class="card-path">tokosegar_masuk_ke_akun_login/code.html</div></div></a><a class="card" href="tokosegar_pendaftaran_akun_baru_register/code.html">
+<img src="tokosegar_pendaftaran_akun_baru_register/screen.png" alt="Registrasi" loading="lazy">
+<div class="card-body"><div class="card-title">Registrasi</div><div class="card-note">Pendaftaran akun baru</div><span class="badge wa">Tombol WA ✓</span><div class="card-path">tokosegar_pendaftaran_akun_baru_register/code.html</div></div></a><a class="card" href="tokosegar_profil_pelanggan_customer_profile/code.html">
+<img src="tokosegar_profil_pelanggan_customer_profile/screen.png" alt="Profil Pelanggan" loading="lazy">
+<div class="card-body"><div class="card-title">Profil Pelanggan</div><div class="card-note">Customer profile</div><span class="badge wa">Tombol WA ✓</span><div class="card-path">tokosegar_profil_pelanggan_customer_profile/code.html</div></div></a><a class="card" href="tokosegar_riwayat_pesanan_order_history_2/code.html">
+<div class="nothumb">☀️<br>Riwayat Pesanan v2</div>
+<div class="card-body"><div class="card-title">Riwayat Pesanan v2</div><div class="card-note">Order history — varian 2</div><span class="badge nowa">Tanpa tombol WA</span><div class="card-path">tokosegar_riwayat_pesanan_order_history_2/code.html</div></div></a></div><h2>⚙️ Admin — 15 layar</h2><div class="grid"><a class="card" href="tokosegar_admin_dashboard_lengkap/code.html">
+<img src="tokosegar_admin_dashboard_lengkap/screen.png" alt="Dashboard Admin (Lengkap)" loading="lazy">
+<div class="card-body"><div class="card-title">Dashboard Admin (Lengkap)</div><div class="card-note">Dashboard statistik admin</div><span class="badge wa">Tombol WA ✓</span><div class="card-path">tokosegar_admin_dashboard_lengkap/code.html</div></div></a><a class="card" href="tokosegar_admin_dashboard_1/code.html">
+<div class="nothumb">☀️<br>Dashboard Admin v1</div>
+<div class="card-body"><div class="card-title">Dashboard Admin v1</div><div class="card-note">Varian awal dashboard</div><span class="badge nowa">Tanpa tombol WA</span><div class="card-path">tokosegar_admin_dashboard_1/code.html</div></div></a><a class="card" href="tokosegar_admin_dashboard_2/code.html">
+<img src="tokosegar_admin_dashboard_2/screen.png" alt="Dashboard Admin v2" loading="lazy">
+<div class="card-body"><div class="card-title">Dashboard Admin v2</div><div class="card-note">Varian awal dashboard</div><span class="badge nowa">Tanpa tombol WA</span><div class="card-path">tokosegar_admin_dashboard_2/code.html</div></div></a><a class="card" href="tokosegar_manajemen_produk_inventaris_admin/code.html">
+<img src="tokosegar_manajemen_produk_inventaris_admin/screen.png" alt="Manajemen Produk" loading="lazy">
+<div class="card-body"><div class="card-title">Manajemen Produk</div><div class="card-note">Inventaris produk admin</div><span class="badge wa">Tombol WA ✓</span><div class="card-path">tokosegar_manajemen_produk_inventaris_admin/code.html</div></div></a><a class="card" href="tokosegar_tambah_produk_baru_admin_form/code.html">
+<img src="tokosegar_tambah_produk_baru_admin_form/screen.png" alt="Tambah Produk" loading="lazy">
+<div class="card-body"><div class="card-title">Tambah Produk</div><div class="card-note">Form tambah produk baru</div><span class="badge wa">Tombol WA ✓</span><div class="card-path">tokosegar_tambah_produk_baru_admin_form/code.html</div></div></a><a class="card" href="tokosegar_edit_produk_headphone_wireless_anc_1/code.html">
+<img src="tokosegar_edit_produk_headphone_wireless_anc_1/screen.png" alt="Edit Produk v1" loading="lazy">
+<div class="card-body"><div class="card-title">Edit Produk v1</div><div class="card-note">Form edit produk</div><span class="badge nowa">Tanpa tombol WA</span><div class="card-path">tokosegar_edit_produk_headphone_wireless_anc_1/code.html</div></div></a><a class="card" href="tokosegar_edit_produk_headphone_wireless_anc_2/code.html">
+<img src="tokosegar_edit_produk_headphone_wireless_anc_2/screen.png" alt="Edit Produk v2" loading="lazy">
+<div class="card-body"><div class="card-title">Edit Produk v2</div><div class="card-note">Form edit produk</div><span class="badge wa">Tombol WA ✓</span><div class="card-path">tokosegar_edit_produk_headphone_wireless_anc_2/code.html</div></div></a><a class="card" href="tokosegar_manajemen_kategori_taksonomi_admin/code.html">
+<img src="tokosegar_manajemen_kategori_taksonomi_admin/screen.png" alt="Manajemen Kategori" loading="lazy">
+<div class="card-body"><div class="card-title">Manajemen Kategori</div><div class="card-note">Taksonomi kategori</div><span class="badge wa">Tombol WA ✓</span><div class="card-path">tokosegar_manajemen_kategori_taksonomi_admin/code.html</div></div></a><a class="card" href="tokosegar_manajemen_pesanan_detail_order_admin/code.html">
+<img src="tokosegar_manajemen_pesanan_detail_order_admin/screen.png" alt="Detail Pesanan (Admin)" loading="lazy">
+<div class="card-body"><div class="card-title">Detail Pesanan (Admin)</div><div class="card-note">Detail order + pelanggan</div><span class="badge wa">Tombol WA ✓</span><div class="card-path">tokosegar_manajemen_pesanan_detail_order_admin/code.html</div></div></a><a class="card" href="tokosegar_manajemen_pelanggan_admin/code.html">
+<img src="tokosegar_manajemen_pelanggan_admin/screen.png" alt="Manajemen Pelanggan" loading="lazy">
+<div class="card-body"><div class="card-title">Manajemen Pelanggan</div><div class="card-note">Daftar pelanggan</div><span class="badge wa">Tombol WA ✓</span><div class="card-path">tokosegar_manajemen_pelanggan_admin/code.html</div></div></a><a class="card" href="tokosegar_manajemen_pembayaran_audit_transaksi_admin/code.html">
+<img src="tokosegar_manajemen_pembayaran_audit_transaksi_admin/screen.png" alt="Manajemen Pembayaran" loading="lazy">
+<div class="card-body"><div class="card-title">Manajemen Pembayaran</div><div class="card-note">Audit transaksi</div><span class="badge wa">Tombol WA ✓</span><div class="card-path">tokosegar_manajemen_pembayaran_audit_transaksi_admin/code.html</div></div></a><a class="card" href="tokosegar_laporan_penjualan_analitik_finansial_admin/code.html">
+<img src="tokosegar_laporan_penjualan_analitik_finansial_admin/screen.png" alt="Laporan Penjualan" loading="lazy">
+<div class="card-body"><div class="card-title">Laporan Penjualan</div><div class="card-note">Analitik finansial</div><span class="badge wa">Tombol WA ✓</span><div class="card-path">tokosegar_laporan_penjualan_analitik_finansial_admin/code.html</div></div></a><a class="card" href="tokosegar_pengaturan_website_toko_admin/code.html">
+<img src="tokosegar_pengaturan_website_toko_admin/screen.png" alt="Pengaturan Website" loading="lazy">
+<div class="card-body"><div class="card-title">Pengaturan Website</div><div class="card-note">Pengaturan toko</div><span class="badge wa">Tombol WA ✓</span><div class="card-path">tokosegar_pengaturan_website_toko_admin/code.html</div></div></a><a class="card" href="tokosegar_pola_konfirmasi_hapus_produk_admin_1/code.html">
+<img src="tokosegar_pola_konfirmasi_hapus_produk_admin_1/screen.png" alt="Konfirmasi Hapus Produk v1" loading="lazy">
+<div class="card-body"><div class="card-title">Konfirmasi Hapus Produk v1</div><div class="card-note">Modal konfirmasi hapus</div><span class="badge nowa">Tanpa tombol WA</span><div class="card-path">tokosegar_pola_konfirmasi_hapus_produk_admin_1/code.html</div></div></a><a class="card" href="tokosegar_pola_konfirmasi_hapus_produk_admin_2/code.html">
+<img src="tokosegar_pola_konfirmasi_hapus_produk_admin_2/screen.png" alt="Konfirmasi Hapus Produk v2" loading="lazy">
+<div class="card-body"><div class="card-title">Konfirmasi Hapus Produk v2</div><div class="card-note">Modal konfirmasi hapus</div><span class="badge wa">Tombol WA ✓</span><div class="card-path">tokosegar_pola_konfirmasi_hapus_produk_admin_2/code.html</div></div></a></div><h2>🧪 Prototype</h2><div class="grid"><a class="card" href="untitled_prototype_1/code.html">
+<div class="nothumb">☀️<br>Prototype 1</div>
+<div class="card-body"><div class="card-title">Prototype 1</div><div class="card-note">Prototype tanpa judul</div><span class="badge nowa">Tanpa tombol WA</span><div class="card-path">untitled_prototype_1/code.html</div></div></a><a class="card" href="untitled_prototype_2/code.html">
+<div class="nothumb">☀️<br>Prototype 2</div>
+<div class="card-body"><div class="card-title">Prototype 2</div><div class="card-note">Prototype tanpa judul</div><span class="badge nowa">Tanpa tombol WA</span><div class="card-path">untitled_prototype_2/code.html</div></div></a></div>
+</main>
+<footer>Zelva Shop • Export Stitch 8 Des 2026 • Desain statis — backend PHP native terpisah</footer>
+</body>
+</html>
