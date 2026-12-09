@@ -9,9 +9,10 @@ manual, ongkir + resi + tracking api.co.id).
 ```
 public/index.php      # front controller: halaman toko + semua endpoint API
 public/.htaccess      # Apache: arahkan semua request ke index.php, blokir .env
-public/assets/thumbs/ # thumbnail 23 layar (dari screen.png export Stitch)
-views/pages/          # 23 layar toko sebagai halaman PHP (lihat "Desain" di bawah)
-  beranda.php, katalog.php, detail-produk.php, keranjang.php, ...
+public/assets/thumbs/ # thumbnail 22 layar (dari screen.png export Stitch)
+views/pages/          # 22 layar toko sebagai halaman PHP (lihat "Desain" di bawah)
+  beranda.php, detail-produk.php, keranjang.php, ...
+views/components/      # komponen bersama: sidebar.php (satu sidebar untuk semua layar)
 views/stitch/         # arsip export Google Stitch (TokoSegar) — gambar produk
   <8 folder gambar produk>/screen.png
   tokosegar_fresh_commerce/DESIGN.md       # token tema
@@ -39,9 +40,10 @@ bagian di bawah) — HTML, CSS, teks, dan gambar tidak diubah. Bukti: output
 tiap halaman yang disajikan server, dibandingkan dengan `code.html` aslinya
 dengan mengabaikan atribut `href`, identik 33/33 (0 perbedaan) saat pertama
 diubah ke PHP. Setelah itu 10 varian/duplikat dihapus sehingga tersisa
-**23 layar kanonis** (lihat "Layar yang dihapus" di bawah). Tiap halaman
+**22 layar kanonis** (lihat "Layar yang dihapus" di bawah). Tiap halaman
 menyimpan head + konfigurasi Tailwind-nya sendiri seperti hasil export;
-tidak ada layout bersama yang diekstrak. File `code.html` yang lama sudah
+tidak ada layout bersama yang diekstrak — kecuali sidebar, yang sejak 9 Des 2026
+menjadi satu komponen bersama di `views/components/sidebar.php` (lihat di bawah). File `code.html` yang lama sudah
 dihapus (tidak ada duplikat); thumbnail pindah ke
 `public/assets/thumbs/<folder-asli>.png` (23 file), dan sisa export (gambar
 produk + `DESIGN.md`) masih di `views/stitch/` sebagai arsip.
@@ -134,7 +136,6 @@ Link ke layar yang dihapus sudah diarahkan ulang ke layar kanonisnya
 |---|---|
 | `GET /` | Beranda (Homepage Storefront) |
 | `GET /halaman/beranda` | Beranda |
-| `GET /halaman/katalog` | Katalog Produk |
 | `GET /halaman/detail-produk` | Detail Produk |
 | `GET /halaman/keranjang` | Keranjang Belanja |
 | `GET /halaman/checkout` | Checkout & Pengiriman |
@@ -156,7 +157,7 @@ Link ke layar yang dihapus sudah diarahkan ulang ke layar kanonisnya
 | `GET /halaman/manajemen-pembayaran` | Manajemen Pembayaran |
 | `GET /halaman/laporan-penjualan` | Laporan Penjualan |
 | `GET /halaman/pengaturan-website` | Pengaturan Website & Toko |
-| `GET /galeri` | Daftar 23 layar + thumbnail — **dev only, bukan halaman toko** |
+| `GET /galeri` | Daftar 22 layar + thumbnail — **dev only, bukan halaman toko** |
 | `GET /health` | Cek hidup (JSON `{"status":"ok"}`) |
 
 ## Endpoint API
@@ -201,7 +202,7 @@ tidak ikut expired.
 
 ## Nomor WhatsApp (placeholder — ganti dulu sebelum publikasi)
 
-Tombol WA melayang ada di 23 dari 23 layar (semua layar) dan masih mengarah ke nomor
+Tombol WA melayang ada di 22 dari 22 layar (semua layar) dan masih mengarah ke nomor
 contoh `wa.me/6281234567890`. Ganti dengan nomor contact person asli:
 
 ```bash
@@ -235,7 +236,7 @@ atasnya) — jangan taruh `.env` di dalam `public_html`.
 
 ## Lihat desain di GitHub Pages (statis, tanpa PHP)
 
-Folder `docs/` adalah salinan statis dari 23 layar untuk GitHub Pages
+Folder `docs/` adalah salinan statis dari 22 layar untuk GitHub Pages
 (PHP tidak jalan di Pages). Dibangun dari `views/pages/*.php` dengan
 header PHP dibuang dan link `/halaman/<slug>` diubah jadi `<slug>.html`;
 HTML, CSS, teks, dan gambar tidak diubah. `docs/index.html` = Beranda,
@@ -296,6 +297,31 @@ tetap utuh dan tidak terpengaruh.
   dan baris kedua breadcrumb di Dashboard, Laporan, dan Manajemen Produk juga
   disamakan ke nama halamannya ("Dashboard", "Laporan Penjualan",
   "Manajemen Produk") supaya polanya sama di semua halaman.
+
+## Sidebar bersama + Katalog digabung ke Beranda (9 Des 2026)
+
+- Pill "Dikirim ke: Jakarta Selatan" di header dihapus dari semua layar
+  (termasuk bar lokasi pengiriman di Pencarian mobile). Header lain
+  (hamburger, logo, Cari, keranjang, lonceng) tidak berubah.
+- Sidebar tidak lagi diduplikasi per halaman: satu komponen bersama di
+  `views/components/sidebar.php` (aside + backdrop + script toggle), dipakai
+  semua 22 layar lewat `include`. Menu aktif diatur lewat `$zv_active`,
+  varian lewat `$zv_variant` (`buyer`: Beranda, Katalog, Keranjang,
+  Checkout, Riwayat Pesanan, Profil, Login/Daftar + 6 kategori + Admin;
+  `admin`: Dashboard, Produk, Kategori, Pesanan, Pelanggan, Pembayaran,
+  Laporan, Pengaturan). Sidebar hasil render komponen byte-identik dengan
+  sidebar lama tiap halaman (dicek, hanya href Katalog yang berubah).
+  `docs/` berisi hasil render komponen yang sama (PHP include tidak jalan
+  di Pages, jadi sidebar di-inline saat `docs/` dibuat ulang).
+- Layar Katalog dihapus: `views/pages/katalog.php`, `docs/katalog.html`,
+  dan thumbnail-nya dihapus; route `/halaman/katalog` kini 404. Semua
+  produk Katalog (16 kartu: 12 kartu grid + 4 baris rekomendasi) pindah ke
+  Beranda sebagai seksi "Semua Produk" (`#produk`). Semua link yang dulu
+  ke Katalog (menu sidebar, chip kategori, CTA "Belanja Sekarang" /
+  "Lihat Katalog Lengkap", breadcrumb) kini mengarah ke `/#produk`
+  (di `docs/`: `index.html#produk`). Angka "458 produk" di Katalog hanya
+  klaim teks — kartu produk yang benar-benar dirender hanya 16, dan
+  ke-16-nya sudah ada di Beranda.
 
 ## Jalankan lokal
 

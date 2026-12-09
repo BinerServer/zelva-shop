@@ -62,7 +62,6 @@ if ($method === 'GET' && $path === '/health') {
 // (gambar produk + DESIGN.md) masih di views/stitch/ sebagai arsip.
 $pages = [
     'beranda'             => 'Beranda',
-    'katalog'             => 'Katalog Produk',
     'detail-produk'       => 'Detail Produk',
     'pencarian-mobile'    => 'Hasil Pencarian (Mobile)',
     'pencarian-desktop'   => 'Hasil Pencarian (Desktop)',
@@ -88,7 +87,6 @@ $pages = [
 // Folder export Stitch asal tiap halaman (untuk thumbnail /galeri).
 $page_folders = [
     'beranda' => 'tokosegar_homepage_storefront',
-    'katalog' => 'tokosegar_katalog_produk_pangan_segar',
     'detail-produk' => 'tokosegar_detail_produk_pangan_segar',
     'pencarian-mobile' => 'tokosegar_hasil_pencarian_panel_filter_mobile_2',
     'pencarian-desktop' => 'tokosegar_hasil_pencarian_sepatu_lari_desktop_2',
@@ -130,7 +128,7 @@ if ($method === 'GET' && $path === '/galeri') {
     header('Content-Type: text/html; charset=utf-8');
     echo '<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><title>Zelva Shop — Galeri Layar (dev only)</title></head><body>';
     echo '<h1>Zelva Shop — Galeri Layar (dev only)</h1>';
-    echo '<p>Layar toko Zelva Shop (dari export Google Stitch TokoSegar), 23 layar. Bukan halaman toko — klik kartu untuk membuka layarnya lewat /halaman/&lt;slug&gt;.</p>';
+    echo '<p>Layar toko Zelva Shop (dari export Google Stitch TokoSegar), 22 layar. Bukan halaman toko — klik kartu untuk membuka layarnya lewat /halaman/&lt;slug&gt;.</p>';
     foreach ($pages as $slug => $title) {
         $folder = $page_folders[$slug];
         $thumb = is_file(__DIR__ . '/assets/thumbs/' . $folder . '.png')
